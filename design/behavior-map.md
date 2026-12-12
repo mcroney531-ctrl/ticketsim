@@ -9,7 +9,7 @@ version: 0.1.0
 
 This map links organizational rules to observable representative behaviors and the evidence that could show them. It grows as each policy is written. Rows are **draft** and illustrative until the observable behaviors and evaluation criteria are developed. Approving a policy does not approve its rows here.
 
-Evidence sources: **T** transcript · **KB** knowledge base activity and application · **SYS** system actions and final account state · **DOC** account notes · **REF** referral or escalation submission (DEC-0004) · **X** cross-source (what was said compared with what was done).
+Evidence codes are defined in `design/evidence-vocabulary.md`. Shorthand used below: **T** conversation · **KB** resource search, access and application · **SYS** account investigation and transactions, attempted or completed · **DOC** documentation · **REF** escalation submission · **X** cross-source.
 
 ## POL-001 — Membership Agreements & Renewals
 

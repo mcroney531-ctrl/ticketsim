@@ -4,6 +4,7 @@ title: Project foundations established in the onboarding brief
 status: accepted
 date: 2026-12-12
 decided_by: Project owner
+amended_by: [DEC-0005]
 ---
 
 # DEC-0001 — Project foundations
@@ -17,7 +18,7 @@ The project onboarding brief recorded foundations described as established or ag
 - **Learning philosophy.** Learning = behavior change. Assess the behavior, coach the learner. Unambiguous organizational rules within ambiguous customer situations. Multiple valid approaches; appropriate consultation and escalation demonstrate competence.
 - **Target performance outcome.** Given an unfamiliar or complex member inquiry, the representative can independently investigate, leverage resources, determine an appropriate course of action and communicate a resolution or next step within organizational guidelines.
 - **Competency areas (six).** Discovery; Resourcefulness; Judgment; Communication; Execution; Resolution & Closure. Detailed observable behaviors and evaluation criteria are pending.
-- **Assessment language.** Interaction-level evidence descriptors replace ability labels: Demonstrated / Partially demonstrated / Opportunity to practice / Not observed. Critical errors are identified explicitly, not obscured by aggregate scoring.
+- **Assessment language.** *(Superseded by DEC-0005: five internal classifications with separate learner-facing presentation.)* Original wording: Interaction-level evidence descriptors replace ability labels: Demonstrated / Partially demonstrated / Opportunity to practice / Not observed. Critical errors are identified explicitly, not obscured by aggregate scoring.
 - **Coaching** is a core deliverable. Loop: Practice → Evaluate → Reflect → Coach → Apply. Simulation performance is not represented as proof of workplace transfer.
 - **Organization.** Baltimore Blaze; fictional league; Harbor Arena; 41 home games; Ticketing & Member Services; learner role Member Services Representative; audience newly hired and developing representatives.
 - **Department roles.** Member Services Representative; Member Services Supervisor; Ticketing Operations Specialist (specialist resource, not an approval level); Director of Ticketing & Member Services.
