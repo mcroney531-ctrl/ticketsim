@@ -2,7 +2,7 @@
 id: SVC-006
 title: Handling Renewal Disputes
 status: draft
-version: 0.1.0
+version: 0.2.0
 owner: Member Services Supervisor
 supports: [POL-001-R04, R08, R10, R12, ORG-002 §4, ORG-003-R03, POL-007]
 ---
@@ -52,4 +52,4 @@ Explore options only if the member is open to it. **Never use alternatives to ta
 
 - **Assigning blame.** Don't suggest the member should have checked their email, and don't suggest the Blaze made an error before you know.
 - **Billing promises.** State what is actually happening with the payment (SVC-004).
-- **Contact updates.** If the member's email has changed, follow the current process for updating contact details. Remember that verification codes only go to contact methods already on file (POL-007-R05).
+- **Contact updates.** If the member's email has changed, offer to update it (PRO-009). Explain that updating it now does not change what happened to the earlier notice. If they decline, respect that. Verification codes only go to contact methods already on file (POL-007-R05).

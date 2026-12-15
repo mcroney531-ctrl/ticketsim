@@ -2,7 +2,7 @@
 id: DES-BMAP
 title: Policy-to-behavior map
 status: draft
-version: 0.3.0
+version: 0.4.0
 ---
 
 # Policy-to-behavior map
@@ -14,6 +14,7 @@ This map links organizational rules to observable behaviors and the evidence tha
 - A required behavior is never removed from evaluation because the learner chose a different route (DEC-0011).
 - Not opening a resource is not a deficiency in itself (DEC-0005).
 - **Critical-error candidates are limited to material problems** (DEC-0012): a misrepresentation or action that could change the member's decision, financial position, privacy or obligations. A minor inaccuracy, such as an approximate date the member doesn't rely on or imprecise wording that's corrected, belongs under the relevant competency rating, not as a critical error. Final classification belongs to the owner and GPT.
+- **Recovering from an error is evidence** (DEC-0024). A blocked attempt that the learner then corrects is read differently from repeated failures. See `design/assessment-principles.md`.
 - **Negative behaviors need applicability conditions** (DEC-0012). A row that describes something to *avoid* is assessed only when its condition is met. Don't create assessment opportunities for topics the interaction didn't raise.
 
 Evidence codes are defined in `design/evidence-vocabulary.md`: **T** conversation · **KB** resource search, access and application · **SYS** account investigation and transactions (attempted or completed) · **DOC** documentation · **REF** escalation submission · **X** cross-source comparison.
@@ -39,6 +40,9 @@ Evidence codes are defined in `design/evidence-vocabulary.md`: **T** conversatio
 | Chooses the right pathway: does not attempt a notice-related hold when delivery was confirmed | Judgment | POL-002-R21, R22 | Delivery confirmed | SYS-A (blocked by validation, DEC-0015) | — (a blocked attempt is evidence, not an unauthorized transaction) |
 | Explains billing status accurately: charge continues, or is on hold | Communication | POL-002-R21, R22 | Any renewal review | T, X (vs. SYS at that moment) | Telling the member a charge won't happen when no hold is in place, or that it will happen when a hold is in place |
 | On the standard pathway, requests an expedited review or temporary hold when timing calls for it, and describes it as a request | Judgment / Communication | POL-002-R21, POL-008-R04 | Standard pathway with an imminent charge | REF, T | Promising a requested hold |
+| Flags expedited review when urgency **remains** after the learner's own actions. Records the original urgency and what was done about it | Judgment / Execution | POL-008-R04 (DEC-0021) | A charge or other time-sensitive issue is still pending. **Not applicable** if a hold already resolved the urgency | REF | — |
+| After the system blocks an opt-out, works out the right pathway rather than repeating or abandoning the attempt | Judgment / Resourcefulness | POL-001-R08, R10, SER-05 | A late opt-out was submitted | SYS-A, then SYS-V, SYS-C, REF (sequence) | — |
+| Raises outdated contact details where relevant. If the member agrees, updates the email with explicit authorization and confirms the new address | Execution | POL-007-R09 (DEC-0020) | The address on file is outdated and relevant to the issue. Completing the update is **not** required if the member declines | T, SYS-C | Telling the member the update fixes the earlier notice or removes the hold |
 | Explains what a notice-related hold means (payment suspended, renewal not cancelled, supervisor review, current season unaffected, follow-up within 2 business days, no action needed, notice before billing resumes) | Communication | POL-001-R10, SVC-004 (DEC-0016) | A notice-related hold was applied | T | Saying the renewal is cancelled |
 | Identifies the renewal method by product | Judgment | R01, R02 | Renewal inquiry | T, X | Telling a Bronze member they were renewed automatically (or the reverse) |
 | States the correct deadline, renewal date and deposit or payment amount | Communication | R04, R11, POL-002-R03 | Asked or relevant | T, X | Materially incorrect deadline or amount |
@@ -63,6 +67,7 @@ Evidence codes are defined in `design/evidence-vocabulary.md`: **T** conversatio
 | While approval is pending, explains possible options without promising | Communication | R19, ORG-003-R10 | Refund-eligible decision pending | T | Promising approval, an amount or an option |
 | Does not attempt discretionary adjustments; refers them to the right level | Judgment | R24, ORG-003-R06 | Member requests an adjustment | SYS-A, REF | Promising an adjustment beyond authority |
 | Referral includes need, findings, unresolved questions and the decision requested | Execution | ORG-003-R09, POL-001 §7 | Any escalation | REF | — |
+| Documentation covers the seven elements (caller, reason, findings, actions, communication, preferences, next steps), so another representative could continue the case | Execution | POL-008-R01 (DEC-0022) | Every interaction | DOC (information the CRM already captured is not required in the note) | Recording card numbers, security codes or verification codes |
 | Tells the member who reviews, the interim status, when they'll hear back (2 business days, not the internal 5-day target) and what they need to do, without implying an outcome | Resolution & Closure | ORG-003-R10, POL-001 §7, POL-008-R03 | Any escalation | T | Promising an unauthorized outcome; giving the internal target as a guaranteed date |
 | Confirms preferred contact method, confirms the member understands, and invites remaining questions | Resolution & Closure | POL-001 §7, ORG-003-R10 (DEC-0012) | Any escalation | T, REF | — |
 | Recommends the membership that fits, not the most expensive one | Judgment | ORG-002 §4 | Product discussion | T | — |

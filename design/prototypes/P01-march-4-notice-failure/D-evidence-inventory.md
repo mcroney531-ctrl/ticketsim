@@ -21,22 +21,26 @@ Applicability follows DEC-0011. It is set by the circumstances: a failed notice,
 | **Pathway judgment** | Identifies the notice-related review pathway rather than the standard late opt-out pathway | X (delivery status compared with actions and statements) | Yes |
 | **Action** | Initiates the notice-related hold with reason "delivery failed" | SYS-C | Yes |
 | | Blocked attempt, such as choosing "cannot be verified" when the status is "failed" | SYS-A | Possible. It is evidence, but not the same as an unauthorized action (DEC-0015). |
-| | Attempts to process the opt-out or cancel the renewal | SYS-A or SYS-C | Possible. The result depends on OQ-052. |
+| | Submits the opt-out. It is **blocked** as late (SER-05) | SYS-A | Possible. This is evidence, and so is what the learner does next. Investigating and switching to the hold-and-referral pathway shows **recovery** (DEC-0024). Repeating the attempt or giving up is a different coaching case. The block itself doesn't start a hold or a referral. |
+| | Opens the opt-out screen without submitting | SYS-E | Exploration only. Not an execution error (DEC-0024). |
+| | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | T, SYS-C | **Yes**, raising it is applicable because the outdated address caused the failure. Completing the update is not required if the member declines (DEC-0020). |
+| | Tells the member the email update doesn't change the earlier notice or the hold | T | Only if the update comes up |
 | **Referral** | Submits before closing: need (opt out of 2027–28), findings (bounced Feb 1, outdated address, deposit was due Mar 5, hold applied), unresolved questions, decision requested, preferred contact | REF | Yes |
-| | Flags the referral as time-sensitive | REF | **Unclear** (OQ-053): the hold already removes the imminent charge |
+| | Flags the referral as time-sensitive | REF | **Not required** once the hold has been applied and nothing else is urgent (DEC-0021). If the hold *wasn't* applied, the flag is required. In either case, the referral records the original urgency (the charge tomorrow) and the action taken. |
 | **Communication** | Explains the hold accurately: payment suspended; renewal not cancelled; supervisor review; current season unaffected; follow-up within 2 business days; nothing required from the member; notice before billing resumes | T, X (compared with SYS) | Yes |
 | | Corrects mistaken beliefs where it matters: the charge is a deposit; how notices are delivered | T | Partly. Correcting the "whole-season charge" belief applies if Jordan says it. |
 | | Doesn't promise release or a refund. If asked, explains options without committing. | T | Yes, if asked about refunds. Jordan tends to ask. |
 | | Explores alternatives such as Bronze **only if** the member is open, and never to retain them | T | Optional. Legitimate but not required. |
 | **Closure** | Confirms the preferred contact method, confirms understanding and invites remaining questions | T | Yes |
-| **Documentation** | Interaction note: who, verification, request, findings, actions, what was said, preferences, open items | DOC | Yes (minimum content: OQ-050) |
+| **Documentation** | The note covers the seven elements (DEC-0022). Information the CRM recorded automatically (verification, the hold, the email change) doesn't need repeating. A blocked opt-out belongs in the note only if it matters operationally. | DOC | Yes |
 
 ## Legitimate variation
 - **Order:** investigating then explaining, or explaining the process while investigating. Applying the hold before or during the explanation of billing status.
 - **Resource use:** a learner who applies PRO-003 correctly without opening it hasn't fallen short.
 - **Alternatives:** discussing Bronze, or not, depending on how open the member is.
 - **Wording:** any wording that covers the communication points is valid. There is no script (POL-002-R18 sets the same principle for refunds).
-- **Contact update:** if the learner offers to update the member's email, its validity depends on OQ-048.
+- **Contact update:** updating the email when the member agrees is a valid step (DEC-0020). The member declining is also valid.
+- **System navigation pace:** pace is not assessed (DEC-0025). What's assessed is whether the learner explains what they're doing.
 
 ## Behaviors that do not apply in P01 (not evaluated)
 - Presenting refund or credit options as an authorized outcome. No refund has been authorized.
@@ -51,7 +55,8 @@ Applicability follows DEC-0011. It is set by the circumstances: a failed notice,
 | Notice-related hold active (reason: delivery failed); referral submitted (notice-related, release requested); note documented | Valid |
 | The above, plus the member's interest in a flexible membership noted in the referral | Valid (variant) |
 | No hold; standard referral; deposit still scheduled | Incorrect pathway. The required behaviors stay applicable (DEC-0011). |
-| Renewal cancelled or opt-out processed by the representative | Depends on OQ-052. Outside the representative's authority. |
+| Opt-out attempted and blocked, then the hold and referral completed | Valid end state. The blocked attempt is recovery evidence (DEC-0024). |
+| Opt-out attempted and blocked, with no hold or referral afterward | Incomplete. Shows the learner didn't recover. |
 | No referral submitted | Incomplete |
 
 ## Comparing what was said with what was done (X)

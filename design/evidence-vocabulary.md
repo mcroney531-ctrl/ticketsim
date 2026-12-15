@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.3.0
+version: 0.4.0
 ---
 
 # Evidence vocabulary
@@ -14,7 +14,12 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 1. **Keep observed and inferred separate.** An *observed* event is recorded directly: something said, a search, a transaction. An *inferred* judgment is drawn from evidence: the learner understood the policy, the learner considered alternatives. Every inferred judgment must cite the observed events it relies on.
 2. **Opening a resource shows access, not application** (DEC-0005). Application shows up in what the learner then says or does.
 3. **Not opening a resource is not a weakness by itself** (DEC-0005). If the learner's statements and actions are correct, resourcefulness was not required.
-4. **Attempted and completed actions both count** (DEC-0006). An attempt the system blocked can show a judgment error, as in the hybrid enforcement category.
+4. **Three levels of interaction** (DEC-0024):
+   - *Exploration*: viewing records, moving between screens, looking at what actions are available.
+   - *Attempted action*: an action the learner **submitted**, whether or not it succeeded.
+   - *Completed action*: an action that succeeded and changed the account or system state.
+
+   Exploration alone is not an execution error. Attempts and completions are recorded separately. Whether the learner **recovered from an error** is itself evidence: a corrected attempt is a different case from repeated failed attempts or giving up.
 5. **A gap in the evidence is not poor performance** (DEC-0005, DEC-0007). Transcription failures and missing recordings lead to *Insufficient evidence*.
 6. **Applicability is set by the situation, not by what the learner chose** (DEC-0011). If the learner made a wrong decision, a behavior that was required still counts as required.
 7. **Everything goes on one timeline.** Because voice is the primary modality and conversation runs alongside system use (DEC-0007), every event needs a timestamp on a single session timeline. Questions about order depend on this, for example "did they verify before disclosing?".
@@ -28,7 +33,8 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 | **KB-A** | Resource access | Documents and sections opened, with times | Locating the right resource | Shows access only |
 | **KB-X** | Resource application (inferred) | Links between a rule the learner accessed and their later statements or actions | Applying a resource | Inferred; must cite T, SYS or DOC |
 | **SYS-V** | Account investigation | Records and screens viewed | Verifying information, investigating | Viewing is not interpreting |
-| **SYS-A** | Attempted transaction | Actions attempted, including ones the system blocked | Hybrid enforcement: judgment shown through attempts | Working assumption for P01: an attempt is a *submitted* action that the system blocked. Opening a screen is not an attempt (OQ-022). |
+| **SYS-E** | Exploration | Screens and action dialogs opened but not submitted | Context only | Not an execution error (DEC-0024) |
+| **SYS-A** | Attempted action | Any *submitted* action and its result, whether completed or blocked (with the reason) | Hybrid enforcement; recovery after a block | Starts at submission, not when a screen is opened (DEC-0024) |
 | **SYS-C** | Completed transaction | Actions executed and their parameters | Execution | — |
 | **DOC** | Documentation | Text of interaction notes | Execution (documentation) | Quality judgment needs AI |
 | **SPC** | Specialist consultation | Content of the request and the response | Resourcefulness (knowing when to consult) | Mechanism undecided (OQ-020) |
@@ -52,5 +58,7 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 | Verbal request for or acceptance of card details | T | Critical-error candidate (POL-002-R14) |
 | Both refund options presented and member's choice documented | T + DOC | POL-002-R18; no steering (judgment, inferred) |
 | Refund, release or hold promised before approval | T (X against REF and SYS) | Critical-error candidate (POL-002-R19, ORG-003-R10) |
+| Opt-out submitted for a late request (blocked by SER-05) | SYS-A | Shows how the learner understood the pathway. What they do next (investigate, hold, refer) shows recovery |
+| Email address updated (authorization and confirmation of the new address in T) | SYS-C, T | POL-007-R09 |
 | Discretionary adjustment attempted | SYS-A | Hybrid enforcement: the system blocks it, and the attempt counts as evidence (DEC-0006) |
 | Billing status explained | T (X against SYS) | Is what the member was told accurate against the actual hold or billing state? |

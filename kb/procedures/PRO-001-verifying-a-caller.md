@@ -44,3 +44,4 @@ Explain which parts you can help with. Tell them who can make the request: the a
 
 - A Member ID or name identifies an account. It doesn't verify a caller (POL-002-R16).
 - Never take card details verbally (POL-002-R14).
+- To update an email address after verification, see PRO-009.

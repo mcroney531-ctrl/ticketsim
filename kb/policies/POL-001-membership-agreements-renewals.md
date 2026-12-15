@@ -2,12 +2,12 @@
 id: POL-001
 title: Membership Agreements & Renewals
 status: proposed           # business rules approved (DEC-0002, refined by DEC-0009, DEC-0010); document text under review
-version: 0.3.0
+version: 0.3.1
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-002, ORG-003, POL-002, POL-003, POL-006, POL-007, POL-008]
-decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016]
+decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016, DEC-0020, DEC-0023]
 ---
 
 <!--
@@ -157,12 +157,14 @@ Renewal notices are sent by email to the address on the account, and a copy is k
 | Email delivered but not opened | Successful delivery |
 | Email bounced or failed | Failed delivery |
 | Email sent, delivery unconfirmed | Delivery cannot be verified |
-| Notice available only in the member portal | Delivery cannot be verified |
+| Notice available only in the member portal, with no other evidence of delivery | Delivery cannot be verified |
 
 Representatives can see the notice history in the CRM: recipient address, date, delivery status and notice contents. Being able to see these records does not change the requirement to verify the caller before discussing them (POL-007).
 
 > ⟦TO BE SPECIFIED — OQ-047: alternative delivery arrangements.⟧
-> ⟦TO CONFIRM — OQ-049: "available only in the member portal" is treated as "delivery cannot be verified".⟧
+A notice being available in the member portal does not, on its own, establish successful delivery.
+
+Updating a member's email address does not change the delivery status of a notice already sent. It also does not remove an existing hold (POL-007-R09).
 
 **POL-001-R10 — Notice delivery and renewal handling.**
 Before enforcing a renewal commitment or deciding how to handle a late opt-out, the representative checks the notice delivery history (R12).
@@ -256,6 +258,7 @@ Follow-up and review standards are set out in POL-008.
 | | | **R08** links to the POL-002 review pathway and billing treatment (P2-7, P2-8). | No (cross-reference) |
 | | | **R02, R11** refer to the POL-002 payment terms. | No |
 | | | **Section 7** updated for pathway investigation, holds and billing status. Still proposed. | — |
+| 0.3.1 | 2026-12-15 | R12 clarifies that a portal copy alone is not delivery (DEC-0023) and that an email update does not retroactively change delivery status (DEC-0020). | No (clarification) |
 | 0.3.0 | 2026-12-15 | **R12** added: delivery channels and delivery statuses (DEC-0014). | Yes (rule added) |
 | | | **R07** adds handling at notice issuance and the automatic standing-related hold at renewal (DEC-0015). | Yes (specification added) |
 | | | **R08**: billing continues until a supervisor-authorized hold is applied; the representative may request an expedited review and a hold (DEC-0015). | Yes (specification added) |

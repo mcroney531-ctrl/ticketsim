@@ -1,6 +1,6 @@
 # C. Conceptual system inventory
 
-This inventory lists the information and behavior the representative needs. It is **not** a screen design, interface or schema (DEC-0018). "Enforcement" uses the categories from DEC-0006: system-enforced, evaluated-only or hybrid.
+This inventory lists the information and behavior the representative needs. The enforcement requirements are consolidated in `architecture/system-enforcement-requirements.md` (SER). It is **not** a screen design, interface or schema (DEC-0018). "Enforcement" uses the categories from DEC-0006: system-enforced, evaluated-only or hybrid.
 
 ## Records and fields
 
@@ -26,10 +26,10 @@ This inventory lists the information and behavior the representative needs. It i
 | Apply or release a standard-pathway or standing-related hold | Supervisor | Not available to the rep | System-enforced |
 | **Submit a referral** | Rep | Fields as in PRO-004: type, need, findings, actions taken, unresolved questions, decision requested, time-sensitive flag, preferred contact method | Content is evaluated (DEC-0004) |
 | Write an interaction note | Rep | Free text | Content is evaluated |
-| **Process an opt-out** | Rep | Allowed during the opt-out period. **What happens after the deadline is undecided.** | ⟦OQ-052⟧ |
+| **Process an opt-out** | Rep | The system checks eligibility. On time with authority: completed. Late: **blocked**, "supervisor approval required". No authority: **blocked**. A block never starts a hold or a referral automatically. | Hybrid (SER-05, DEC-0019) |
 | Cancel a membership or renewal | Supervisor and above | Not available to the rep | System-enforced (permission boundary) |
 | Process a payment with a stored method | Rep | Needs verification. Explicit authorization is captured in the conversation. | Not needed in P01 |
-| Update registered contact details | ⟦OQ-048⟧ | Undecided | Likely to come up in P01 |
+| **Update email address** | Rep, for a verified account holder | Records the change and sends a confirmation to the new address. Doesn't affect the earlier notice's delivery status or the hold. | SER-07 (DEC-0020). Authorization and confirmation of the new address are evaluated. Changing verification methods is out of scope (OQ-055). |
 
 ## Session event log (evidence capture)
 
@@ -37,7 +37,8 @@ Every event is timestamped on the shared session timeline (DEC-0011):
 
 - searches, record views and document opens
 - verification events
-- action attempts, with results (completed or blocked, and the reason)
+- exploration: screens and action dialogs opened (DEC-0024)
+- *submitted* actions, with results (completed or blocked, and the reason)
 - referral content
 - notes
 - conversation turns

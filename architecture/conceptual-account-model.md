@@ -2,7 +2,7 @@
 id: ARC-001
 title: Conceptual account and season model
 status: draft
-version: 0.3.0
+version: 0.3.1
 ---
 
 # Conceptual account and season model
@@ -15,13 +15,13 @@ This document lists the business entities and relationships that the policies re
 |---|---|---|---|
 | **Account** | The member's relationship with the Blaze across seasons. Identified by its **Member ID**. | Member ID (identifies the account, does not verify the caller); standing; restrictions | POL-002-R08, R16 |
 | **Account holder** | The person responsible for the account. | Has their own registered contact methods. Full authority (POL-007-R06). | POL-007 |
-| **Registered contact method** | An email address or phone number registered to a specific person on the account. | Verification codes go only to these (POL-007-R05). The renewal notice goes to the account's email. How contact details are updated is still open (OQ-048). | POL-007, POL-001-R12 |
+| **Registered contact method** | An email address or phone number registered to a specific person on the account. | Verification codes go only to these (POL-007-R05). The renewal notice goes to the account's email. Email updates follow POL-007-R09 (DEC-0020). Changes to verification methods are still open (OQ-055). | POL-007, POL-001-R12 |
 | **Verification event** | One verification attempt: code sent to which method, result, who was verified. | Identity only. Authorization is checked separately (POL-007-R02). | POL-007-R04 |
 | **Authorized user** | A person the account holder designates. | Permissions set out in POL-007-R06: membership and ticket details, exchanges and transfers. No financial, opt-out, hold or cancellation authority. Verifies with their own registered contact. | POL-007-R06, R07 |
 | **Membership** | One product for **one season**. | Product, season, seats or selections, agreed price (locked once final), status | ORG-002, POL-002-R23 |
 | **Renewal** | Creation of next season's membership from the current one. | Renewal method, consent, status, holds, renewal date | POL-001 |
 | **Auto-renew consent** | The member's prior consent to automatic renewal. | When and how it was captured | OQ-004 |
-| **Notice** | A renewal notice or revised notice for a specific renewal. | Contents (R03); issue date; channel (email, with a portal copy); recipient address; **delivery status**: email delivered (opened or not) means successful, bounced or failed means failed, sent but unconfirmed means unverifiable, portal only means unverifiable (OQ-049); decision-window end date | POL-001-R03, R06, R10, R12 |
+| **Notice** | A renewal notice or revised notice for a specific renewal. | Contents (R03); issue date; channel (email, with a portal copy); recipient address; **delivery status**: email delivered (opened or not) means successful, bounced or failed means failed, sent but unconfirmed means unverifiable, portal only means unverifiable (DEC-0023); decision-window end date | POL-001-R03, R06, R10, R12 |
 | **Payment schedule** | How one membership's price is paid. | Type (payment in full / standard / compressed / nonstandard); deposit; installments. **Each schedule belongs to one membership**, so March and April can show obligations from two seasons. | POL-002-R01–R07 |
 | **Scheduled payment** | One expected payment on a schedule. | Due date, amount, status (scheduled / paid / past due), days past due | POL-002-R09 |
 | **Payment attempt** | A charge or retry and its result. | Timestamp, result, retry number | POL-002-R09 |

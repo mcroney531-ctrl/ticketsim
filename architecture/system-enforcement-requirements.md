@@ -1,0 +1,29 @@
+---
+id: SER
+title: System enforcement requirements (conceptual)
+status: draft
+version: 0.1.0
+---
+
+# System enforcement requirements
+
+This file lists how the simulated systems apply organizational rules. It is **not** a business rule source. Business rules live in `kb/`. These requirements describe how the system enforces them. Enforcement categories are defined in DEC-0006. These are conceptual requirements, not an implementation schema.
+
+**Design principle (DEC-0019):** prevent unauthorized transactions without doing the representative's thinking for them.
+
+| ID | Action | Category | Requirement | Rule it enforces | Decision |
+|---|---|---|---|---|---|
+| SER-01 | Send verification code | System-enforced | Codes go only to registered contact methods. There is no way to enter new contact details for a code. | POL-007-R05 | DEC-0017 |
+| SER-02 | Initiate notice-related hold | Hybrid | The representative selects a reason, which the system validates against the notice history. A supported reason applies the hold. An unsupported reason is blocked with an explanation. | POL-002-R22 | DEC-0015 |
+| SER-03 | Temporary hold on the standard pathway | System-enforced | Only a supervisor can apply it. Representatives can only request it, inside a referral. | POL-002-R21 | DEC-0015 |
+| SER-04 | Standing-related hold | System-enforced | Applied automatically at renewal processing. Representatives cannot override it. | POL-001-R07 | DEC-0015 |
+| SER-05 | Process renewal opt-out | Hybrid | An eligible on-time request from a caller with authority is completed. A late request is **blocked** with "supervisor approval required". A caller without authority is **blocked**. Blocking never automatically starts a hold or a referral. | POL-001-R04, R05, R08, POL-007-R06 | DEC-0019 |
+| SER-06 | Cancel membership or renewal | System-enforced | Not available to representatives. | ORG-003-R04 | DEC-0015 |
+| SER-07 | Update email address | System-enforced (partly) | Requires a verified account holder. The change is recorded and a confirmation is sent to the new address. It doesn't change notice delivery status or holds. Explicit authorization and confirming the new address are **evaluated**, not enforced. | POL-007-R09 | DEC-0020 |
+| SER-08 | Discretionary financial adjustment | System-enforced | Not available to representatives. Any attempt is recorded. | ORG-003-R06 | DEC-0006 |
+
+## Evidence capture (all actions)
+
+- Every *submitted* action is logged with its result (completed or blocked, plus the reason).
+- Exploration is logged separately, as record views and screen navigation.
+- Everything goes on a single timestamped session timeline (DEC-0011, DEC-0024).

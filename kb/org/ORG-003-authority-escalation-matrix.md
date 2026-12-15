@@ -15,7 +15,7 @@ DRAFTING NOTE (remove before approval of document text)
 - This is the single authoritative source for financial approval thresholds (DEC-0006, DEC-0009). Other documents point here.
 - R09 restates principles from DEC-0004 and DEC-0008 as employee guidance. Review the wording.
 - Rows in the matrix marked ⟦…⟧ are not yet decided.
-- NOT YET INDEPENDENTLY REVIEWED by GPT (DEC-0012).
+- Independently reviewed by GPT at v0.2.0 (commit 57942ba). No material concerns for the baseline prototype. This is not approval of the document text.
 -->
 
 # ORG-003 — Representative Authority & Escalation Matrix

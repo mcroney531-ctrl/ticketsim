@@ -43,7 +43,8 @@ These are the standard terms used across the knowledge base, design documents an
 | Temporary hold (standard pathway) | A renewal billing hold on a standard late opt-out. A supervisor authorizes it; a representative may request it. Billing continues until it's applied. | Approved | POL-002-R21, DEC-0015 |
 | Failed delivery | The email bounced or failed. | Approved | POL-001-R12 |
 | Delivery cannot be verified | The email was sent but delivery wasn't confirmed, or the notice is only in the portal (the portal case is still to be confirmed, OQ-049). | Approved | POL-001-R12 |
-| Expedited review | A referral flagged as time-sensitive (an imminent charge or upcoming game). Doesn't guarantee a faster outcome. | Approved | POL-008-R04 |
+| Expedited review | A referral flagged as time-sensitive. Required when urgency remains after the representative's actions. Doesn't guarantee a faster outcome. | Approved | POL-008-R04, DEC-0021 |
+| Exploration / attempted action / completed action | Viewing or navigating / submitting an action (succeeded or not) / an action that succeeded and changed state. | Approved (assessment) | DEC-0024 |
 
 ## Financial
 

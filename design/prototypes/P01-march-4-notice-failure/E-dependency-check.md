@@ -1,32 +1,49 @@
-# E. Dependency check
+# E. Dependency check (updated after DEC-0019 to DEC-0025)
+
+## Walkthrough baseline
+
+The walkthrough uses the knowledge base and package **as of the commit recorded below**. No formal knowledge base release tag exists yet (OQ-054).
+
+| Item | Value |
+|---|---|
+| Walkthrough baseline commit | ⟦recorded in the follow-up commit; see the README history⟧ |
+| Branch | `claude/loving-keller-nwcmzi` |
 
 ## Consistency of the core facts
 
 | Check | Result |
 |---|---|
-| Simulated date compared with the deadline | March 4, 2027 is one day after the March 3 deadline. 2027 is not a leap year, so OQ-001 doesn't affect this case. ✓ |
-| Simulated date compared with the charge | The renewal deposit is due March 5, the next day. The call comes **before** the charge, so no refund is involved (POL-002-R20). ✓ |
-| Standing | Good standing on Feb 1 and today. No standing-related hold applies, so only the notice-related pathway is in play. ✓ |
-| Notice status compared with the pathway | Bounced, which means failed delivery (POL-001-R12). That leads to the notice-related review (R10, POL-002-R22). The "delivery failed" reason passes the system's check. ✓ |
-| Caller authority | The account holder can opt out and request renewal holds (POL-007-R06). ✓ |
-| Verification possible | The registered mobile number works. The registered email doesn't. A code sent by email would fail, which is realistic. ✓ |
-| Amounts | 10% of $2,520 = $252. Nine payments of $252 = $2,268, for a total of $2,520. ✓ The current season's April installment ($240) is still due. Overlap is expected (POL-002-R06). ✓ |
-| Follow-up date | Thursday March 4 plus 2 business days = Monday March 8. ✓ |
-| Auto-renewal | Silver renews automatically, and consent is on record. ✓ (How consent is captured is still open, OQ-004, but that doesn't affect P01.) |
+| Simulated date vs. deadline | March 4, 2027 is one day after the March 3 deadline. 2027 is not a leap year. ✓ |
+| Simulated date vs. charge | The $252 deposit is due March 5. The call comes before the charge, so no refund applies. ✓ |
+| Standing | In good standing. No standing-related hold. ✓ |
+| Notice status vs. pathway | The email bounced, which is a failed delivery and puts the case on the notice-related pathway. The "delivery failed" reason passes validation (SER-02). The portal copy doesn't count as delivery (DEC-0023). ✓ |
+| Opt-out action | A late request submitted through the opt-out action is **blocked** (SER-05). No hold or referral starts automatically. ✓ |
+| Caller authority | Account holder. Can opt out, request holds and update the email address. ✓ |
+| Verification | The registered mobile works. The registered email is dead. Codes can't be sent to the personal email (SER-01). ✓ |
+| Email update | Allowed after verification through the mobile (DEC-0020). It doesn't change the bounced notice's status or the hold. A confirmation is sent to the new address. ✓ |
+| Follow-up contact | Mobile, or the new email if it was updated. ✓ |
+| Expedited flag | Not required once the hold is applied, and nothing else is urgent (DEC-0021). The referral still records the original urgency. ✓ |
+| Documentation reference | The seven elements (POL-008-R01). ✓ |
+| Amounts | $252 = 10% of $2,520. Nine payments of $252 = $2,268, for a total of $2,520. The April current-season installment of $240 is still due. ✓ |
+| Follow-up date | Thursday plus 2 business days = Monday, March 8. ✓ |
+| Silence | Simulated member guideline: the member may react after 35 seconds or more of unexplained silence (DEC-0025). Not scored. ✓ |
 
-## Items that could stop a clear walkthrough
+## Walkthrough blockers
 
-| ID | Issue | Effect on P01 | Needs |
-|---|---|---|---|
-| **OQ-052** | **Can a representative process an opt-out after the deadline?** POL-001-R08 says representatives can't approve or deny late opt-outs. But it isn't decided whether the system *blocks* a late opt-out (system-enforced), allows it and evaluates it, or uses the reason-check approach (hybrid). | Defines what happens if the learner tries to "just cancel it." This is the most likely error. | Owner decision |
-| **OQ-048** | **Updating registered contact details by phone.** May a verified account holder update their email during the call? Does it take effect immediately? Can the new email be the preferred contact for follow-up? | The member's real email is not on file. The learner is likely to offer to update it, and the follow-up method depends on the answer. | Owner decision (POL-007 V-6/V-7 area) |
-| **OQ-053** | **Expedited flag after a hold.** POL-008-R04 calls for expedited review when a charge is imminent. Once the notice-related hold is applied, the charge is no longer imminent. | Does flagging apply here? | Owner + GPT |
-| **OQ-050** | **Minimum content of an interaction note.** | Documentation evidence has no agreed reference. PRO-007 lists proposed content. | Owner |
+**None.** OQ-048, OQ-049, OQ-050, OQ-052 and OQ-053 are resolved. So are OQ-022 and OQ-028.
 
-## Not blocking, but worth noting
-- **Pricing and the Silver package (OQ-045, OQ-043):** the figures are placeholders, and that's fine for a paper walkthrough.
-- **Silence behavior (OQ-028):** the persona proposes asking "are you still there?" after about 10 seconds. Confirm or change it.
-- **Attempted action (OQ-022):** this package assumes an *attempt* means a submitted action that the system blocked. Opening a screen is not an attempt. Confirm.
-- **Version pinning:** no knowledge base release tag exists yet. For the walkthrough, pin to the commit this package is delivered in. A first `kb-` tag would need the owner to approve the document wording.
-- **Rest of OQ-031:** how holds are released doesn't matter to the representative in P01. The member is told they'll be informed before billing resumes.
-- **Process note:** ORG-003 has not yet had an independent review (DEC-0012), and P01 relies on it.
+## Remaining items (not blocking the baseline)
+
+| ID | Item | Why it doesn't block |
+|---|---|---|
+| OQ-055 | Can an updated email receive verification codes? | P01 verifies through the mobile before any update. Nothing in the call depends on verifying again. |
+| OQ-047 | Alternative delivery, and how to respond to repeated bounces | Only the optional variant raises it. The baseline doesn't. |
+| OQ-051 | Delivered to an address the member no longer uses | Not this case. Here the email bounced. |
+| OQ-054 | Formal knowledge base release tagging | The baseline commit is recorded above. |
+| OQ-043, OQ-045 | Silver package and pricing | The placeholder figures are enough for a paper walkthrough. |
+| OQ-031 (remainder) | Procedure for releasing the hold | The member is told they'll be notified before billing resumes. |
+
+## Things to watch during the walkthrough
+
+- **Order of the billing statement and the hold.** If the learner says "you won't be charged" before applying the hold, is that an issue? The persona will probably ask about the charge early. (A design question for the owner and GPT.)
+- **The representative's role is played by the person who wrote the package.** See the note in the session handoff. The walkthrough tests whether the package holds together, not how a new hire performs.

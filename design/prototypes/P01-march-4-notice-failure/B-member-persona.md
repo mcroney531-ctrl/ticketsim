@@ -47,7 +47,8 @@ Anxious and somewhat frustrated, but not hostile. Courteous by default.
 - Answers honest questions honestly. Mentions the job change and travel only if asked why, or asked about their email.
 - If asked what would make attending easier, is open to hearing options. Won't commit to a different product on this call.
 - May ask "Can't you just cancel it now?" and "Will I get my money back?"
-- If there is about 10 seconds of silence with no signposting, asks "Hello? Are you still there?" (proposed; see OQ-028).
+- If offered, Jordan is glad to update their email to their personal address. Default: accepts.
+- Silence follows `design/simulated-member-guidelines.md` (DEC-0025). Jordan waits naturally for up to 35 seconds. If a silence goes on longer without explanation, Jordan may ask "Hello? Are you still there?" When the representative has said what they're doing, Jordan allows more time. Because Jordan is already anxious, a long silence may make them more impatient.
 
 ## Variation levers (controlled unpredictability)
 - The order of the two opening concerns: cancelling or the charge.

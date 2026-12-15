@@ -7,18 +7,7 @@ Questions are grouped into **decision sets**, each covering related items that s
 - **Concern:** a possible inconsistency with, or pressure on, an approved rule. Raised for discussion only. Approved rules stay as they are until the owner decides.
 - **Design:** an instructional or architectural decision that hasn't been made yet.
 
-Broader policy work is paused while the P01 prototype is prepared (DEC-0018).
-
-## P01 blockers — paper prototype
-
-*Decide these before the walkthrough. See `design/prototypes/P01-march-4-notice-failure/E-dependency-check.md`.*
-
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-052 | Design | **Opt-out action after the deadline.** Should the CRM block a representative from processing an opt-out after the deadline (system-enforced)? Should it allow it and evaluate it (evaluated-only)? Or should it require a reason that the system checks (hybrid)? POL-001-R08 already says representatives can't approve one. **Blocks P01**: this is the error learners are most likely to make. | System inventory, P01 | Owner |
-| OQ-048 | Specification | **Updating registered contact details by phone.** May a verified account holder change their email or phone during a call? When does the change take effect? Can a new address be the follow-up contact? **Likely to come up in P01.** | POL-007, PRO-001, P01 | Owner |
-| OQ-053 | Specification | **Expedited flag once a hold is in place.** POL-008-R04 calls for expedited review when a charge is imminent. After a notice-related hold, the charge is no longer imminent. Is the flag still required? This affects whether the behavior applies in P01. | POL-008-R04, P01 | Owner + GPT |
-| OQ-050 | Specification | **Minimum content of an interaction note.** PRO-007 lists proposed content that mirrors the referral fields. | POL-008-R01, PRO-007, P01 documentation evidence | Owner + GPT |
+Broader policy work is paused while the P01 prototype is prepared (DEC-0018). **No open item blocks the P01 walkthrough** (see P01 E-dependency-check).
 
 ## DS-1 — Renewal calendar and individual schedules
 
@@ -38,7 +27,6 @@ Broader policy work is paused while the P01 prototype is prepared (DEC-0018).
 |---|---|---|---|---|
 | OQ-031 | Specification | **Releasing a notice-related hold.** What the member is told was decided in DEC-0016. Still open: the procedure for releasing the hold, revised billing schedules, and any new notice or decision window after review. | POL-001-R10, POL-002-R22 | Owner |
 | OQ-047 | Specification | **Alternative delivery arrangements** (DEC-0014). Also: should repeated email bounces, for example on installment receipts, prompt any action? See the optional variant in P01. | POL-001-R12 | Owner |
-| OQ-049 | Concern | **Portal-only notice.** DEC-0014 calls this "insufficient evidence of delivery". The draft treats it as "delivery cannot be verified", which leads to a notice-related review. Please confirm. | POL-001-R12 | Owner |
 | OQ-051 | Specification | **Delivered to an address the member no longer uses.** The email reached an old address that is still on file and did not bounce. Under DEC-0014 that is successful delivery. Is it always the standard pathway, or can it be referred for discretion? PRO-003 currently refers it with findings. | POL-001-R10, R12 | Owner |
 | OQ-004 | Specification | **Consent to auto-renew.** When and how is consent captured? Does it carry over between seasons? What happens if no consent is on record? | POL-001-R01 | Owner + GPT |
 | OQ-020 | Design | **Specialist access boundaries.** Direct access for representatives to routine notice history was decided in DEC-0014. Still open: which discrepancies or technical needs go to Ticketing Operations, and how a consultation works during the call. | PRO-008, system model | Claude (proposal) → Owner |
@@ -68,6 +56,7 @@ Broader policy work is paused while the P01 prototype is prepared (DEC-0018).
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
 | OQ-046 | Specification | **The rest of POL-007.** V-1 to V-3 were decided in DEC-0017. Still open: V-2 details (verification interface, code expiry, retries, how a registered method is chosen); V-4 alternative process when verification fails; V-5 third parties; V-6 protecting information during a conversation; V-7 verification for portal requests. | POL-007, PRO-001 | Owner + GPT |
+| OQ-055 | Specification | **Changes to registered verification methods.** Is a verification method changed when the email is updated (DEC-0020)? Can the new address receive verification codes? This is a separate security decision. | POL-007-R09, SER-07 | Owner |
 | OQ-007 | Specification | **Opt-out channels.** Who may opt out was decided in DEC-0017 (account holder only). Still open: whether email, voicemail or messages to staff count as opt-out requests. | POL-001-R05 | Owner |
 
 ## DS-6 — Products, renewal changes and benefits
@@ -89,9 +78,7 @@ Broader policy work is paused while the P01 prototype is prepared (DEC-0018).
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-022 | Design | **What counts as an attempted action.** Working assumption in P01: a *submitted* action that the system blocked. Opening a screen does not count. | Evidence vocabulary | Owner (confirm) |
 | OQ-027 | Design | **Fairness in text mode.** Behaviors that depend on voice → Not applicable or Insufficient evidence, never Missed. The principle is confirmed (DEC-0011); the classification rules still need writing. | Rubric | Owner + GPT |
-| OQ-028 | Design | **Silence and hold.** How does the member persona react to silence? Signposting while on hold is a candidate behavior. | Persona design, behavior map | GPT → Owner |
 | OQ-041 | Design | **Flagging a change in meaning.** POL-001 v0.2.0 now has a "Meaning changed?" column in its revision history. Should every document use it? Who confirms the flag? | CONTRIBUTING | Owner |
 | OQ-054 | Design | **First knowledge base release.** DEC-0011 calls for pinning to a whole knowledge base release, but no `kb-` tag exists because no document wording has been approved. P01 is pinned to its delivery commit for now. When should the first release be cut? | Version pinning | Owner |
 
@@ -127,4 +114,10 @@ Broader policy work is paused while the P01 prototype is prepared (DEC-0018).
 | OQ-036 | How the notice-related hold is enforced | DEC-0015: hybrid, with a reason the system validates |
 | OQ-038 | Standing at notice issuance | DEC-0015 |
 | OQ-042 | Holds on the standard pathway | DEC-0015: a supervisor authorizes; the representative may request |
-
+| OQ-022 | Attempted actions | DEC-0024: exploration, attempted and completed actions; recovering from errors |
+| OQ-028 | Silence and signposting | DEC-0025: simulated member guideline, not scored |
+| OQ-048 | Updating email addresses by phone | DEC-0020. Verification methods are now OQ-055. |
+| OQ-049 | Portal-only notice | DEC-0023 (clarification) |
+| OQ-050 | Minimum documentation | DEC-0022 |
+| OQ-052 | System enforcement of late opt-outs | DEC-0019 (hybrid) |
+| OQ-053 | Expedited flag after a hold | DEC-0021 |

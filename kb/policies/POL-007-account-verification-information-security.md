@@ -2,12 +2,12 @@
 id: POL-007
 title: Account Verification & Information Security
 status: proposed           # V-1 to V-3 approved (DEC-0017); V-4 to V-7 open; document text under review
-version: 0.1.0
+version: 0.2.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [POL-001, POL-002, POL-008]
-decisions: [DEC-0009, DEC-0012, DEC-0017]
+decisions: [DEC-0009, DEC-0012, DEC-0017, DEC-0020]
 ---
 
 <!--
@@ -102,7 +102,21 @@ Being the account holder's spouse or family member, or a regular recipient of th
 
 > ⟦TO BE SPECIFIED — OQ-046 (V-6): what representatives may say aloud, and what must never be read back.⟧
 > ⟦TO BE SPECIFIED — OQ-046 (V-7): verification for member portal requests.⟧
-> ⟦TO BE SPECIFIED — OQ-048: updating registered contact details.⟧
+### 4.5 Updating contact information
+
+**POL-007-R09 — Email address updates.**
+A verified account holder may update the account's email address through a representative. To do so:
+
+1. Verify the caller using a contact method already registered on the account (R04, R05).
+2. Get the member's explicit authorization for the change.
+3. Confirm the new address with the member. For example, repeat it back, or ask the member to spell it.
+4. Record the change. The system sends a confirmation to the new address.
+
+Updating an email address does not change the delivery status of any notice already sent. It also does not remove an existing hold (POL-001-R12).
+
+Where outdated contact information matters to the interaction, bring it up with the member. If the member declines to update it, do not proceed.
+
+> ⟦TO BE SPECIFIED — OQ-055: changes to registered verification methods, including whether an updated email address can receive verification codes. This is a separate security decision.⟧
 
 ## 5. Related documents
 
@@ -113,3 +127,4 @@ POL-001, POL-002, POL-008, PRO-001
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-15 | First draft covering V-1 to V-3 (DEC-0017). |
+| 0.2.0 | 2026-12-15 | R09 email address updates (DEC-0020). |

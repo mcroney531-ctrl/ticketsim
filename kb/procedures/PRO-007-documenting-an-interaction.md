@@ -2,36 +2,39 @@
 id: PRO-007
 title: Documenting an Interaction
 status: draft
-version: 0.1.0
+version: 0.2.0
 owner: Member Services Supervisor
-implements: [POL-008-R01, POL-002-R18]
+implements: [POL-008-R01, POL-002-R14, POL-002-R18]
 ---
 
 <!--
 DRAFTING NOTE (remove before approval of document text)
-- The minimum note content is NOT approved (OQ-050). The list below is PROPOSED content for review. It mirrors the referral content in ORG-003-R09 so that notes and referrals stay consistent.
+- The seven elements come from DEC-0022 (approved). The examples column and the "Writing the note" tips are proposed guidance.
+- GPT reviewed v0.1.0 at 57942ba. This version (v0.2.0) has not been reviewed.
 -->
 
 # PRO-007 — Documenting an Interaction
 
-**Use when:** at the end of every member interaction (POL-008-R01).
+**When to use:** at the end of every member interaction (POL-008-R01).
 
-## What to record
+**The test:** could another representative pick up this account tomorrow and continue without the member having to explain everything again?
 
-| Element | Example of what to capture |
+## What to cover
+
+You do not need a separate entry for each element. Do not re-enter anything the CRM already records automatically, such as verification events, holds or the timestamps of completed transactions.
+
+| Element | Examples |
 |---|---|
-| Who you spoke with | Caller's name, role on the account (account holder or authorized user), verification result |
-| Reason for contact | The member's request in plain terms |
-| What you found | The records you reviewed and what they showed |
-| What you did | Transactions, holds, referrals, including any action the system blocked |
-| What you told the member | Key information given: billing status, next steps, timeframes |
-| Member preferences | Preferred contact method; refund or credit choice where applicable (POL-002-R18) |
-| Open items | Referrals pending, follow-ups owed and who owns them |
-
-⟦TO BE SPECIFIED — OQ-050: approved minimum content.⟧
+| **1. Caller** | Who you spoke with, their role on the account (account holder or authorized user), whether they were verified |
+| **2. Reason** | What the member needs, in plain terms, and why |
+| **3. Findings** | What you checked and what it showed, e.g., notice delivery status, the recipient address, billing status, account standing |
+| **4. Actions** | What you completed. Also any action that is still unresolved or did not succeed, if it matters for whoever handles the account next |
+| **5. Communication** | What you explained, decided or committed to, e.g., billing status, who will review the request, when the member will hear back |
+| **6. Preferences** | How the member wants to be contacted, and any choices they made (e.g., refund or credit, POL-002-R18) |
+| **7. Next steps** | What is still outstanding, who owns it, and when the member can expect follow-up |
 
 ## Writing the note
 
-- Write facts, not judgments about the member.
-- Make it readable by the next person who picks up the account without context.
-- Don't record full card numbers, security codes or verification codes (POL-002-R14).
+- Record facts, not judgments about the member.
+- Write it so someone without context can follow it.
+- Never record full card numbers, security codes or verification codes (POL-002-R14).

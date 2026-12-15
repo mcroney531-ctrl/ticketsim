@@ -1,5 +1,15 @@
 # Document register
 
+**Independent review (GPT):** this records which version was reviewed and at which commit. A review is not approval of the document wording.
+
+| Document | Reviewed version / commit | Result |
+|---|---|---|
+| POL-001, POL-002, ORG-002, behavior map, document register, open-question register, POL-007 outline | as of `9f2c610` | Findings applied (DEC-0012) |
+| ORG-003 | v0.2.0 at `57942ba` | No material concerns for the baseline prototype |
+| PRO-007 | v0.1.0 at `57942ba` | Reviewed. v0.2.0, which adds the seven elements, is not yet reviewed |
+| P01 README | at `57942ba` | Reviewed |
+| All other documents, versions after those listed, P01 files A–E | — | **Not yet reviewed** |
+
 This register lists every organizational document, both existing and planned. "Prototype" marks documents the March 4 bounced-notice paper prototype is expected to need (DEC-0008).
 
 **Status values:** draft · proposed · approved · planned
@@ -10,20 +20,20 @@ This register lists every organizational document, both existing and planned. "P
 |---|---|---|---|
 | ORG-001 | Organization & Department Overview | planned | |
 | ORG-002 | Membership Product Guide | draft v0.1.0 | ✓ |
-| ORG-003 | Representative Authority & Escalation Matrix | draft v0.2.0 (not yet independently reviewed) | ✓ |
+| ORG-003 | Representative Authority & Escalation Matrix | draft v0.2.0 (independently reviewed at 57942ba) | ✓ |
 
 ## Policies (POL)
 
 | ID | Title | Status | Prototype |
 |---|---|---|---|
-| POL-001 | Membership Agreements & Renewals | proposed v0.3.0 (rules approved) | ✓ |
+| POL-001 | Membership Agreements & Renewals | proposed v0.3.1 (rules approved) | ✓ |
 | POL-002 | Payments & Financial Commitments | proposed v0.2.0 (rules approved) | ✓ |
 | POL-003 | Membership Modifications & Cancellations | planned | |
 | POL-004 | Ticket Exchanges & Transfers | planned | |
 | POL-005 | Seating & Accessibility Accommodations | planned | |
 | POL-006 | Exceptions & Discretionary Adjustments | planned | |
-| POL-007 | Account Verification & Information Security | proposed v0.1.0 (V-1 to V-3 approved; V-4 to V-7 open) | ✓ |
-| POL-008 | Member Service & Documentation Standards | partial draft v0.1.0 (follow-up standards approved) | ✓ |
+| POL-007 | Account Verification & Information Security | proposed v0.2.0 (V-1 to V-3 and email updates approved; V-4 to V-7 open) | ✓ |
+| POL-008 | Member Service & Documentation Standards | partial draft v0.2.0 (follow-up, expediting and documentation standards approved) | ✓ |
 
 ## Procedures (PRO)
 
@@ -31,11 +41,12 @@ This register lists every organizational document, both existing and planned. "P
 |---|---|---|---|
 | PRO-001 | Verifying a Caller (**draft v0.1.0**) | POL-007, POL-002-R16 | ✓ |
 | PRO-002 | Processing a Renewal Opt-Out | POL-001-R04, R05 | |
-| PRO-003 | Investigating Notice Delivery and Initiating a Notice-Related Hold (**draft v0.1.0**) | POL-001-R10, POL-002-R22 | ✓ |
-| PRO-004 | Referring a Request for Review (**draft v0.1.0**) | ORG-003-R09, POL-001 §7 | ✓ |
+| PRO-003 | Investigating Notice Delivery and Initiating a Notice-Related Hold (**draft v0.2.0**) | POL-001-R10, POL-002-R22 | ✓ |
+| PRO-004 | Referring a Request for Review (**draft v0.2.0**) | ORG-003-R09, POL-001 §7 | ✓ |
 | PRO-005 | Resolving a Past-Due Payment | POL-002-R09 to R15 | |
 | PRO-006 | Processing an Authorized Refund or Account Credit | POL-002-R17 to R19 | |
-| PRO-007 | Documenting an Interaction (**draft v0.1.0**; content proposed, OQ-050) | POL-008 | ✓ |
+| PRO-007 | Documenting an Interaction (**draft v0.2.0**) | POL-008 | ✓ |
+| PRO-009 | Updating a Member's Email Address (**draft v0.1.0**) | POL-007-R09 | ✓ |
 | PRO-008 | Consulting Ticketing Operations | ORG-003-R05, R08 | depends on OQ-020 |
 
 ## Service guidance (SVC)
@@ -47,6 +58,6 @@ This register lists every organizational document, both existing and planned. "P
 | SVC-003 | Recommending the Right Membership | ORG-002 §4 | |
 | SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.1.0**) | ORG-003-R10, POL-001 §7 | ✓ |
 | SVC-005 | Conversations About Missed Payments | POL-002 §5.3 | |
-| SVC-006 | Handling Renewal Disputes (**draft v0.1.0**) | POL-001-R08, R10 | ✓ |
+| SVC-006 | Handling Renewal Disputes (**draft v0.2.0**) | POL-001-R08, R10 | ✓ |
 
 All other PRO and SVC entries are planned. Broader policy development is paused while the prototype is under way (DEC-0018).

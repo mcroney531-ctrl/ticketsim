@@ -2,7 +2,7 @@
 id: PRO-003
 title: Investigating Notice Delivery and Initiating a Notice-Related Hold
 status: draft
-version: 0.1.0
+version: 0.2.0
 owner: Member Services Supervisor
 implements: [POL-001-R08, R10, R12, POL-002-R21, R22]
 ---
@@ -39,7 +39,7 @@ DRAFTING NOTE (remove before approval of document text)
    | Email confirmed delivered (opened or not) | Successful delivery |
    | Email bounced or failed | Failed delivery |
    | Email sent, delivery unconfirmed | Cannot be verified |
-   | Notice only in member portal | Cannot be verified |
+   | Notice only in member portal, with no other evidence of delivery | Cannot be verified |
 
 4. **Choose the pathway** (POL-001-R10):
 
@@ -55,11 +55,13 @@ DRAFTING NOTE (remove before approval of document text)
    - Choose the reason that matches the notice history: *Renewal notice delivery failed* or *Successful delivery cannot be verified*.
    - The system checks your reason against the notice history. If the history doesn't support the reason, the hold is blocked and the system explains why. Review the history again before choosing a pathway.
    - Confirm the account shows the renewal and billing on hold.
-6. **Tell the member where things stand.** Explain the hold, or the current billing status, using SVC-004.
-7. **Submit the referral** before you end the call (PRO-004), and **document the interaction** (PRO-007).
+6. **Update outdated contact information if relevant.** If the notice went to an address the member no longer uses, offer to update their email (PRO-009). The update does not change the delivery status of the notice already sent, and it does not affect the hold.
+7. **Tell the member where things stand.** Explain the hold, or the current billing status, using SVC-004.
+8. **Submit the referral** before you end the call (PRO-004), and **document the interaction** (PRO-007).
 
 ## Remember
 
 - The notice-related hold does not cancel the renewal, release the member from the commitment or authorize a refund (POL-002-R22).
 - On the standard pathway, don't tell the member a charge will be held unless a hold has actually been applied (POL-002-R21).
 - You can't release a hold, decide the opt-out or promise an outcome.
+- The opt-out action processes on-time opt-outs only. The system will not complete a late opt-out, and blocking one does not start a hold or a referral. If you're on a late request, follow the pathway above.

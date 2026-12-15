@@ -2,7 +2,7 @@
 id: PRO-004
 title: Referring a Request for Review
 status: draft
-version: 0.1.0
+version: 0.2.0
 owner: Member Services Supervisor
 implements: [ORG-003-R08, R09, R10, POL-001 §7, POL-008-R02, R04]
 ---
@@ -33,7 +33,7 @@ DRAFTING NOTE (remove before approval of document text)
 | Actions taken | Holds initiated, or any other actions you took |
 | Unresolved questions | What you couldn't determine |
 | Decision requested | The specific decision the reviewer needs to make |
-| Time-sensitive? | Flag for expedited review if there is an imminent charge or upcoming game (POL-008-R04). On the standard late opt-out pathway, note any request for a temporary hold |
+| Time-sensitive? | Flag for expedited review if urgency **remains** after your actions. For example, a charge is still scheduled, or a game is coming up. If a hold has already removed the urgency, you do not need to flag it. Either way, note the original urgency and what you did about it (POL-008-R04). On the standard late opt-out pathway, note any request for a temporary hold. |
 | Preferred contact method | How the member wants to receive follow-up |
 
 **Submit before ending the interaction** (POL-008-R02).
