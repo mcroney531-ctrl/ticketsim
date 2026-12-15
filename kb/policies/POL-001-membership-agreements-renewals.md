@@ -2,17 +2,17 @@
 id: POL-001
 title: Membership Agreements & Renewals
 status: proposed           # business rules approved (DEC-0002, refined by DEC-0009, DEC-0010); document text under review
-version: 0.2.0
+version: 0.3.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-002, ORG-003, POL-002, POL-003, POL-006, POL-007, POL-008]
-decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010]
+decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016]
 ---
 
 <!--
 DRAFTING NOTE (remove before approval of document text)
-- Business rules approved in DEC-0002, refined by DEC-0009 (P2-3, P2-10) and DEC-0010 (R10).
+- Business rules approved in DEC-0002, refined by DEC-0009 (P2-3, P2-10), DEC-0010 (R10), DEC-0014 (delivery, R12) and DEC-0015 (holds).
   This draft turns them into an employee-facing document and does not change any approved rule.
 - v0.2.0 changes: see revision history. The R10 change is SUBSTANTIVE (DEC-0010).
 - Placeholders ⟦TO BE SPECIFIED — OQ-nnn⟧ refer to open-questions.md.
@@ -79,12 +79,20 @@ Blaze Bronze memberships do not renew automatically. A Bronze member must active
 **POL-001-R07 — Good standing.**
 An account must be in good standing (POL-002-R08) to be eligible for renewal.
 
-Standing is checked twice: when renewal notices are issued, and again before the renewal is processed.
+Standing is checked twice: when renewal notices are issued, and again when the renewal is processed.
 
-A member who is not in good standing at renewal is placed on hold for review. The member does not automatically lose the membership.
+**At notice issuance:** the renewal notice is issued whatever the account's standing. A member who is not in good standing also receives information explaining the outstanding issue and how it could affect renewal eligibility.
 
-> ⟦TO BE SPECIFIED — OQ-038: what happens when an account is not in good standing at the notice-issuance check.⟧
-> ⟦TO BE SPECIFIED — OQ-035: who reviews a standing-related hold, what billing status applies while it is on hold, and how the member is informed.⟧
+**At renewal processing:** if the account is not in good standing:
+
+- the renewal and its billing are placed on hold automatically (a standing-related hold)
+- the member is told the reason and the options for resolving it
+- a supervisor reviews renewal eligibility
+- current-season financial obligations are not affected
+
+Representatives may help the member resolve the underlying account issue. They cannot override a standing-related hold.
+
+Restoring good standing makes the member eligible for renewal review. It does not automatically resume renewal billing.
 
 ### 5.3 Renewal notices and price changes
 
@@ -97,7 +105,7 @@ Each renewal notice includes:
 - the renewal deposit and payment schedule
 - the opt-out deadline and instructions for opting out
 
-> ⟦TO BE SPECIFIED — OQ-002: delivery channels, and what record confirms successful delivery.⟧
+Delivery of renewal notices is covered in R12.
 
 **POL-001-R06 — Price changes.**
 Membership pricing may change from one season to the next. The renewal notice is the official notice of any change in price. Members receive at least 30 calendar days to make an informed renewal decision.
@@ -131,12 +139,33 @@ Members may opt out in either of two ways:
 **POL-001-R08 — Late opt-out requests.**
 An opt-out request received after the opt-out deadline requires supervisor review. Representatives may not approve or deny a late opt-out request.
 
-When successful delivery of the renewal notice is verified, the request follows the standard late opt-out review (POL-002-R21). Scheduled renewal billing continues unless an authorized hold is applied. How the request is treated financially depends on whether the renewal payment has already been processed (POL-002-R20).
+When successful delivery of the renewal notice is verified, the request follows the standard late opt-out review (POL-002-R21).
+
+- Scheduled renewal billing continues until a supervisor-authorized hold has actually been applied.
+- The representative may request an expedited review and a temporary hold. The representative cannot apply the hold or promise it will be approved.
+
+How the request is treated financially depends on whether the renewal payment has already been processed (POL-002-R20).
 
 ### 5.5 Notice delivery
 
-**POL-001-R10 — Notice delivery.**
-Before enforcing a renewal commitment or deciding how to handle a late opt-out, the representative checks the notice delivery history.
+**POL-001-R12 — Delivery channels and delivery status.**
+Renewal notices are sent by email to the address on the account, and a copy is kept in the member portal. Postal mail is not part of the standard notification process.
+
+| Delivery record | Delivery status |
+|---|---|
+| Email confirmed delivered | Successful delivery |
+| Email delivered but not opened | Successful delivery |
+| Email bounced or failed | Failed delivery |
+| Email sent, delivery unconfirmed | Delivery cannot be verified |
+| Notice available only in the member portal | Delivery cannot be verified |
+
+Representatives can see the notice history in the CRM: recipient address, date, delivery status and notice contents. Being able to see these records does not change the requirement to verify the caller before discussing them (POL-007).
+
+> ⟦TO BE SPECIFIED — OQ-047: alternative delivery arrangements.⟧
+> ⟦TO CONFIRM — OQ-049: "available only in the member portal" is treated as "delivery cannot be verified".⟧
+
+**POL-001-R10 — Notice delivery and renewal handling.**
+Before enforcing a renewal commitment or deciding how to handle a late opt-out, the representative checks the notice delivery history (R12).
 
 | Notice status | How the renewal is handled |
 |---|---|
@@ -153,7 +182,11 @@ Under a notice-related review:
 
 Placing the hold does not cancel the renewal, release the member from the commitment or authorize a refund.
 
-> ⟦TO BE SPECIFIED — OQ-031: how a hold is released, and any new notice or decision window after review.⟧
+When a notice-related hold is applied, the representative explains what the hold means for the member (SVC-004).
+
+The hold stays in place until the review is complete. The member receives confirmation before renewal billing resumes.
+
+> ⟦TO BE SPECIFIED — OQ-031: how a hold is released, revised billing schedules, and any new notice or decision window after review.⟧
 
 ### 5.6 Playoff tickets
 
@@ -185,18 +218,20 @@ Some renewal requests require a supervisor's decision, including late opt-outs (
 1. Confirms the caller's identity and authority on the account (POL-007).
 2. Investigates the account and the notice delivery history to determine which review pathway applies (R08, R10).
 3. Gathers the facts the decision depends on: the member's request and reasons, the relevant dates and what the account record shows.
-4. Takes any standard action the pathway allows, such as initiating a notice-related hold (POL-002-R22).
-5. Submits the referral. The referral states the member's need, the representative's findings, any unresolved questions and the decision being requested (ORG-003).
+4. Takes any standard action the pathway allows, such as initiating a notice-related hold (POL-002-R22). On the standard late opt-out pathway, the representative may request an expedited review and a temporary hold (R08).
+5. Submits the referral before closing the interaction. The referral states the member's need, the representative's findings, any unresolved questions and the decision being requested (ORG-003). Time-sensitive requests are flagged for expedited review (POL-008).
 6. Documents the interaction on the account (POL-008).
 7. Tells the member what happens next:
    - who will review the request
    - the current billing status
    - what the member can expect and when
    - what the member needs to do, if anything
+8. Confirms the member's preferred contact method for follow-up.
+9. Confirms the member understands the next steps, and answers any remaining questions.
 
 The representative does not promise or imply a particular outcome. If the decision could lead to a refund, the representative may explain that refund or credit options could become available, but must not promise either (POL-002-R19).
 
-> ⟦TO BE SPECIFIED — OQ-019: expected review timeframes, and how the member is told the outcome.⟧
+Follow-up and review standards are set out in POL-008.
 
 ## 8. Related documents
 
@@ -221,3 +256,8 @@ The representative does not promise or imply a particular outcome. If the decisi
 | | | **R08** links to the POL-002 review pathway and billing treatment (P2-7, P2-8). | No (cross-reference) |
 | | | **R02, R11** refer to the POL-002 payment terms. | No |
 | | | **Section 7** updated for pathway investigation, holds and billing status. Still proposed. | — |
+| 0.3.0 | 2026-12-15 | **R12** added: delivery channels and delivery statuses (DEC-0014). | Yes (rule added) |
+| | | **R07** adds handling at notice issuance and the automatic standing-related hold at renewal (DEC-0015). | Yes (specification added) |
+| | | **R08**: billing continues until a supervisor-authorized hold is applied; the representative may request an expedited review and a hold (DEC-0015). | Yes (specification added) |
+| | | **R10** refers to R12; hold communication and confirmation before billing resumes (DEC-0016). | No |
+| | | **Section 7** adds confirming the contact method, confirming understanding, and remaining questions (DEC-0012); adds the expedited flag; refers to POL-008. Still proposed. | — |

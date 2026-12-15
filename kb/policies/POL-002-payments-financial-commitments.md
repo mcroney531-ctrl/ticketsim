@@ -2,12 +2,12 @@
 id: POL-002
 title: Payments & Financial Commitments
 status: proposed           # business rules approved (DEC-0009); document text under review
-version: 0.1.0
+version: 0.2.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-002, ORG-003, POL-001, POL-003, POL-006, POL-007, POL-008]
-decisions: [DEC-0009, DEC-0010]
+decisions: [DEC-0009, DEC-0010, DEC-0012, DEC-0013, DEC-0015]
 ---
 
 <!--
@@ -78,8 +78,10 @@ All memberships may be paid either in full or through the standard installment p
 |---|---|
 | March 5 | Renewal deposit for the next season (or payment in full) |
 | April | Final installment for the current season |
-| May–July | No membership payments (offseason break) |
+| May–July | No scheduled standard installments (offseason break) |
 | August–April | Nine monthly installments for the upcoming season |
+
+The offseason break applies to scheduled standard installments. Other membership payments can still occur during May–July, for example payments on past-due amounts or payments for memberships purchased then.
 
 > ⟦TO BE SPECIFIED — OQ-030: installment due dates within each month.⟧
 
@@ -104,7 +106,7 @@ Members who purchase after the standard schedule has begun may use a compressed 
 In March and April, a renewing member may owe both a current-season installment and a next-season renewal deposit. This is expected. Two recurring standard installment schedules do not normally run at the same time.
 
 **POL-002-R07 — Nonstandard payment arrangements.**
-Any nonstandard payment arrangement requires supervisor approval (ORG-003). Representatives may not offer or agree to one.
+Any nonstandard payment arrangement requires supervisor approval (ORG-003). Representatives may explain that a member can ask for a nonstandard arrangement to be considered, and may refer the request. Representatives cannot authorize a nonstandard arrangement or promise one.
 
 ### 5.2 Account standing
 
@@ -143,6 +145,8 @@ Days are counted from the original missed payment date.
 | 1–14 | Past due, within grace period; still in good standing | Unaffected |
 | 15–30 | Not in good standing; probationary period | Unaffected |
 | 31 or more | Delinquent | Temporarily suspended |
+
+Being within the grace period does not override the other conditions for good standing (R08). For example, an unresolved chargeback means the account is not in good standing even when no payment is more than 14 days past due.
 
 **POL-002-R11 — Effect of suspension.**
 Suspending ticket access does not cancel the membership. It also does not release the member from their financial commitment.
@@ -208,7 +212,7 @@ A late opt-out request (POL-001-R08) always requires supervisor approval. What a
 
 In both cases, the representative investigates, documents and refers the request, and explains next steps without promising approval (POL-001, Section 7). An approved late opt-out affects only the upcoming season. Current-season obligations are not affected.
 
-> ⟦TO BE SPECIFIED — OQ-034: whether a refund following an approved late opt-out is a discretionary adjustment for authority purposes.⟧
+A policy-defined refund resulting from an approved late opt-out is not a discretionary financial adjustment. It does not count toward discretionary approval limits (ORG-003-R06).
 
 ### 5.7 Billing while a renewal is under review
 
@@ -218,15 +222,14 @@ Before deciding which of the two review pathways below applies, representatives 
 This pathway applies when successful delivery of the renewal notice is verified and the member missed the opt-out deadline.
 
 - The request is referred for supervisor review.
-- Scheduled renewal billing continues unless an authorized hold is applied.
+- A supervisor may authorize a temporary renewal billing hold. The representative may request an expedited review and a temporary hold when appropriate, but cannot authorize or apply one.
+- **Scheduled renewal billing continues until an authorized hold has actually been applied.** The representative describes the current billing status accurately and does not promise that a requested hold will be approved.
 - The representative cannot approve the cancellation.
-
-> ⟦TO BE SPECIFIED — OQ-042: who may authorize a billing hold on this pathway.⟧
 
 **POL-002-R22 — Notice-related renewal hold.**
 This pathway applies when delivery of the renewal notice failed or cannot be verified.
 
-- The renewal and its billing are placed on hold pending review. The representative may initiate this hold as a standard authorized action.
+- The renewal and its billing are placed on hold pending review. The representative may initiate this hold as a standard authorized action. To initiate the hold, the representative selects the applicable reason: *delivery failed* or *successful delivery cannot be verified*. The system checks the reason against the notice history. If the history does not support the reason, the system blocks the action and explains why.
 - The request is referred for supervisor review.
 - Initiating the hold does not authorize cancellation, release from the commitment or a refund.
 
@@ -275,3 +278,4 @@ Representatives have **no** authority to make discretionary financial adjustment
 |---|---|---|
 | 0.0.1 | 2026-12-12 | Skeleton from the framing brief. |
 | 0.1.0 | 2026-12-15 | Full draft from approved business rules (DEC-0009). |
+| 0.2.0 | 2026-12-15 | R02: offseason break applies to scheduled installments only. R07: may discuss requesting a nonstandard arrangement. R10: the grace period does not override other standing conditions (DEC-0012). R20: policy-defined refunds excluded from the discretionary limit (DEC-0013). R21: supervisor-authorized temporary holds; billing continues until a hold is applied. R22: reason selection and system validation (DEC-0015). |

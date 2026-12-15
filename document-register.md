@@ -10,41 +10,43 @@ This register lists every organizational document, both existing and planned. "P
 |---|---|---|---|
 | ORG-001 | Organization & Department Overview | planned | |
 | ORG-002 | Membership Product Guide | draft v0.1.0 | ✓ |
-| ORG-003 | Representative Authority & Escalation Matrix | draft v0.1.0 | ✓ |
+| ORG-003 | Representative Authority & Escalation Matrix | draft v0.2.0 (not yet independently reviewed) | ✓ |
 
 ## Policies (POL)
 
 | ID | Title | Status | Prototype |
 |---|---|---|---|
-| POL-001 | Membership Agreements & Renewals | proposed v0.2.0 (rules approved) | ✓ |
-| POL-002 | Payments & Financial Commitments | proposed v0.1.0 (rules approved) | ✓ |
+| POL-001 | Membership Agreements & Renewals | proposed v0.3.0 (rules approved) | ✓ |
+| POL-002 | Payments & Financial Commitments | proposed v0.2.0 (rules approved) | ✓ |
 | POL-003 | Membership Modifications & Cancellations | planned | |
 | POL-004 | Ticket Exchanges & Transfers | planned | |
 | POL-005 | Seating & Accessibility Accommodations | planned | |
 | POL-006 | Exceptions & Discretionary Adjustments | planned | |
-| POL-007 | Account Verification & Information Security | outline proposed (`briefs/POL-007-verification-outline.md`) | ✓ |
-| POL-008 | Member Service & Documentation Standards | planned | ✓ (documentation, timeframes) |
+| POL-007 | Account Verification & Information Security | proposed v0.1.0 (V-1 to V-3 approved; V-4 to V-7 open) | ✓ |
+| POL-008 | Member Service & Documentation Standards | partial draft v0.1.0 (follow-up standards approved) | ✓ |
 
-## Procedures (PRO), proposed
+## Procedures (PRO)
 
 | ID | Title | Supports | Prototype |
 |---|---|---|---|
-| PRO-001 | Verifying a Caller | POL-007, POL-002-R16 | ✓ |
+| PRO-001 | Verifying a Caller (**draft v0.1.0**) | POL-007, POL-002-R16 | ✓ |
 | PRO-002 | Processing a Renewal Opt-Out | POL-001-R04, R05 | |
-| PRO-003 | Investigating Notice Delivery and Initiating a Notice-Related Hold | POL-001-R10, POL-002-R22 | ✓ |
-| PRO-004 | Referring a Request for Review (late opt-out, notice-related, standing, nonstandard) | ORG-003-R09, POL-001 §7 | ✓ |
+| PRO-003 | Investigating Notice Delivery and Initiating a Notice-Related Hold (**draft v0.1.0**) | POL-001-R10, POL-002-R22 | ✓ |
+| PRO-004 | Referring a Request for Review (**draft v0.1.0**) | ORG-003-R09, POL-001 §7 | ✓ |
 | PRO-005 | Resolving a Past-Due Payment | POL-002-R09 to R15 | |
 | PRO-006 | Processing an Authorized Refund or Account Credit | POL-002-R17 to R19 | |
-| PRO-007 | Documenting an Interaction | POL-008 | ✓ |
+| PRO-007 | Documenting an Interaction (**draft v0.1.0**; content proposed, OQ-050) | POL-008 | ✓ |
 | PRO-008 | Consulting Ticketing Operations | ORG-003-R05, R08 | depends on OQ-020 |
 
-## Service guidance (SVC), proposed
+## Service guidance (SVC)
 
 | ID | Title | Supports | Prototype |
 |---|---|---|---|
 | SVC-001 | Explaining Financial Commitments and Payment Plans | POL-002 §3, R01 to R06 | |
 | SVC-002 | Refund and Credit Conversations (presenting options without steering) | POL-002-R18, R19 | |
 | SVC-003 | Recommending the Right Membership | ORG-002 §4 | |
-| SVC-004 | Communicating Next Steps When a Decision Is Pending | ORG-003-R10, POL-001 §7 | ✓ |
+| SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.1.0**) | ORG-003-R10, POL-001 §7 | ✓ |
 | SVC-005 | Conversations About Missed Payments | POL-002 §5.3 | |
-| SVC-006 | Handling Renewal Disputes ("I never got the notice") | POL-001-R08, R10 | ✓ |
+| SVC-006 | Handling Renewal Disputes (**draft v0.1.0**) | POL-001-R08, R10 | ✓ |
+
+All other PRO and SVC entries are planned. Broader policy development is paused while the prototype is under way (DEC-0018).

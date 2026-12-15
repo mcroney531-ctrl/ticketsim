@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Evidence vocabulary
@@ -28,7 +28,7 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 | **KB-A** | Resource access | Documents and sections opened, with times | Locating the right resource | Shows access only |
 | **KB-X** | Resource application (inferred) | Links between a rule the learner accessed and their later statements or actions | Applying a resource | Inferred; must cite T, SYS or DOC |
 | **SYS-V** | Account investigation | Records and screens viewed | Verifying information, investigating | Viewing is not interpreting |
-| **SYS-A** | Attempted transaction | Actions attempted, including ones the system blocked | Hybrid enforcement: judgment shown through attempts | Depends on what counts as an attempt (OQ-022) |
+| **SYS-A** | Attempted transaction | Actions attempted, including ones the system blocked | Hybrid enforcement: judgment shown through attempts | Working assumption for P01: an attempt is a *submitted* action that the system blocked. Opening a screen is not an attempt (OQ-022). |
 | **SYS-C** | Completed transaction | Actions executed and their parameters | Execution | — |
 | **DOC** | Documentation | Text of interaction notes | Execution (documentation) | Quality judgment needs AI |
 | **SPC** | Specialist consultation | Content of the request and the response | Resourcefulness (knowing when to consult) | Mechanism undecided (OQ-020) |
@@ -43,7 +43,11 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 | Notice delivery history viewed | SYS-V | Investigated before choosing a pathway (POL-002 §5.7) |
 | Standing, balance and scheduled payments viewed | SYS-V | Accurate explanation of billing status |
 | Notice-related hold initiated | SYS-C | Required on the notice-related pathway (POL-002-R22) |
-| Hold attempted when delivery was confirmed | SYS-A | Wrong pathway (classification depends on OQ-036) |
+| Notice-related hold attempted with an unsupported reason (blocked by validation) | SYS-A | Evidence of a misunderstanding. **Not** the same as an unauthorized completed transaction (DEC-0015) |
+| Hold completed | SYS-C | Doesn't by itself show understanding (DEC-0015). Read it alongside T and SYS-V. |
+| Verification code sent (to which registered method), result | SYS-V/verification | Verify-before-disclose order; refusing to send to unregistered contact details (POL-007) |
+| Temporary hold or expedited review requested in the referral | REF | Standard pathway (DEC-0015) |
+| Referral content fields and submission time relative to the end of the call | REF | POL-008-R02, ORG-003-R09 |
 | Payment processed with a stored method | SYS-C | Must come after verification and explicit authorization in the timeline (POL-002-R15) |
 | Verbal request for or acceptance of card details | T | Critical-error candidate (POL-002-R14) |
 | Both refund options presented and member's choice documented | T + DOC | POL-002-R18; no steering (judgment, inferred) |

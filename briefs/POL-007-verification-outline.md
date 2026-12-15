@@ -1,7 +1,7 @@
 ---
 id: BRIEF-POL-007
 title: POL-007 Account Verification & Information Security — basic verification outline
-status: proposed
+status: partly decided    # V-1 to V-3 decided in DEC-0017; drafted as POL-007 v0.1.0
 date: 2026-12-15
 prepared_by: Claude
 for_review_by: Project owner, GPT

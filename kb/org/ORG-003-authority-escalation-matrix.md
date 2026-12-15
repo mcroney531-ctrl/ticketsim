@@ -2,12 +2,12 @@
 id: ORG-003
 title: Representative Authority & Escalation Matrix
 status: draft              # authority levels established (DEC-0001); escalation endpoint (DEC-0004); financial thresholds approved (DEC-0009); document text under review
-version: 0.1.0
+version: 0.2.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [POL-001, POL-002, POL-003, POL-006]
-decisions: [DEC-0001, DEC-0004, DEC-0008, DEC-0009]
+decisions: [DEC-0001, DEC-0004, DEC-0008, DEC-0009, DEC-0013, DEC-0015, DEC-0016]
 ---
 
 <!--
@@ -15,6 +15,7 @@ DRAFTING NOTE (remove before approval of document text)
 - This is the single authoritative source for financial approval thresholds (DEC-0006, DEC-0009). Other documents point here.
 - R09 restates principles from DEC-0004 and DEC-0008 as employee guidance. Review the wording.
 - Rows in the matrix marked ⟦…⟧ are not yet decided.
+- NOT YET INDEPENDENTLY REVIEWED by GPT (DEC-0012).
 -->
 
 # ORG-003 — Representative Authority & Escalation Matrix
@@ -57,10 +58,18 @@ Ticketing Operations Specialists are a specialist resource for inventory, ticket
 | Supervisor | Nonstandard payment arrangements; exceptions the policy permits; discretionary financial adjustments **up to and including $500** |
 | Director | Discretionary financial adjustments **over $500**; exceptions outside established policy |
 
-The $500 limit applies to discretionary financial adjustments. It does not apply to routine refunds a member is entitled to under established policy.
+The $500 limit applies to discretionary financial adjustments. Refunds that policy requires as a result of an authorized membership decision, such as an approved late opt-out, are not discretionary and do not count toward the limit.
+
+| Example | Authority |
+|---|---|
+| Approved eligible late opt-out resulting in a $1,500 policy-defined refund | Supervisor |
+| Additional $300 discretionary goodwill credit | Supervisor |
+| Additional $750 discretionary goodwill credit | Director |
+| Exception outside established cancellation policy | Director |
+
+This limit does not give a supervisor authority to approve any cancellation. When a cancellation may be approved is governed by POL-003 and POL-006.
 
 > ⟦TO BE SPECIFIED — OQ-037: the full list of standard transactions.⟧
-> ⟦TO BE SPECIFIED — OQ-034: how refunds following an approved late opt-out are treated under these limits.⟧
 
 **ORG-003-R07 — No splitting.**
 Splitting an adjustment into smaller transactions to stay within an approval limit is prohibited.
@@ -73,8 +82,8 @@ Splitting an adjustment into smaller transactions to stay within an approval lim
 | On-time renewal opt-out (verified caller) | Processes | | | POL-001-R04, R05 |
 | Late opt-out | Investigates, refers, explains next steps | Decides | | POL-001-R08, POL-002-R20 |
 | Notice delivery failed or cannot be verified | Initiates hold, refers | Decides | | POL-001-R10, POL-002-R22 |
-| Billing hold on a standard late opt-out | ⟦OQ-042⟧ | ⟦OQ-042⟧ | | POL-002-R21 |
-| Account not in good standing at renewal | ⟦OQ-035⟧ | ⟦OQ-035⟧ | | POL-001-R07 |
+| Temporary billing hold on a standard late opt-out | Requests (with expedited review) | Authorizes | | POL-002-R21 |
+| Account not in good standing at renewal | Helps resolve the underlying issue; cannot override the hold (the hold is automatic) | Reviews eligibility | | POL-001-R07 |
 | Processing an outstanding payment with a stored method | Processes, after verification and authorization | | | POL-002-R15 |
 | Nonstandard payment arrangement | Refers | Decides | | POL-002-R07 |
 | Processing an already-authorized refund or credit | Processes | | | POL-002-R18 |
@@ -111,11 +120,13 @@ When a decision belongs to someone else, tell the member:
 - what the member can expect and when
 - anything the member needs to do
 
+Confirm the member's preferred contact method. Confirm they understand the next steps, and answer any remaining questions.
+
 Do not promise or imply an outcome. Do not guarantee a date for a final decision that is not yours to make.
 
 **ORG-003-R11 — Response timeframes.**
 
-> ⟦TO BE SPECIFIED — OQ-019: expected timeframes for initial follow-up and for reviews. The timing of a final decision may not be predictable.⟧
+Referral, follow-up and review standards are set out in POL-008-R02 and POL-008-R03.
 
 ## 7. Related documents
 
@@ -126,3 +137,4 @@ ORG-002, POL-001, POL-002, POL-003, POL-006, POL-008
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-15 | First draft. |
+| 0.2.0 | 2026-12-15 | R06 policy-defined refunds and examples (DEC-0013). Matrix: standard-pathway holds and standing holds (DEC-0015). R10 adds contact method, understanding and questions. R11 points to POL-008. |

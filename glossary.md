@@ -33,19 +33,29 @@ These are the standard terms used across the knowledge base, design documents an
 | Affirmative renewal | Bronze renewal. Takes effect only when the member actively renews. | Approved | POL-001-R02 |
 | Renewal notice | Written notice before renewal. Also the official notice of any price change. | Approved | POL-001-R03, R06 |
 | Revised notice | A notice reflecting a price changed after the original notice was issued. Opens a new 30-day decision window. | Approved | POL-001-R06 |
-| **Successful delivery** | Confirmation that a notice reached the member. Does not require proof that it was opened or read. | Approved (concept) / Open (evidence) | DEC-0010, OQ-002 |
+| **Successful delivery** | The email was confirmed delivered, whether or not it was opened. Proof of reading isn't needed. | Approved | DEC-0010, DEC-0014, POL-001-R12 |
 | Opt-out period / deadline | 30 calendar days. The deadline is March 3 in a non-leap year. | Approved (rule) / Open (calculation) | POL-001-R04, OQ-001 |
 | Renewal date | March 5 for automatic renewals. | Approved | POL-001-R11 |
 | Late opt-out request | An opt-out request received after the opt-out deadline. | Approved | POL-001-R08 |
 | **Standard late opt-out review** | Review when the notice was delivered and the deadline was missed. Billing continues unless an authorized hold is applied. | Approved | POL-002-R21 |
 | **Notice-related review / hold** | Review when notice delivery failed or cannot be verified. The renewal and its billing are on hold. | Approved | POL-002-R22 |
-| Standing-related hold | Renewal placed on hold because the account is not in good standing at renewal. | Approved (rule) / Open (handling) | POL-001-R07, OQ-035 |
+| Standing-related hold | An automatic renewal and billing hold when the account isn't in good standing at renewal. A supervisor reviews it; a representative cannot override it. | Approved | POL-001-R07, DEC-0015 |
+| Temporary hold (standard pathway) | A renewal billing hold on a standard late opt-out. A supervisor authorizes it; a representative may request it. Billing continues until it's applied. | Approved | POL-002-R21, DEC-0015 |
+| Failed delivery | The email bounced or failed. | Approved | POL-001-R12 |
+| Delivery cannot be verified | The email was sent but delivery wasn't confirmed, or the notice is only in the portal (the portal case is still to be confirmed, OQ-049). | Approved | POL-001-R12 |
+| Expedited review | A referral flagged as time-sensitive (an imminent charge or upcoming game). Doesn't guarantee a faster outcome. | Approved | POL-008-R04 |
 
 ## Financial
 
 | Term | Definition | Status | Source |
 |---|---|---|---|
 | Member ID | Primary account identifier. Identifies the account but does not verify the caller. | Approved | POL-002-R16 |
+| Identity verification | Establishes **who** the caller is. | Approved | POL-007-R02 |
+| Authorization | Establishes **what** a verified caller may see or do. | Approved | POL-007-R02 |
+| One-time verification code | The standard verification method. Sent only to a registered contact method. | Approved | POL-007-R04, R05 |
+| Registered contact method | Contact details already on file for a specific person. | Approved | POL-007-R05 |
+| Authorized user | A person the account holder designates, with limited authority. | Approved | POL-007-R06 |
+| Policy-defined refund | A refund that results from an authorized membership decision. Not discretionary. | Approved | DEC-0013 |
 | Payment in full | Paying the whole membership balance at once. For renewals, paid at renewal. | Approved | POL-002-R03 |
 | Standard installment plan | 10% renewal deposit, then nine monthly installments, August through April. | Approved | POL-002-R02, R03 |
 | Renewal deposit | 10% of the total membership price, paid at renewal and applied to the balance. | Approved | POL-002-R03 |
