@@ -1,105 +1,118 @@
 # Open questions
 
-Questions are grouped into **decision sets**: related questions decided together, usually alongside the document that settles them. Each question names its type, what it blocks and who resolves it.
+Open questions are grouped into **decision sets**: related items decided together, usually alongside the document that will settle them.
 
-**Types**
+**Question types**
 - **Specification:** detail needed inside an approved direction.
-- **Concern:** a possible inconsistency with, or a pressure on, an approved rule. Raised for discussion only. Approved rules stay unchanged until the owner decides.
-- **Design:** an instructional or architectural decision that hasn't been made yet.
+- **Concern:** a possible inconsistency with an approved rule, or something that strains one. Raised for discussion only. Approved rules don't change until the owner decides.
+- **Design:** an instructional or architectural decision not yet made.
 
-**Prototype readiness:** the March 4 bounced-notice prototype (DEC-0008) needs DS-2, the pre-charge part of DS-4, basic POL-007 verification (DS-5) and DS-7.
+**For the prototype** (March 4, bounced notice, DEC-0008), the open items still needed are:
+- OQ-002 (what counts as delivery evidence)
+- OQ-031 (only what the representative tells the member about the hold)
+- DS-5 V-1 to V-3
+- OQ-019
+- OQ-036
 
-## DS-1 — Renewal calendar mechanics
-
-*POL-001 · resolves with the POL-001 specification*
+## DS-1 — Renewal calendar and individual schedules
+*POL-001, POL-002*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-001 | Specification | **How the opt-out deadline is calculated.** Counting from February 1 exclusive gives March 3 in a non-leap year and March 2 in a leap year. Is the leap-year deadline March 2, or does it stay March 3 (31 days)? What is the cutoff time and time zone? Is the deadline counted from issuance or from delivery? Option for discussion: print a fixed deadline in each notice and treat 30 days as a guaranteed minimum. | POL-001 text, simulation date logic | Owner |
-| OQ-005 | Concern | **Bronze renewal timeline.** (a) Bronze renewal must be affirmative, but the approved calendar gives no Bronze renewal window or deadline. Does Bronze follow the February–March dates, or does it need its own window? (b) Separately, what does "renewal priority: third" mean for a product without reserved seating? | POL-001, ORG-002 | Owner |
-| OQ-008 | Specification | **Price-change notice.** How much advance notice is required? Is the renewal notice itself the advance notice? | POL-001, POL-002 | Owner |
+| OQ-001 | Specification | **Calculating the opt-out deadline.** Counting 30 days from February 1 gives March 3, but March 2 in a leap year. Is the leap-year deadline March 2, or does it stay March 3? What are the cutoff time and time zone? Do the 30 days run from issuance or from delivery? Applies to revised-notice windows too (POL-001-R06). | POL-001-R04, R06, R11 | Owner |
+| OQ-005 | Concern | **(a) Bronze renewal window.** Bronze requires affirmative renewal, but the calendar gives it no window or deadline. This now also decides when the Bronze deposit is paid (POL-002-R04). **(b)** What does "renewal priority: third" mean for a product without reserved seating? | POL-001-R02, POL-002-R04, ORG-002 | Owner |
+| OQ-039 | Specification | **Individual renewal dates.** When a revised notice opens a new 30-day window (POL-001-R06), or a hold is released after review, what is the member's renewal date? How are the deposit date and the August–April installments affected? Does it interact with the March–April relocation period? | POL-001-R06, POL-002-R02 | Owner + GPT |
 
-## DS-2 — Renewal notices, consent and review status
-
+## DS-2 — Notice delivery and notice-related holds
 *POL-001, POL-002 · **needed for the prototype***
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-021 | Concern | **Issued vs. delivered (approved rule wording).** POL-001-R10 applies when "issuance" of the notice "cannot be verified." A notice that **bounced** was issued but not delivered. Read literally, R10 may not cover the prototype case. Did the owner intend *issued*, *delivered* or *received*? This touches the meaning of an approved rule, so it needs an owner decision. | POL-001-R10, prototype | Owner |
-| OQ-002 | Specification | **Notice delivery failures.** What counts as a verified notice: sent, delivered, or opened? What happens to the renewal during a referral review: does it proceed, pause, or stay pending? Who reviews, the Supervisor or Ticketing Operations? Can representatives see the notice history? If a notice is reissued late, does that member get a 30-day window of their own? | POL-001, PRO for renewal review, account data model | Owner + GPT |
-| OQ-023 | Specification | **Billing while under review.** If a renewal is under late opt-out review (R08) or referred for an unverified notice (R10), does the March 5 initial payment still process? The member on March 4 will ask "Will I be charged tomorrow?" The representative needs a source for the answer. | POL-001, POL-002, prototype | Owner |
-| OQ-004 | Specification | **Recording consent to auto-renew.** When is consent captured: at purchase, in the agreement, or each year? Does it carry over from season to season? What happens if there is no consent on record? | POL-001, account data model | Owner + GPT |
-| OQ-020 | Design | **Specialist consultation in session.** What form does it take? Options include a structured lookup or request form that returns information written by the scenario, or a short message-style reply. Which information is visible to representatives directly, and which needs a Ticketing Operations specialist? Example: notice delivery history. | Scenario specification, evidence model Working preference (DEC-0008): representatives see routine notice history directly; specialists handle information and discrepancies outside the representative's access or expertise. | Claude (proposal) → Owner |
+| OQ-002 | Specification | **Delivery channels and delivery evidence.** Supervisor review and the hold during review are now decided (P2-8). Still open: which channels notices go through (email, postal mail, the portal); what system record counts as **successful delivery** for each channel; and how mixed results are treated (for example, email bounced but the postal notice was sent). | POL-001-R03, R10, system model | Owner |
+| OQ-004 | Specification | **Consent to auto-renew.** When and how is consent captured? Does it carry over between seasons? What happens if no consent is on record? | POL-001-R01 | Owner + GPT |
+| OQ-031 | Specification | **Releasing a notice-related hold.** How is the hold released? What revised billing schedule applies? Does the member receive a new notice or decision window after review? For the prototype, only what the representative can say about what happens next is needed. | POL-001-R10, POL-002-R22 | Owner |
+| OQ-020 | Design | **Specialist access boundaries.** Working preference (DEC-0008): representatives see routine notice history directly. Still to propose: which discrepancies need Ticketing Operations, for example conflicting delivery records. | PRO-008, system model | Claude (proposal) → Owner |
 
-## DS-3 — Financial standing and payment structure
-
-*POL-002 · see briefs/POL-002-framing.md*
+## DS-3 — Standing, payment schedules and delinquency mechanics
+*POL-002*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-003 | Specification | **What good standing means.** Is an overdue balance enough to lose it? An unpaid *future* installment on a current-season plan? An account under review? What happens if an account loses good standing between February 1 and March 5? Who tells the member? | POL-001, POL-002 | Owner (pair with POL-002) |
-| OQ-012 | Concern | **Overlapping payment plans.** A current-season payment plan may still have installments due after March 5, when next season's initial payment is taken. Is the initial payment the full amount or the first installment? How do overlapping plans affect good standing? | POL-001, POL-002 | Owner (pair with POL-002) |
-| OQ-026 | Specification | **Payment card details by voice.** Does a representative take card numbers verbally, or route the member to a secure channel such as the portal or a secure payment line? Routing is realistic for real card-handling practice, and it keeps learners from reading out payment data. | POL-002, POL-007, system model | Owner |
+| OQ-030 | Specification | **Installment mechanics.** Due dates within the month, rounding, and how compressed schedules are calculated. | POL-002-R02, R03, R05 | Owner |
+| OQ-032 | Specification | **Retries and suspension.** Notification channels; retry eligibility; how days are counted when more than one payment is missed; how quickly standing and ticket access are restored; how suspension works in the ticketing system. | POL-002-R09–R12 | Owner |
+| OQ-035 | Specification | **Standing-related renewal hold.** Who reviews it? Does billing pause, as with the notice-related hold? How is the member told? A representative on a renewal call needs answers to all three. | POL-001-R07, ORG-003 | Owner |
+| OQ-038 | Specification | **The standing check at notice issuance.** What does the February 1 check do if the account isn't in good standing? Is the notice still issued? Does it say anything about standing? | POL-001-R07 | Owner |
 
-## DS-4 — Late opt-outs, refunds and financial authority
-
-*POL-002, POL-006, ORG-003 · pre-charge branch **needed for the prototype***
-
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-006 | Specification | **Late opt-outs.** A late opt-out before the March 5 charge involves only the commitment. One after the charge involves a refund, which brings in POL-002 and POL-006. Should these be handled differently? What outcomes can the supervisor choose? | POL-001, POL-002, POL-006, PRO | Owner + GPT |
-| OQ-018 | Specification | **Authority thresholds.** Placeholder financial thresholds are needed for ORG-003 so that unauthorized commitments can be detected. | ORG-003, critical-error catalog | Owner |
-
-## DS-5 — Who can request, and through which channels
-
-*POL-007 · basic verification **needed for the prototype***
+## DS-4 — Refunds, credits and financial authority
+*POL-002, POL-006, ORG-003*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-007 | Specification | **Opt-out channels and who may submit.** Do email, voicemail, or messages to staff count as opt-out requests, or only the portal and verified representative-assisted requests? Can authorized users opt out, or only the account holder? | POL-001, POL-007 | Owner (pair with POL-007) |
+| OQ-033 | Specification | **Account credit.** What can it be used for (installments, future memberships, extra tickets, playoff tickets)? Does it expire? What happens to an unused balance? | POL-002-R18, §5.9 | Owner |
+| OQ-034 | Concern | **Is a late opt-out refund discretionary?** P2-7 makes the refund after an approved late opt-out "subject to established financial authority limits". P2-9 applies the $500 limit only to *discretionary* adjustments, not to refunds members are entitled to by policy. A late opt-out is approved at a supervisor's discretion, but once approved, the refund follows from policy. If it counts as discretionary, almost every pay-in-full late opt-out after the charge (often more than $500) would go to the **Director**. If not, a supervisor can approve any amount. | POL-002-R20, ORG-003-R06 | Owner |
+| OQ-037 | Specification | **The list of standard transactions.** Which routine financial and account actions may representatives perform? | POL-002-R24, ORG-003-R06 | Owner + GPT |
+| OQ-042 | Specification | **Hold on a standard late opt-out.** On this pathway, billing continues "unless an authorized hold is applied" (P2-8). Who can authorize that hold, a supervisor only? What do representatives tell a member whose charge is the next day? | POL-002-R21, ORG-003 | Owner |
 
-## DS-6 — Renewal changes and product benefits
-
-*POL-003, ORG-002*
+## DS-5 — Identity verification and who can make requests
+*POL-007 · V-1 to V-3 **needed for the prototype** · see `briefs/POL-007-verification-outline.md`*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-009 | Concern | **Playoff priority and renewal.** Playoff tickets are a separate commitment, and playoffs follow the March renewal. Does playoff priority depend on renewing for next season? | POL-001, ORG-002 | Owner |
-| OQ-010 | Concern | **Relocation, upgrades and authority.** Relocation and upgrades run March–April, during the regular season. The authority matrix sends "midseason membership modifications" to a supervisor. Do next-season changes made during the renewal window count as midseason modifications? Proposed glossary split for discussion: **modification** (current season) vs **renewal change** (next season). Are these opportunities limited to renewed members? Are they before or after the charge? | ORG-003, POL-003, glossary | Owner |
-| OQ-011 | Specification | **Partial opt-out.** For example, a member reduces from 4 seats to 2. Is that an opt-out or a renewal change? | POL-001, POL-003 | Owner + GPT |
+| OQ-007 | Specification | **Channels and who can opt out.** Does email or voicemail count as an opt-out request? Who on an account can opt out? Now covered by V-3 and V-7. | POL-001-R05, POL-007 | Owner |
+| OQ-046 | Specification | **POL-007 decision points V-1 to V-7:** access levels, verification factors, authorized users, failed verification, third parties, protecting information, portal verification. | POL-007, PRO-001 | Owner + GPT |
+
+## DS-6 — Products, renewal changes and benefits
+*ORG-002, POL-003, POL-004*
+
+| ID | Type | Question | Blocks | Resolver |
+|---|---|---|---|---|
+| OQ-009 | Concern | **Playoff priority.** Does playoff priority depend on renewing for next season? | POL-001-R09, ORG-002 | Owner |
+| OQ-010 | Concern | **Renewal changes.** The modification vs. renewal change distinction is approved. Still open: who has authority over renewal changes; whether relocation and upgrades are open only to members who renewed; whether they happen before or after the renewal charge. | ORG-003, POL-003 | Owner |
+| OQ-011 | Specification | **Partial opt-out.** If a member renews fewer seats, is that an opt-out or a renewal change? | POL-001-R05, POL-003 | Owner + GPT |
+| OQ-043 | Concern | **Silver packages.** Forty-one home games don't divide evenly into 20-game packages. How many packages are there, and do they overlap? | ORG-002 | Owner |
+| OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
+| OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-7 — Service standards and timeframes
-
 *POL-008, ORG-003 · **needed for the prototype***
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-019 | Specification | **Review timeframes.** What timeframe do representatives give members for supervisor and director reviews, such as a late opt-out (R08) or an unverified notice (R10)? How is the member told the outcome? DEC-0004 requires learners to communicate expected timelines, so the knowledge base must give them one. | POL-001 §7, ORG-003, Resolution & Closure criteria | Owner + GPT |
+| OQ-019 | Specification | **Review timeframes.** Direction (DEC-0008): separate the initial follow-up, the review timeframe and the final outcome, which may not be predictable. Exact timeframes are not yet decided. | ORG-003-R11, POL-001 §7 | Owner + GPT |
 
-## DS-8 — Simulation and evaluation design (designer-facing)
-
+## DS-8 — Simulation and evaluation design
 *design/, architecture/*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-022 | Design | **What counts as an attempted action?** Options: opening a transaction screen; submitting a transaction that the system blocks; or both, recorded separately. This matters for hybrid enforcement evidence (DEC-0006). | Evidence vocabulary, system model | Claude (proposal) → Owner |
-| OQ-024 | Design | **How to pin the knowledge base version.** Proposal: scenarios and sessions pin to a **whole knowledge base release** (git tag such as `kb-2027.1`), not to individual document versions, because one scenario cites many documents. When a rule changes, the author records whether its *meaning* changed, and that triggers the dependency review in DEC-0006 whatever the version number says. | Scenario specification, CONTRIBUTING | Owner |
-| OQ-025 | Design | **Applicability depends on the path taken.** When several approaches are valid, whether a behavior applies can depend on which one the learner chose. For example, "processes opt-out" doesn't apply on the escalation path. Proposal: each scenario specification lists its valid paths and the behaviors that apply on each. The evaluator first identifies the path, then classifies the behaviors. | Scenario specification, evaluation design | Claude (proposal) → Owner + GPT |
-| OQ-027 | Design | **Fairness of the text alternative.** In text mode, some voice-dependent communication behaviors can't be observed. They should be classified as *Not applicable* or *Insufficient evidence*, never as missed, and the evaluator must know which mode was used. | Rubric, accessibility | Owner + GPT |
-| OQ-028 | Design | **Silence and hold in voice.** Using systems while on a call creates silences. How does the simulated member react to silence? Is signposting a candidate observable behavior under Communication, for example "let me check your notice history" or asking before placing someone on hold? The competency framework would not change. | Member persona design, behavior map | GPT → Owner |
+| OQ-022 | Design | **What counts as an attempted action.** Opening a screen, or submitting something the system blocks? | Evidence vocabulary | Claude (proposal) → Owner |
+| OQ-027 | Design | **Fairness in text mode.** Behaviors that depend on voice → Not applicable or Insufficient evidence, never Missed. The principle is confirmed (DEC-0011); the classification rules still need writing. | Rubric | Owner + GPT |
+| OQ-028 | Design | **Silence and hold.** How does the member persona react to silence? Signposting while on hold is a candidate behavior. | Persona design, behavior map | GPT → Owner |
+| OQ-036 | Design | **Enforcing the notice-related hold.** Option 1: the system offers the hold only when delivery failed or can't be verified (**system-enforced**). Option 2: the hold is always available and misuse is evaluated (**evaluated-only**). Real systems often gate actions on record status, but gating removes the chance to assess the pathway judgment. Hybrid option: allow it, and require a reason code checked against delivery status. **Needed for the prototype.** | System model, behavior map | Owner |
+| OQ-041 | Design | **Flagging a change in meaning.** POL-001 v0.2.0 now has a "Meaning changed?" column in its revision history. Should every document use it? Who confirms the flag? | CONTRIBUTING | Owner |
 
 ## Deferred
 
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-029 | Design (deferred) | **Learner voice recordings.** Learner consent, retention and access for audio recordings. Deferred until hosting and evaluation design. | Later | Owner |
+| ID | Type | Question | Resolver |
+|---|---|---|---|
+| OQ-029 | Design | Learner consent, retention and access for voice recordings. | Owner |
 
 ## Resolved
 
 | ID | Question | Resolution |
 |---|---|---|
-| OQ-013 | Simulated date | DEC-0008: every scenario declares its simulated date and season context. |
-| OQ-014 | How escalation works in a session | DEC-0004: escalation followed by closing communication with the member is a valid endpoint. |
-| OQ-015 | Text or voice first | DEC-0007: voice is the primary modality. |
-| OQ-016 | Assessment scale | DEC-0005: five internal classifications, with separate presentation to learners. |
-| OQ-017 | Rule enforcement classes | DEC-0006: rule classes plus three system enforcement categories. |
+| OQ-003 | What good standing means | DEC-0009 (P2-3). Handling details in OQ-035 and OQ-038. |
+| OQ-006 | Late opt-outs before or after the charge | DEC-0009 (P2-7) |
+| OQ-008 | Notice of price changes | DEC-0009 (P2-10) |
+| OQ-012 | Overlapping payment plans / initial payment | DEC-0009 (P2-1, P2-2) |
+| OQ-013 | Simulated date | DEC-0008 |
+| OQ-014 | Escalation within a session | DEC-0004 |
+| OQ-015 | Text or voice | DEC-0007 |
+| OQ-016 | Assessment scale | DEC-0005 |
+| OQ-017 | Rule classes | DEC-0006 |
+| OQ-018 | Authority thresholds | DEC-0009 (P2-9). Standard transaction list in OQ-037. |
+| OQ-021 | Issued vs. delivered (R10) | DEC-0010 |
+| OQ-023 | Billing during review | DEC-0009 (P2-8). Standard-pathway hold authority in OQ-042. |
+| OQ-024 | Pinning the knowledge base version | DEC-0011 (whole knowledge base). Change-in-meaning flag in OQ-041. |
+| OQ-025 | Path-dependent applicability | DEC-0011 |
+| OQ-026 | Card details by voice | DEC-0009 (P2-5) |

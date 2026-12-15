@@ -14,6 +14,7 @@ The Baltimore Blaze is a fictional professional basketball organization. All org
 | `briefs/` | Framing briefs and working packages that come before drafting a document. | Collaborators |
 | `decisions/` | Decision log. One record per significant decision. | Everyone |
 | `research/` | External benchmarks, each with source and verification status. Never treated as Blaze policy. | Designers |
+| `document-register.md` | All existing and planned ORG, POL, PRO and SVC documents, with status and prototype relevance. | Everyone |
 | `glossary.md` | Canonical terminology. | Everyone |
 | `open-questions.md` | Unresolved questions, each with an owner and what it blocks. | Everyone |
 

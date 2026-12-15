@@ -1,7 +1,7 @@
 ---
 id: BRIEF-POL-002
 title: POL-002 Payments & Financial Commitments — framing brief
-status: proposed
+status: closed            # decisions recorded in DEC-0009
 date: 2026-12-12
 prepared_by: Claude
 for_review_by: Project owner, GPT

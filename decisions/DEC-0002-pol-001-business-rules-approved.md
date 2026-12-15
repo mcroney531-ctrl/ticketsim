@@ -4,6 +4,7 @@ title: POL-001 Membership Agreements & Renewals — business rules and renewal c
 status: accepted
 date: 2026-12-12
 decided_by: Project owner
+amended_by: [DEC-0010]
 affects: [POL-001]
 related: [OQ-001, OQ-002, OQ-003, OQ-004, OQ-005, OQ-006, OQ-007, OQ-008, OQ-009, OQ-010, OQ-011, OQ-012]
 ---
@@ -36,7 +37,7 @@ Recorded as approved. Rule IDs are provisional until the formal POL-001 document
 7. Renewal eligibility requires the account to be in good standing.
 8. Late opt-out requests require supervisor review.
 9. Playoff tickets are a separate purchase commitment.
-10. If issuance of the required renewal notice cannot be verified, the representative refers the renewal for review rather than automatically enforcing the commitment.
+10. *(Refined by DEC-0010: now depends on verified successful **delivery**.)* Original wording: If issuance of the required renewal notice cannot be verified, the representative refers the renewal for review rather than automatically enforcing the commitment.
 
 ## Approved annual calendar
 

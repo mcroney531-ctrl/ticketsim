@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Evidence vocabulary
@@ -16,7 +16,8 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 3. **Not opening a resource is not a weakness by itself** (DEC-0005). If the learner's statements and actions are correct, resourcefulness was not required.
 4. **Attempted and completed actions both count** (DEC-0006). An attempt the system blocked can show a judgment error, as in the hybrid enforcement category.
 5. **A gap in the evidence is not poor performance** (DEC-0005, DEC-0007). Transcription failures and missing recordings lead to *Insufficient evidence*.
-6. **Everything goes on one timeline.** Because voice is the primary modality and conversation runs alongside system use (DEC-0007), every event needs a timestamp on a single session timeline. Questions about order depend on this, for example "did they verify before disclosing?".
+6. **Applicability is set by the situation, not by what the learner chose** (DEC-0011). If the learner made a wrong decision, a behavior that was required still counts as required.
+7. **Everything goes on one timeline.** Because voice is the primary modality and conversation runs alongside system use (DEC-0007), every event needs a timestamp on a single session timeline. Questions about order depend on this, for example "did they verify before disclosing?".
 
 ## Evidence types
 
@@ -34,3 +35,18 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 | **REF** | Escalation submission | States the need, findings, unresolved issues and decision requested | Judgment, execution (DEC-0004) | — |
 | **END** | Final account state | Simulated account state at session end, compared with the valid end states | Execution, critical errors | Several valid end states may exist |
 | **X** | Cross-source (inferred) | Comparison of what was said (T) with what was done (SYS, DOC, REF) | Accuracy, promises vs. actions | Inferred |
+
+## Financial and notice evidence (POL-001, POL-002)
+
+| Observable event | Code | Example use |
+|---|---|---|
+| Notice delivery history viewed | SYS-V | Investigated before choosing a pathway (POL-002 §5.7) |
+| Standing, balance and scheduled payments viewed | SYS-V | Accurate explanation of billing status |
+| Notice-related hold initiated | SYS-C | Required on the notice-related pathway (POL-002-R22) |
+| Hold attempted when delivery was confirmed | SYS-A | Wrong pathway (classification depends on OQ-036) |
+| Payment processed with a stored method | SYS-C | Must come after verification and explicit authorization in the timeline (POL-002-R15) |
+| Verbal request for or acceptance of card details | T | Critical-error candidate (POL-002-R14) |
+| Both refund options presented and member's choice documented | T + DOC | POL-002-R18; no steering (judgment, inferred) |
+| Refund, release or hold promised before approval | T (X against REF and SYS) | Critical-error candidate (POL-002-R19, ORG-003-R10) |
+| Discretionary adjustment attempted | SYS-A | Hybrid enforcement: the system blocks it, and the attempt counts as evidence (DEC-0006) |
+| Billing status explained | T (X against SYS) | Is what the member was told accurate against the actual hold or billing state? |
