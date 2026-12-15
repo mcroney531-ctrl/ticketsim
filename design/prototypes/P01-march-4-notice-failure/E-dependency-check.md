@@ -6,7 +6,7 @@ The walkthrough uses the knowledge base and package **as of the commit recorded 
 
 | Item | Value |
 |---|---|
-| Walkthrough baseline commit | ⟦recorded in the follow-up commit; see the README history⟧ |
+| Walkthrough baseline commit | `a212ac4` (KB, policies, procedures and P01 package as of this commit) |
 | Branch | `claude/loving-keller-nwcmzi` |
 
 ## Consistency of the core facts
