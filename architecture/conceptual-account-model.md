@@ -2,7 +2,7 @@
 id: ARC-001
 title: Conceptual account and season model
 status: draft
-version: 0.3.1
+version: 0.4.0
 ---
 
 # Conceptual account and season model
@@ -15,7 +15,7 @@ This document lists the business entities and relationships that the policies re
 |---|---|---|---|
 | **Account** | The member's relationship with the Blaze across seasons. Identified by its **Member ID**. | Member ID (identifies the account, does not verify the caller); standing; restrictions | POL-002-R08, R16 |
 | **Account holder** | The person responsible for the account. | Has their own registered contact methods. Full authority (POL-007-R06). | POL-007 |
-| **Registered contact method** | An email address or phone number registered to a specific person on the account. | Verification codes go only to these (POL-007-R05). The renewal notice goes to the account's email. Email updates follow POL-007-R09 (DEC-0020). Changes to verification methods are still open (OQ-055). | POL-007, POL-001-R12 |
+| **Registered contact method** | An email address or phone number registered to a specific person on the account. | Verification codes go only to these (POL-007-R05). They are separate from the account contact email, where the renewal notice goes. Updating that email (POL-007-R09, DEC-0020) changes the contact email only and doesn't add, remove or replace a registered method (DEC-0026). Other changes to verification methods are still open (OQ-055). | POL-007, POL-001-R12 |
 | **Verification event** | One verification attempt: code sent to which method, result, who was verified. | Identity only. Authorization is checked separately (POL-007-R02). | POL-007-R04 |
 | **Authorized user** | A person the account holder designates. | Permissions set out in POL-007-R06: membership and ticket details, exchanges and transfers. No financial, opt-out, hold or cancellation authority. Verifies with their own registered contact. | POL-007-R06, R07 |
 | **Membership** | One product for **one season**. | Product, season, seats or selections, agreed price (locked once final), status | ORG-002, POL-002-R23 |

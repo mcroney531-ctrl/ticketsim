@@ -2,7 +2,7 @@
 id: PRO-007
 title: Documenting an Interaction
 status: draft
-version: 0.2.0
+version: 0.3.0
 owner: Member Services Supervisor
 implements: [POL-008-R01, POL-002-R14, POL-002-R18]
 ---
@@ -11,6 +11,7 @@ implements: [POL-008-R01, POL-002-R14, POL-002-R18]
 DRAFTING NOTE (remove before approval of document text)
 - The seven elements come from DEC-0022 (approved). The examples column and the "Writing the note" tips are proposed guidance.
 - GPT reviewed v0.1.0 at 57942ba. This version (v0.2.0) has not been reviewed.
+- v0.3.0: automatically recorded information doesn't need repeating; repeating it is no longer prohibited (DEC-0026 §5).
 -->
 
 # PRO-007 — Documenting an Interaction
@@ -21,7 +22,7 @@ DRAFTING NOTE (remove before approval of document text)
 
 ## What to cover
 
-You do not need a separate entry for each element. Do not re-enter anything the CRM already records automatically, such as verification events, holds or the timestamps of completed transactions.
+You do not need a separate entry for each element. Information the CRM records automatically, such as verification events, holds or the timestamps of completed transactions, doesn't need repeating. Repeat part of it only where the note needs it to be understandable or to give context.
 
 | Element | Examples |
 |---|---|

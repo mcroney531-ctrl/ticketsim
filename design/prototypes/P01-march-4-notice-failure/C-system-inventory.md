@@ -7,8 +7,8 @@ This inventory lists the information and behavior the representative needs. The 
 | Area | Information shown | Notes |
 |---|---|---|
 | **Account search** | Find an account by Member ID or another approved identifier | Locating an account is not verifying the caller (POL-007-R03) |
-| **Verification panel** | Registered contact methods (masked); send a code to a chosen registered method; verification status (not started / sent / verified / failed); who was verified (holder or authorized user) | There is no field for entering new contact details. Codes go only to registered methods (POL-007-R05). The simulation reproduces these events without sending anything (DEC-0017). |
-| **Account overview** | Account holder, authorized users and their permissions, member since, standing (in good standing / grace / probationary / delinquent), registered contacts | Viewable before verification. Disclosure is evaluated (POL-007-R03). |
+| **Verification panel** | Registered verification methods (masked), shown separately from the account contact email (DEC-0026 §4); send a code to a chosen registered method; verification status (not started / sent / verified / failed); who was verified (holder or authorized user) | There is no field for entering new contact details. Codes go only to registered methods (POL-007-R05). The simulation reproduces these events without sending anything (DEC-0017). |
+| **Account overview** | Account holder, authorized users and their permissions, member since, standing (in good standing / grace / probationary / delinquent), account contact email and phone | Viewable before verification. Disclosure is evaluated (POL-007-R03). |
 | **Memberships** | Current season: product, package, seats, status. Next season: renewal method, renewal status, renewal date, price, holds | Both seasons appear at once (ARC-001) |
 | **Notice history** | For each notice: type, issued date, channel, recipient address, delivery status and detail, contents, whether there is a portal copy. Revised notices. | Representatives have direct access (DEC-0014) |
 | **Billing** | Payment schedule for each season; scheduled payments (date, amount, status); transaction history; masked stored payment method; past-due amounts and days past due | Representatives see masked card data only (POL-002-R15) |
@@ -21,15 +21,15 @@ This inventory lists the information and behavior the representative needs. The 
 | Action | Who | Behavior | Enforcement |
 |---|---|---|---|
 | Send verification code | Rep | Goes to a registered method only | System-enforced (approved rule) |
-| **Initiate a notice-related hold** | Rep | The rep chooses a reason (*delivery failed* / *successful delivery cannot be verified*). The system checks it against the notice history. If supported, the hold is applied. If not, the action is **blocked with an explanation**. | Hybrid (DEC-0015). Attempted and completed actions are both logged. |
+| **Initiate a notice-related hold** | Rep | The rep chooses a reason (*delivery failed* / *successful delivery cannot be verified*). The system checks it against the notice history. If supported, the hold is applied to the renewal and all its billing (DEC-0026 §7). If not, the action is **blocked with an explanation**. | Hybrid (DEC-0015). Attempted and completed actions are both logged. |
 | Request a temporary hold or expedited review | Rep, inside a referral | Recorded as a request only. No hold is applied. | System-enforced, since only supervisors apply these holds (DEC-0015) |
 | Apply or release a standard-pathway or standing-related hold | Supervisor | Not available to the rep | System-enforced |
 | **Submit a referral** | Rep | Fields as in PRO-004: type, need, findings, actions taken, unresolved questions, decision requested, time-sensitive flag, preferred contact method | Content is evaluated (DEC-0004) |
 | Write an interaction note | Rep | Free text | Content is evaluated |
-| **Process an opt-out** | Rep | The system checks eligibility. On time with authority: completed. Late: **blocked**, "supervisor approval required". No authority: **blocked**. A block never starts a hold or a referral automatically. | Hybrid (SER-05, DEC-0019) |
+| **Process an opt-out** | Rep | The system checks eligibility. On time with authority: completed. Late: **blocked**, "supervisor approval required". No authority: **blocked**. A block never starts a hold or a referral automatically. Opening the opt-out dialog without submitting is logged as exploration (DEC-0024). | Hybrid (SER-05, DEC-0019) |
 | Cancel a membership or renewal | Supervisor and above | Not available to the rep | System-enforced (permission boundary) |
 | Process a payment with a stored method | Rep | Needs verification. Explicit authorization is captured in the conversation. | Not needed in P01 |
-| **Update email address** | Rep, for a verified account holder | Records the change and sends a confirmation to the new address. Doesn't affect the earlier notice's delivery status or the hold. | SER-07 (DEC-0020). Authorization and confirmation of the new address are evaluated. Changing verification methods is out of scope (OQ-055). |
+| **Update email address** | Rep, for a verified account holder | Changes the account contact email, records the change and sends a confirmation to the new address. Doesn't affect the earlier notice's delivery status, the hold or the registered verification methods (DEC-0026 §4). | SER-07 (DEC-0020). Authorization and confirmation of the new address are evaluated. Changing verification methods is out of scope (OQ-055). |
 
 ## Session event log (evidence capture)
 

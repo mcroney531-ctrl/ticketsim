@@ -1,4 +1,4 @@
-# E. Dependency check (updated after DEC-0019 to DEC-0025)
+# E. Dependency check (updated after DEC-0019 to DEC-0026)
 
 ## Walkthrough baseline
 
@@ -20,7 +20,9 @@ The walkthrough uses the knowledge base and package **as of the commit recorded 
 | Opt-out action | A late request submitted through the opt-out action is **blocked** (SER-05). No hold or referral starts automatically. ✓ |
 | Caller authority | Account holder. Can opt out, request holds and update the email address. ✓ |
 | Verification | The registered mobile works. The registered email is dead. Codes can't be sent to the personal email (SER-01). ✓ |
-| Email update | Allowed after verification through the mobile (DEC-0020). It doesn't change the bounced notice's status or the hold. A confirmation is sent to the new address. ✓ |
+| Email update | Allowed after verification through the mobile (DEC-0020). It changes the account contact email only: not the bounced notice's status, the hold or the registered verification methods (DEC-0026 §4). A confirmation is sent to the new address. ✓ |
+| Hold scope | The hold covers the renewal and all its billing (POL-001 §5.5, POL-002-R22, DEC-0026 §7). ✓ |
+| Written hold confirmation | None exists. This is an intentional design state: the representative confirms the hold verbally and doesn't promise a written one (DEC-0026 §6). ✓ |
 | Follow-up contact | Mobile, or the new email if it was updated. ✓ |
 | Expedited flag | Not required once the hold is applied, and nothing else is urgent (DEC-0021). The referral still records the original urgency. ✓ |
 | Documentation reference | The seven elements (POL-008-R01). ✓ |
@@ -36,12 +38,12 @@ The walkthrough uses the knowledge base and package **as of the commit recorded 
 
 | ID | Item | Why it doesn't block |
 |---|---|---|
-| OQ-055 | Can an updated email receive verification codes? | P01 verifies through the mobile before any update. Nothing in the call depends on verifying again. |
+| OQ-055 | Changes to registered verification methods | Updating the contact email doesn't change verification methods (DEC-0026 §4), so the email update in P01 doesn't touch OQ-055. P01 verifies through the mobile. |
 | OQ-047 | Alternative delivery, and how to respond to repeated bounces | Only the optional variant raises it. The baseline doesn't. |
 | OQ-051 | Delivered to an address the member no longer uses | Not this case. Here the email bounced. |
 | OQ-054 | Formal knowledge base release tagging | The baseline commit is recorded above. |
 | OQ-043, OQ-045 | Silver package and pricing | The placeholder figures are enough for a paper walkthrough. |
-| OQ-031 (remainder) | Procedure for releasing the hold | The member is told they'll be notified before billing resumes. |
+| OQ-031 (remainder) | Procedure for releasing the hold | The member is told they'll be notified before billing resumes. What may be said if the member asks about denial is set (DEC-0026 §6). |
 
 ## Things to watch during the walkthrough
 

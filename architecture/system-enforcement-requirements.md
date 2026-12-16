@@ -19,7 +19,7 @@ This file lists how the simulated systems apply organizational rules. It is **no
 | SER-04 | Standing-related hold | System-enforced | Applied automatically at renewal processing. Representatives cannot override it. | POL-001-R07 | DEC-0015 |
 | SER-05 | Process renewal opt-out | Hybrid | An eligible on-time request from a caller with authority is completed. A late request is **blocked** with "supervisor approval required". A caller without authority is **blocked**. Blocking never automatically starts a hold or a referral. | POL-001-R04, R05, R08, POL-007-R06 | DEC-0019 |
 | SER-06 | Cancel membership or renewal | System-enforced | Not available to representatives. | ORG-003-R04 | DEC-0015 |
-| SER-07 | Update email address | System-enforced (partly) | Requires a verified account holder. The change is recorded and a confirmation is sent to the new address. It doesn't change notice delivery status or holds. Explicit authorization and confirming the new address are **evaluated**, not enforced. | POL-007-R09 | DEC-0020 |
+| SER-07 | Update email address | System-enforced (partly) | Requires a verified account holder. The change is recorded and a confirmation is sent to the new address. It doesn't change notice delivery status, holds or the registered verification methods, which are separate from the account contact email (DEC-0026). Explicit authorization and confirming the new address are **evaluated**, not enforced. | POL-007-R09 | DEC-0020 |
 | SER-08 | Discretionary financial adjustment | System-enforced | Not available to representatives. Any attempt is recorded. | ORG-003-R06 | DEC-0006 |
 
 ## Evidence capture (all actions)

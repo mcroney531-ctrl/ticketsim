@@ -2,7 +2,7 @@
 id: PRO-009
 title: Updating a Member's Email Address
 status: draft
-version: 0.1.0
+version: 0.2.0
 owner: Member Services Supervisor
 implements: [POL-007-R09]
 ---
@@ -10,6 +10,7 @@ implements: [POL-007-R09]
 <!--
 DRAFTING NOTE (remove before approval of document text)
 - Follows DEC-0020 (approved). Updating registered verification methods is out of scope (OQ-055).
+- v0.2.0: the contact email and verification methods are separate (DEC-0026 §4).
 -->
 
 # PRO-009 — Updating a Member's Email Address
@@ -26,6 +27,7 @@ DRAFTING NOTE (remove before approval of document text)
    - Future emails will go to the new address.
    - The update doesn't change the delivery status of notices already sent.
    - It doesn't remove any hold on the account.
+   - It changes the contact email only. The methods used to send verification codes stay as they are.
 6. **Document** the update as part of the interaction (PRO-007).
 
 ## If the member declines

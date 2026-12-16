@@ -32,7 +32,7 @@ This register lists every organizational document, both existing and planned. "P
 | POL-004 | Ticket Exchanges & Transfers | planned | |
 | POL-005 | Seating & Accessibility Accommodations | planned | |
 | POL-006 | Exceptions & Discretionary Adjustments | planned | |
-| POL-007 | Account Verification & Information Security | proposed v0.2.0 (V-1 to V-3 and email updates approved; V-4 to V-7 open) | ✓ |
+| POL-007 | Account Verification & Information Security | proposed v0.3.0 (V-1 to V-3 and email updates approved; contact email vs verification methods clarified, DEC-0026; V-4 to V-7 open) | ✓ |
 | POL-008 | Member Service & Documentation Standards | partial draft v0.2.0 (follow-up, expediting and documentation standards approved) | ✓ |
 
 ## Procedures (PRO)
@@ -45,8 +45,8 @@ This register lists every organizational document, both existing and planned. "P
 | PRO-004 | Referring a Request for Review (**draft v0.2.0**) | ORG-003-R09, POL-001 §7 | ✓ |
 | PRO-005 | Resolving a Past-Due Payment | POL-002-R09 to R15 | |
 | PRO-006 | Processing an Authorized Refund or Account Credit | POL-002-R17 to R19 | |
-| PRO-007 | Documenting an Interaction (**draft v0.2.0**) | POL-008 | ✓ |
-| PRO-009 | Updating a Member's Email Address (**draft v0.1.0**) | POL-007-R09 | ✓ |
+| PRO-007 | Documenting an Interaction (**draft v0.3.0**) | POL-008 | ✓ |
+| PRO-009 | Updating a Member's Email Address (**draft v0.2.0**) | POL-007-R09 | ✓ |
 | PRO-008 | Consulting Ticketing Operations | ORG-003-R05, R08 | depends on OQ-020 |
 
 ## Service guidance (SVC)
@@ -56,7 +56,7 @@ This register lists every organizational document, both existing and planned. "P
 | SVC-001 | Explaining Financial Commitments and Payment Plans | POL-002 §3, R01 to R06 | |
 | SVC-002 | Refund and Credit Conversations (presenting options without steering) | POL-002-R18, R19 | |
 | SVC-003 | Recommending the Right Membership | ORG-002 §4 | |
-| SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.1.0**) | ORG-003-R10, POL-001 §7 | ✓ |
+| SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.2.0**) | ORG-003-R10, POL-001 §7 | ✓ |
 | SVC-005 | Conversations About Missed Payments | POL-002 §5.3 | |
 | SVC-006 | Handling Renewal Disputes (**draft v0.2.0**) | POL-001-R08, R10 | ✓ |
 

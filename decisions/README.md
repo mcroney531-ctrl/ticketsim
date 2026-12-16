@@ -29,3 +29,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0023](DEC-0023-portal-only-notice-clarification.md) | Portal-only notice is not successful delivery (clarification) | Accepted | 2026-12-15 |
 | [DEC-0024](DEC-0024-exploration-attempted-completed-actions.md) | Exploration, attempted and completed actions (assessment principle) | Accepted | 2026-12-15 |
 | [DEC-0025](DEC-0025-simulated-member-silence-behavior.md) | Simulated member silence behavior (member guideline) | Accepted | 2026-12-15 |
+| [DEC-0026](DEC-0026-p01-walkthrough-findings.md) | Decisions from the first P01 walkthrough | Accepted | 2026-12-16 |

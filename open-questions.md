@@ -25,7 +25,7 @@ Broader policy work is paused while the P01 prototype is prepared (DEC-0018). **
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-031 | Specification | **Releasing a notice-related hold.** What the member is told was decided in DEC-0016. Still open: the procedure for releasing the hold, revised billing schedules, and any new notice or decision window after review. | POL-001-R10, POL-002-R22 | Owner |
+| OQ-031 | Specification | **Releasing a notice-related hold.** What the member is told was decided in DEC-0016. Still open: the procedure for releasing the hold, revised billing schedules, and any new notice or decision window after review. What representatives may say if asked about a denial is set in DEC-0026 §6. | POL-001-R10, POL-002-R22 | Owner |
 | OQ-047 | Specification | **Alternative delivery arrangements** (DEC-0014). Also: should repeated email bounces, for example on installment receipts, prompt any action? See the optional variant in P01. | POL-001-R12 | Owner |
 | OQ-051 | Specification | **Delivered to an address the member no longer uses.** The email reached an old address that is still on file and did not bounce. Under DEC-0014 that is successful delivery. Is it always the standard pathway, or can it be referred for discretion? PRO-003 currently refers it with findings. | POL-001-R10, R12 | Owner |
 | OQ-004 | Specification | **Consent to auto-renew.** When and how is consent captured? Does it carry over between seasons? What happens if no consent is on record? | POL-001-R01 | Owner + GPT |
@@ -56,7 +56,7 @@ Broader policy work is paused while the P01 prototype is prepared (DEC-0018). **
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
 | OQ-046 | Specification | **The rest of POL-007.** V-1 to V-3 were decided in DEC-0017. Still open: V-2 details (verification interface, code expiry, retries, how a registered method is chosen); V-4 alternative process when verification fails; V-5 third parties; V-6 protecting information during a conversation; V-7 verification for portal requests. | POL-007, PRO-001 | Owner + GPT |
-| OQ-055 | Specification | **Changes to registered verification methods.** Is a verification method changed when the email is updated (DEC-0020)? Can the new address receive verification codes? This is a separate security decision. | POL-007-R09, SER-07 | Owner |
+| OQ-055 | Specification | **Changes to registered verification methods.** Is a verification method changed when the email is updated (DEC-0020)? Can the new address receive verification codes? This is a separate security decision. Interim (DEC-0026 §4): updating the contact email does not change verification methods. | POL-007-R09, SER-07 | Owner |
 | OQ-007 | Specification | **Opt-out channels.** Who may opt out was decided in DEC-0017 (account holder only). Still open: whether email, voicemail or messages to staff count as opt-out requests. | POL-001-R05 | Owner |
 
 ## DS-6 — Products, renewal changes and benefits

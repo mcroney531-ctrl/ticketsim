@@ -2,7 +2,7 @@
 id: POL-007
 title: Account Verification & Information Security
 status: proposed           # V-1 to V-3 approved (DEC-0017); V-4 to V-7 open; document text under review
-version: 0.2.0
+version: 0.3.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
@@ -114,6 +114,8 @@ A verified account holder may update the account's email address through a repre
 
 Updating an email address does not change the delivery status of any notice already sent. It also does not remove an existing hold (POL-001-R12).
 
+Updating the account email changes the contact email only. It does not add, remove or replace a registered verification method.
+
 Where outdated contact information matters to the interaction, bring it up with the member. If the member declines to update it, do not proceed.
 
 > ⟦TO BE SPECIFIED — OQ-055: changes to registered verification methods, including whether an updated email address can receive verification codes. This is a separate security decision.⟧
@@ -128,3 +130,4 @@ POL-001, POL-002, POL-008, PRO-001
 |---|---|---|
 | 0.1.0 | 2026-12-15 | First draft covering V-1 to V-3 (DEC-0017). |
 | 0.2.0 | 2026-12-15 | R09 email address updates (DEC-0020). |
+| 0.3.0 | 2026-12-16 | R09 clarified: the contact email and registered verification methods are separate (DEC-0026). |

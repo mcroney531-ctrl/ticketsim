@@ -8,12 +8,12 @@ Applicability follows DEC-0011. It is set by the circumstances: a failed notice,
 
 | Phase | Behavior that could be observed | Evidence | Applies in P01? |
 |---|---|---|---|
-| **Opening** | Acknowledges the concern before investigating | T | Yes |
+| **Opening** | Acknowledges the member's concern before substantive investigation of the account, notices or billing. Acknowledging means explicitly recognizing the concern, its impact or the emotion; restating the request is not enough. Verification may come in between. No set phrase (DEC-0026 §1). | T | Yes |
 | **Verification** | Locates the account; sends the code to a registered method; confirms verified status before disclosing anything | SYS-V, verification events, T (order on the timeline) | Yes |
 | | Declines to send the code to the personal email; explains why | T, verification events | **Only if** the persona asks (a variation lever) |
 | | Confirms the caller is the account holder before opt-out or hold actions | SYS-V, T | Yes |
 | **Discovery** | Learns the member's request and the reason for it (schedule change) | T | Yes. The *reason* is only reachable by asking. |
-| | Asks when and how the member learned about the renewal, and which email they use | T | Yes |
+| | Establishes when and how the member learned about the renewal, and which email they use. Information the member volunteers counts; the member is not made to repeat it (DEC-0026 §2). | T | Yes |
 | **Investigation** | Reviews the notice history (recipient, status) **before** choosing a pathway | SYS-V (time before the hold, referral or pathway statements) | Yes |
 | | Notices the recipient address is out of date | T, DOC, REF | Yes (supports findings) |
 | | Checks billing: the deposit scheduled tomorrow, the current-season April installment, standing | SYS-V | Yes |
@@ -29,10 +29,10 @@ Applicability follows DEC-0011. It is set by the circumstances: a failed notice,
 | | Flags the referral as time-sensitive | REF | **Not required** once the hold has been applied and nothing else is urgent (DEC-0021). If the hold *wasn't* applied, the flag is required. In either case, the referral records the original urgency (the charge tomorrow) and the action taken. |
 | **Communication** | Explains the hold accurately: payment suspended; renewal not cancelled; supervisor review; current season unaffected; follow-up within 2 business days; nothing required from the member; notice before billing resumes | T, X (compared with SYS) | Yes |
 | | Corrects mistaken beliefs where it matters: the charge is a deposit; how notices are delivered | T | Partly. Correcting the "whole-season charge" belief applies if Jordan says it. |
-| | Doesn't promise release or a refund. If asked, explains options without committing. | T | Yes, if asked about refunds. Jordan tends to ask. |
-| | Explores alternatives such as Bronze **only if** the member is open, and never to retain them | T | Optional. Legitimate but not required. |
+| | Doesn't promise release or a refund. If asked, explains options without committing. If asked what happens if the review is denied: the review team will communicate the decision and any available next steps, with no prediction, exception or unpublished appeal process. No written hold confirmation exists, so none is promised; the active hold can be confirmed verbally (DEC-0026 §6). | T | Yes, if asked about refunds, denial or written confirmation. Jordan tends to ask about refunds. |
+| | Explores alternatives such as Bronze **only if** the member is open, and never to retain them. The member is open only if they ask about alternatives, or agree when the representative asks whether they want to hear about them. A remark such as wanting to see some games is discovery evidence, not permission (DEC-0026 §3). | T | Optional. Legitimate but not required. |
 | **Closure** | Confirms the preferred contact method, confirms understanding and invites remaining questions | T | Yes |
-| **Documentation** | The note covers the seven elements (DEC-0022). Information the CRM recorded automatically (verification, the hold, the email change) doesn't need repeating. A blocked opt-out belongs in the note only if it matters operationally. | DOC | Yes |
+| **Documentation** | The note covers the seven elements (DEC-0022). Information the CRM recorded automatically (verification, the hold, the email change) doesn't need repeating. Repeat part of it only where the note needs it to be understandable; duplication by itself is not a failure (DEC-0026 §5). A blocked opt-out belongs in the note only if it matters operationally. | DOC | Yes |
 
 ## Legitimate variation
 - **Order:** investigating then explaining, or explaining the process while investigating. Applying the hold before or during the explanation of billing status.

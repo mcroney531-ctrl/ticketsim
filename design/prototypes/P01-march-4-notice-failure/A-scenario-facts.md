@@ -26,8 +26,9 @@
 | Member ID | BLZ-204817 | [SCENARIO] (format illustrative) |
 | Member since | 2023–24 season | [SCENARIO] |
 | Authorized user | Morgan Ellis (spouse). Not the caller. | [SCENARIO] |
-| Registered contact: email | jordan.ellis@harborfreight-logistics.example. Former work address, deactivated December 31, 2026. | [SCENARIO] |
-| Registered contact: mobile | (410) 555-0148. Working. | [SCENARIO] |
+| Account contact email | jordan.ellis@harborfreight-logistics.example. Former work address, deactivated December 31, 2026. Notices are sent here. | [SCENARIO] |
+| Mobile | (410) 555-0148. Working. | [SCENARIO] |
+| Registered verification methods | Mobile (410) 555-0148 (works). Email jordan.ellis@harborfreight-logistics.example (dead: a code sent there fails). These are separate from the account contact email. Updating the contact email does not change them (DEC-0026 §4; changes to verification methods are OQ-055). | [SCENARIO] / [RULE] DEC-0026 |
 | Current personal email | Not on file | [SCENARIO] |
 | Auto-renew consent | On record, captured at the original purchase (August 2023) | [SCENARIO] (how consent is captured is undecided, OQ-004) |
 | Standing | **Good standing**, both at the February 1 check and today. No disputes, no restrictions. | [SCENARIO], consistent with POL-002-R08 |
@@ -89,5 +90,5 @@ The delivery status is **failed**, so this is a **notice-related review** under 
 
 - The representative may initiate the hold. The reason "delivery failed" passes the system's validation.
 - The request goes to a supervisor.
-- The charge is held.
+- The charge is held. The hold covers the renewal and all its billing: the March 5 deposit and the nine installments (DEC-0026 §7).
 - No refund applies, because the call comes before the charge.
