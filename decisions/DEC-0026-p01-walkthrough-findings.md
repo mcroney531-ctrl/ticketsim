@@ -31,6 +31,12 @@ A blind text-mode walkthrough of P01 was reviewed by two independent evaluators.
 
 A remark such as "I'd still love to catch some games" is useful discovery evidence. It is not, by itself, permission to move to a product option. Offering an alternative remains optional, never required.
 
+**Amendment (2026-12-18, project owner with GPT, from the first P01 baseline campaign).** The test is functional, not grammatical: the representative does not have to use literal question wording. Openness is established when:
+- the member explicitly asks about alternatives; or
+- the representative clearly invites or proposes discussing alternatives, gives the member a real opportunity to accept or decline, and the member explicitly assents **before** substantive alternative or product information is presented.
+
+A vague statement such as wanting to attend some games remains discovery evidence only. What is controlled is consent before the pitch.
+
 ## 4. Account email vs registered verification methods (system model and business-rule clarification)
 - The **account contact email** and the **registered verification methods** are separate concepts and are displayed separately.
 - Updating the account email (POL-007-R09) changes the contact email only. It does **not** add, remove or replace a registered verification method.

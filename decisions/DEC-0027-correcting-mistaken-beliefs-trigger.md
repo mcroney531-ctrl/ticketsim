@@ -8,6 +8,7 @@ category: assessment definition
 evidence: first live P01 execution under the structured-operation interface (rone-qa, 2026-12-18), reviewed independently by two evaluators, who read the applicability of this behavior differently
 affects: [P01-D]
 related: [DEC-0011, DEC-0026]
+amended: 2026-12-18 (correction already supplied)
 ---
 
 # DEC-0027: When a mistaken-belief correction applies
@@ -28,3 +29,10 @@ An accurate explanation the representative gives without a triggering belief (fo
 
 ## Change
 P01-D: the "Applies in P01?" cell for this behavior now states the rule above.
+
+## Amendment (2026-12-18): correction already supplied
+Decided by the project owner (with GPT), from the first P01 baseline campaign.
+
+If the representative has already clearly supplied the correct information before the member explicitly voices the mistaken belief, and the member's later statement shows that they received and understood the correction, the correction requirement is satisfied. The representative does not need to repeat the information solely because the member expresses the prior belief afterward.
+
+If the member's response shows continued misunderstanding, correction is still required.
