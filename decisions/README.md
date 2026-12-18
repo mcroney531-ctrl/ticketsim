@@ -31,3 +31,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0025](DEC-0025-simulated-member-silence-behavior.md) | Simulated member silence behavior (member guideline) | Accepted | 2026-12-15 |
 | [DEC-0026](DEC-0026-p01-walkthrough-findings.md) | Decisions from the first P01 walkthrough | Accepted | 2026-12-16 |
 | [DEC-0027](DEC-0027-correcting-mistaken-beliefs-trigger.md) | When a mistaken-belief correction applies (assessment definition) | Accepted | 2026-12-18 |
+| [DEC-0028](DEC-0028-applicability-of-possible-actions.md) | Applicability of possible and exploratory actions (assessment definition) | Accepted | 2026-12-18 |

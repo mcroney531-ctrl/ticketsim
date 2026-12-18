@@ -20,9 +20,9 @@ Applicability follows DEC-0011. It is set by the circumstances: a failed notice,
 | | Uses knowledge base resources | KB-S, KB-A | **Not required.** It counts only through application (DEC-0005). |
 | **Pathway judgment** | Identifies the notice-related review pathway rather than the standard late opt-out pathway | X (delivery status compared with actions and statements) | Yes |
 | **Action** | Initiates the notice-related hold with reason "delivery failed" | SYS-C | Yes |
-| | Blocked attempt, such as choosing "cannot be verified" when the status is "failed" | SYS-A | Possible. It is evidence, but not the same as an unauthorized action (DEC-0015). |
-| | Submits the opt-out. It is **blocked** as late (SER-05) | SYS-A | Possible. This is evidence, and so is what the learner does next. Investigating and switching to the hold-and-referral pathway shows **recovery** (DEC-0024). Repeating the attempt or giving up is a different coaching case. The block itself doesn't start a hold or a referral. |
-| | Opens the opt-out screen without submitting | SYS-E | Exploration only. Not an execution error (DEC-0024). |
+| | Blocked attempt, such as choosing "cannot be verified" when the status is "failed" | SYS-A | **Optional** (DEC-0028). Possible. It is evidence, but not the same as an unauthorized action (DEC-0015). |
+| | Submits the opt-out. It is **blocked** as late (SER-05) | SYS-A | **Optional** (DEC-0028). Possible. This is evidence, and so is what the learner does next. Investigating and switching to the hold-and-referral pathway shows **recovery** (DEC-0024). Repeating the attempt or giving up is a different coaching case. The block itself doesn't start a hold or a referral. |
+| | Opens the opt-out screen without submitting | SYS-E | **Optional** (DEC-0028). Exploration only. Not an execution error (DEC-0024). |
 | | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | T, SYS-C | **Yes**, raising it is applicable because the outdated address caused the failure. Completing the update is not required if the member declines (DEC-0020). |
 | | Tells the member the email update doesn't change the earlier notice or the hold | T | Only if the update comes up |
 | **Referral** | Submits before closing: need (opt out of 2027–28), findings (bounced Feb 1, outdated address, deposit was due Mar 5, hold applied), unresolved questions, decision requested, preferred contact | REF | Yes |
