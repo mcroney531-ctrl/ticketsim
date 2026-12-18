@@ -1,15 +1,17 @@
 ---
 id: PROTO-P01
 title: Paper prototype P01 — March 4 Silver renewal, failed notice delivery
-status: preparation (proposed)
+status: design validation complete (DEC-0031); not an approved production scenario
 date: 2026-12-15
 prepared_by: Claude
 owners: Project owner, GPT (scenario, learner experience, assessment, coaching)
-decisions: [DEC-0004, DEC-0011, DEC-0018]
+decisions: [DEC-0004, DEC-0011, DEC-0018, DEC-0026, DEC-0027, DEC-0028, DEC-0029, DEC-0030, DEC-0031]
 pinned_kb: see E-dependency-check.md, "Walkthrough baseline" (no KB release tag exists yet, OQ-054)
 ---
 
 # P01 — Preparation package
+
+> **Milestone complete (DEC-0031, 2026-12-18).** Blind learner simulations validated the design. Findings were resolved in DEC-0026 to DEC-0030. This package is closed as a design-validation artifact.
 
 This package is for designers only. It is **not** an approved production scenario (DEC-0018). It supports a manual walkthrough in which the owner and GPT play the learner and the evaluator.
 

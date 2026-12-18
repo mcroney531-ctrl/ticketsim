@@ -7,7 +7,7 @@ Questions are grouped into **decision sets**, each covering related items that s
 - **Concern:** a possible inconsistency with, or pressure on, an approved rule. Raised for discussion only. Approved rules stay as they are until the owner decides.
 - **Design:** an instructional or architectural decision that hasn't been made yet.
 
-Broader policy work is paused while the P01 prototype is prepared (DEC-0018). **No open item blocks the P01 walkthrough** (see P01 E-dependency-check).
+P01 design validation is complete (DEC-0031), and the pause on broader policy work in DEC-0018 has ended.
 
 ## DS-1 — Renewal calendar and individual schedules
 

@@ -1,5 +1,7 @@
 # E. Dependency check (updated after DEC-0019 to DEC-0026)
 
+> **Closed (DEC-0031).** P01 design validation is complete. The DEC-0027 to DEC-0030 changes are assessment definitions only, so the knowledge base facts checked below are unchanged.
+
 ## Walkthrough baseline
 
 The walkthrough uses the knowledge base and package **as of the commit recorded below**. No formal knowledge base release tag exists yet (OQ-054).

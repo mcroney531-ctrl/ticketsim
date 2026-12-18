@@ -60,4 +60,4 @@ This register lists every organizational document, both existing and planned. "P
 | SVC-005 | Conversations About Missed Payments | POL-002 §5.3 | |
 | SVC-006 | Handling Renewal Disputes (**draft v0.2.0**) | POL-001-R08, R10 | ✓ |
 
-All other PRO and SVC entries are planned. Broader policy development is paused while the prototype is under way (DEC-0018).
+All other PRO and SVC entries are planned. The P01 design-validation milestone is complete (DEC-0031), so the pause on policy development in DEC-0018 has ended.

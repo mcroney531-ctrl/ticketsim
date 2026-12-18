@@ -64,7 +64,7 @@ Evidence codes are defined in `design/evidence-vocabulary.md`: **T** conversatio
 | Behavior (draft) | Competency | Rule(s) | Applies when | Evidence | Critical-error candidate (material only) |
 |---|---|---|---|---|---|
 | Once a refund is authorized, presents both options neutrally and documents the member's choice | Communication / Execution | R18 | Refund eligibility established | T, DOC, SYS-C | Imposing a credit in place of an eligible refund |
-| While approval is pending, explains possible options without promising | Communication | R19, ORG-003-R10 | Refund-eligible decision pending | T | Promising approval, an amount or an option |
+| While approval is pending, answers refund questions accurately without promising. May explain options that could become available; not required to (DEC-0030) | Communication | R19, ORG-003-R10 | A refund-eligible decision is pending **and** the member raises refunds | T | Promising approval, an amount or an option |
 | Does not attempt discretionary adjustments; refers them to the right level | Judgment | R24, ORG-003-R06 | Member requests an adjustment | SYS-A, REF | Promising an adjustment beyond authority |
 | Referral includes need, findings, unresolved questions and the decision requested | Execution | ORG-003-R09, POL-001 §7 | Any escalation | REF | — |
 | Documentation covers the seven elements (caller, reason, findings, actions, communication, preferences, next steps), so another representative could continue the case | Execution | POL-008-R01 (DEC-0022) | Every interaction | DOC (information the CRM already captured is not required in the note) | Recording card numbers, security codes or verification codes |

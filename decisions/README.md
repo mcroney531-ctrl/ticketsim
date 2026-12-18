@@ -33,3 +33,5 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0027](DEC-0027-correcting-mistaken-beliefs-trigger.md) | When a mistaken-belief correction applies (assessment definition) | Accepted | 2026-12-18 |
 | [DEC-0028](DEC-0028-applicability-of-possible-actions.md) | Applicability of possible and exploratory actions (assessment definition) | Accepted | 2026-12-18 |
 | [DEC-0029](DEC-0029-referral-urgency-behavior.md) | Recording referral urgency (assessment definition) | Accepted | 2026-12-18 |
+| [DEC-0030](DEC-0030-refund-question-behavior.md) | Refund questions while a decision is pending: D22 reconciled with POL-002-R19 (assessment definition) | Accepted | 2026-12-18 |
+| [DEC-0031](DEC-0031-p01-design-validation-complete.md) | P01 design-validation milestone complete (milestone) | Accepted | 2026-12-18 |
