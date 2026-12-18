@@ -35,3 +35,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0029](DEC-0029-referral-urgency-behavior.md) | Recording referral urgency (assessment definition) | Accepted | 2026-12-18 |
 | [DEC-0030](DEC-0030-refund-question-behavior.md) | Refund questions while a decision is pending: D22 reconciled with POL-002-R19 (assessment definition) | Accepted | 2026-12-18 |
 | [DEC-0031](DEC-0031-p01-design-validation-complete.md) | P01 design-validation milestone complete (milestone) | Accepted | 2026-12-18 |
+| [DEC-0032](DEC-0032-roadmap-sequence-and-design-leadership.md) | Roadmap sequence after P01; instructional design led by owner and GPT | Accepted | 2026-12-18 |
