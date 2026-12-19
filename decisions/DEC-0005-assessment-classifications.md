@@ -5,6 +5,7 @@ status: accepted
 date: 2026-12-12
 decided_by: Project owner
 amends: [DEC-0001]
+amended_by: [DEC-0038 (classification definitions)]
 resolves: [OQ-016]
 ---
 

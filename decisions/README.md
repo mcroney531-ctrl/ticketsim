@@ -41,3 +41,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0035](DEC-0035-assessment-structure-refinements.md) | Assessment structure refinements (OQ-056 to OQ-062, COM-04) | Accepted | 2026-12-19 |
 | [DEC-0036](DEC-0036-evidence-sufficiency.md) | Evidence sufficiency for behavioral conclusions | Accepted | 2026-12-19 |
 | [DEC-0037](DEC-0037-premature-assurances-aspects-res01.md) | Premature assurances, behavioral aspects, RES-01 coverage | Accepted | 2026-12-19 |
+| [DEC-0038](DEC-0038-reusable-assessment-framework.md) | Reusable assessment framework: classifications, evidence, errors, critical errors, synthesis | Accepted | 2026-12-19 |

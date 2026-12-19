@@ -5,6 +5,7 @@ status: accepted
 date: 2026-12-15
 decided_by: Project owner
 resolves: [OQ-024, OQ-025]
+related: [DEC-0038 §3 (no multiplying penalties); see OQ-066 on the worked example]
 ---
 
 # DEC-0011: Applicability and evaluation principles

@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.6.0
+version: 0.7.0
 ---
 
 # Evidence vocabulary
@@ -28,6 +28,9 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 10. **Active listening is shown through response** (DEC-0033 §8, DEC-0035). For COM-01, the evidence is clarification, and the use of member-supplied information in later questions, actions and documentation. Re-asking something already answered is possible counter-evidence, depending on context. Acknowledgment is COM-02 evidence.
 11. **When evidence is insufficient** (DEC-0036). Use *Insufficient evidence* when observable evidence can't tell apart the intents or reasoning that would change the conclusion. Example: checking a record out of habit versus recognizing a gap, when nothing that follows applies the result. Never require narration to resolve the doubt.
 12. **Task-fulfillment record** (DEC-0035). Each scenario requirement is recorded as Fulfilled, Partially fulfilled, Not fulfilled or Not applicable, with any **external blocker** (a system failure or unavailable resource) noted separately. It is derived mainly from Obs evidence (the end state, actions, referral and note presence), and it never substitutes for behavioral evidence.
+13. **Assistance events** (DEC-0038 §6). Each piece of assistance is recorded as an event on the timeline, with its type (real workplace support or instructional support), its content, and what the learner did next. These events are what the *assistance and recovery* dimension is built from.
+14. **Per-claim authority** (DEC-0038 §8). Conflicting evidence is resolved by the source authoritative for that claim. The default list is still open (OQ-069).
+15. **Context kept for later profiles** (DEC-0038 §11). Each assessment keeps the scenario's complexity, the assistance given, the applicable opportunities and the date, so later longitudinal profiles don't need re-derivation.
 
 ## Evidence types
 

@@ -6,6 +6,7 @@ date: 2026-12-15
 decided_by: Project owner (with GPT)
 category: assessment design principle
 resolves: [OQ-022]
+amended_by: [DEC-0038 §5 (recovery categories)]
 affects: [DES-EVID, DES-BMAP, DES-ASMT, P01-D]
 ---
 

@@ -2,10 +2,12 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.4.0
+version: 0.5.0
 ---
 
 # Assessment design principles
+
+> The full, canonical framework is in `design/assessment-framework.md` (DES-ASMF). This file is the short index.
 
 This file collects the approved assessment principles in one place. It is **not** a rubric. The rubric, its weights, critical-error classifications and coaching belong to the owner and GPT (DEC-0018). Each principle links to the decision it comes from.
 
@@ -34,5 +36,12 @@ This file collects the approved assessment principles in one place. It is **not*
 | A21 | **Evidence sufficiency.** Accessing a resource doesn't by itself show resourcefulness, but observable application of relevant information can. Learners don't narrate their reasoning for assessment. Don't infer intent when the observable evidence can't tell intents apart; use **Insufficient evidence**. Tell routine from transferable competence by varying scenario opportunities. | DEC-0036 |
 | A22 | Explanations (COM-04) are judged on whether they're **sufficient for the context**. Give reasons where they aid understanding and are appropriate to disclose. Not every statement needs a reason. | DEC-0035 |
 | A24 | **Premature assurances.** A statement is assessed against the actual state when it's made. Plans are communicated as plans, confirmed outcomes as outcomes. Later success doesn't erase a premature assurance, but it may make it less significant. To judge significance, consider certainty, risk, recovery, later confirmation and what the member ended up understanding. A premature assurance is not automatically a critical error or a missed behavior. | DEC-0037 |
+| A26 | **Universal classification definitions**, meaningful shortfalls, sufficiency for *Missed opportunity*, and no multiplying of penalties. | DEC-0038 §1–3 |
+| A27 | **Three layers:** universal standards, reusable behavior criteria, scenario evidence. | DEC-0038 §4 |
+| A28 | **Errors and recovery:** exploration, independent recovery, prompted recovery, incomplete recovery. Assess the error and the recovery separately. | DEC-0038 §5 |
+| A29 | **Assistance** is judged by how much it replaced the learner's own reasoning or action. Real workplace support is distinct from instructional support. | DEC-0038 §6 |
+| A30 | **Repeated opportunities** are assessed as a pattern. **Conflicting evidence** is resolved by the source authoritative for that claim; otherwise it's *Insufficient evidence*. | DEC-0038 §7–8 |
+| A31 | **Critical errors** are a separate dimension, written as fully specified rules. They aren't offset or automatically erased by recovery. No pass/fail. | DEC-0038 §9 |
+| A32 | **Five dimensions**, never collapsed. Internal assessment is kept separate from selective coaching. **Longitudinal mechanics are deferred.** | DEC-0038 §10–11 |
 | A25 | **Behavioral aspects.** A behavior may have distinct aspects, each with its own evidence, findings and coaching. Consolidate redundant findings, not distinct development needs. Strength in one aspect must not hide weakness in another. No extra IDs and no aspect scores. | DEC-0037 |
 | A23 | One expectation, one behavior: acknowledgment is COM-02, clarifying and responding are COM-01; realistic expectations throughout are COM-03, the path forward is RC-03; documentation quality is EXE-02, starting follow-up is EXE-03. | DEC-0035 |
