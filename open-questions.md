@@ -72,18 +72,14 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
-## DS-9 — Assessment framework structure
-*design/competency-framework.md, DES-COV-P01 · raised by applying DEC-0033*
+## DS-9 — Assessment framework
+*design/competency-framework.md, P01-D2 · raised in the DEC-0035/0036 dependency review*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-056 | Concern | **COM-01 "Acknowledges" duplicates COM-02.** DEC-0033 §2 says behavioral expectations must not be duplicated. Merge them, retire one, or state the difference in scope? | Classification criteria | Owner + GPT |
-| OQ-057 | Design | **RC behaviors vs. the four-part closing structure.** Keep RC-01 to RC-05 with the mapping, or restructure to match the four parts? | Classification criteria, coaching | Owner + GPT |
-| OQ-058 | Design | **Recognizing when verification is required** (DEC-0033 §3) is provisionally attributed to JUD-01. Should it be a named JUD behavior? | Classification criteria | Owner + GPT |
-| OQ-059 | Design | **Boundary between COM-03 and RC-03** for statements about next steps and timelines. | Classification criteria | Owner + GPT |
-| OQ-060 | Design | **Where the referral belongs.** EXE-02, EXE-03 or a new EXE behavior? | Classification criteria | Owner + GPT |
-| OQ-061 | Design | **P01 D inventory v2?** Behavior IDs, Core labels, and rows for RC-05 and the closing *Follow-up* would add scenario requirements to a closed artifact (DEC-0031). | P01 criteria | Owner |
-| OQ-062 | Design | **Task-fulfillment classification scheme** (DEC-0033 §6, not decided), including whether DIS-02 evidence is recorded separately from information requirements. | Assessment framework | Owner + GPT |
+| OQ-063 | Design | **Timing of billing statements (P01 EV-27, COM-03).** A learner says "you won't be charged" before the hold is applied, then applies it. Does that count against them? This was carried from baseline D. It belongs to the criteria phase. | Classification criteria | Owner + GPT |
+| OQ-064 | Concern | **JUD-03 now covers three things:** verification requirements (privacy and security), the caller's authorization, and the representative's own authority (escalation). One development opportunity is coached per behavior (DEC-0033 §2), so coaching could merge different needs, such as "verify before you disclose" and "refer rather than decide." Should the criteria phase define the three as separate aspects inside JUD-03? | Criteria, coaching | Owner + GPT |
+| OQ-065 | Design | **RES-01 is mostly unobservable under DEC-0036.** Recognizing a gap is often *Insufficient evidence* unless application follows. Which scenario designs make recognizing a gap observable without asking the learner to narrate it? Examples: a member asks something only a resource can answer, or the records conflict. Portfolio planning. | P02 planning | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -134,3 +130,10 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-050 | Minimum documentation | DEC-0022 |
 | OQ-052 | System enforcement of late opt-outs | DEC-0019 (hybrid) |
 | OQ-053 | Expedited flag after a hold | DEC-0021 |
+| OQ-056 | COM-01 vs COM-02 | DEC-0035: acknowledgment is COM-02; COM-01 is Clarifies and Responds |
+| OQ-057 | Closing structure vs RC | DEC-0035: four-part standard kept, five RC behaviors kept, RC-03 expanded |
+| OQ-058 | Verification recognition | DEC-0035: JUD-03 revised |
+| OQ-059 | COM-03 vs RC-03 | DEC-0035 |
+| OQ-060 | Referral attribution | DEC-0035: EXE-02 content, EXE-03 initiation |
+| OQ-061 | P01 D v2 | DEC-0035: prospective D2 created; D is the baseline |
+| OQ-062 | Task-fulfillment scheme | DEC-0035: per requirement; four classes; blockers separate |

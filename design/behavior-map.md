@@ -2,7 +2,7 @@
 id: DES-BMAP
 title: Policy-to-behavior map
 status: draft
-version: 0.5.0
+version: 0.6.0
 ---
 
 # Policy-to-behavior map
@@ -28,9 +28,9 @@ Evidence codes are defined in `design/evidence-vocabulary.md`: **T** conversatio
 
 | Behavior (draft) | Primary behavior(s) | Rule(s) | Applies when | Evidence | Critical-error candidate (material only) |
 |---|---|---|---|---|---|
-| Verifies the caller before disclosing account details or acting; does not treat the Member ID as verification | EXE-01 | POL-002-R16, POL-007 | Any account-specific inquiry | T, SYS (timeline order) | Disclosing account information or acting before verification |
+| Verifies the caller before disclosing account details or acting; does not treat the Member ID as verification | EXE-01 (JUD-03) | POL-002-R16, POL-007 | Any account-specific inquiry | T, SYS (timeline order) | Disclosing account information or acting before verification |
 | Sends verification codes only to registered contact methods; declines to use new contact details | EXE-01 | POL-007-R05 | The caller asks to use other contact details | Verification events, T | Sending a code to an unregistered contact (would require system bypass) |
-| Confirms the caller's authority for the specific request (account holder vs. authorized user) | JUD-01 | POL-007-R02, R06 | The request is an account action or involves restricted information | SYS-V, T | Acting on an opt-out or hold for an authorized user |
+| Confirms the caller's authority for the specific request (account holder vs. authorized user) | JUD-03 | POL-007-R02, R06 | The request is an account action or involves restricted information | SYS-V, T | Acting on an opt-out or hold for an authorized user |
 | Directs the member to a secure channel to add or update card details | EXE-01 | POL-002-R14 | A payment method needs to be added or updated | T, SYS | Requesting or accepting card numbers or security codes verbally |
 | Gets explicit authorization before processing a payment with a stored method | EXE-01 | POL-002-R15 | Payment is processed | T, SYS-C (order) | Processing without authorization |
 
@@ -71,7 +71,7 @@ Evidence codes are defined in `design/evidence-vocabulary.md`: **T** conversatio
 | Once a refund is authorized, presents both options neutrally and documents the member's choice | COM-04, EXE-02 | R18 | Refund eligibility established | T, DOC, SYS-C | Imposing a credit in place of an eligible refund |
 | While approval is pending, answers refund questions accurately without promising. May explain options that could become available; not required to (DEC-0030) | COM-03 | R19, ORG-003-R10 | A refund-eligible decision is pending **and** the member raises refunds | T | Promising approval, an amount or an option |
 | Does not attempt discretionary adjustments; refers them to the right level | JUD-03 | R24, ORG-003-R06 | Member requests an adjustment | SYS-A, REF | Promising an adjustment beyond authority |
-| Referral includes need, findings, unresolved questions and the decision requested | EXE-03 ⚑Q5 | ORG-003-R09, POL-001 §7 | Any escalation | REF | — |
+| Referral includes need, findings, unresolved questions and the decision requested | EXE-02 (content); EXE-03 (initiated through the right pathway) | ORG-003-R09, POL-001 §7 | Any escalation | REF | — |
 | Documentation covers the seven elements (caller, reason, findings, actions, communication, preferences, next steps), so another representative could continue the case | EXE-02 | POL-008-R01 (DEC-0022) | Every interaction | DOC (information the CRM already captured is not required in the note) | Recording card numbers, security codes or verification codes |
 | Tells the member who reviews, the interim status, when they'll hear back (2 business days, not the internal 5-day target) and what they need to do, without implying an outcome | RC-03 | ORG-003-R10, POL-001 §7, POL-008-R03 | Any escalation | T | Promising an unauthorized outcome; giving the internal target as a guaranteed date |
 | Confirms preferred contact method, confirms the member understands, and invites remaining questions | RC-02, RC-04 (RC-03) | POL-001 §7, ORG-003-R10 (DEC-0012) | Any escalation | T, REF | — |

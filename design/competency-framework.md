@@ -2,9 +2,9 @@
 id: DES-COMP
 title: Competency framework and core behaviors
 status: approved behaviors (DEC-0001 as amended by DEC-0033); identifiers per DEC-0034; component and mapping notes are proposed
-version: 1.0.0
+version: 1.1.0
 date: 2026-12-19
-decisions: [DEC-0001, DEC-0033, DEC-0034]
+decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036]
 ---
 
 # Competency framework and core behaviors
@@ -14,7 +14,7 @@ decisions: [DEC-0001, DEC-0033, DEC-0034]
 - **Behavior:** an observable performance expectation. Each behavior has one primary competency.
 - **Scenario-specific evidence:** what a particular scenario offers as evidence for a behavior. It is defined in each scenario's evidence inventory.
 
-The wording of each behavior below is **approved**. "Notes" summarize the decisions that shape how a behavior is read. Rows marked ⚑ have a structural question open (see the last section).
+The wording of each behavior below is **approved**. "Notes" summarize the decisions that shape how a behavior is read. The structural questions from v1.0.0 were resolved by DEC-0035.
 
 ## Discovery
 | ID | Behavior | Notes |
@@ -35,36 +35,36 @@ Resourcefulness is defined by the purpose of the investigation, not the tool use
 ## Judgment
 | ID | Behavior | Notes |
 |---|---|---|
-| JUD-01 | Interprets organizational policies accurately. | ⚑ Recognizing when identity verification and authorization are required (DEC-0033 §3) is attributed here for now. See Q3. |
+| JUD-01 | Interprets organizational policies accurately. | Policy interpretation. Recognizing verification and authorization requirements belongs to JUD-03 (DEC-0035). |
 | JUD-02 | Considers appropriate alternatives. | Different from RES-03. RES-03 *identifies* the options; JUD-02 *weighs* them. |
-| JUD-03 | Recognizes limitations of authority. | Includes recognizing that a decision exceeds the representative's authority (§9). |
+| JUD-03 | **Recognizes applicable authorization requirements and limitations of authority.** | Revised (DEC-0035). Covers three things: when identity **verification** is required, the **caller's authorization** for a request, and the **representative's own authority**, including recognizing that a decision exceeds it (DEC-0033 §9). |
 | JUD-04 | Determines an appropriate course of action. | Includes choosing the right escalation pathway (§9). Unnecessary escalation may be a JUD development opportunity. |
 
 ## Communication
 | ID | Behavior | Notes |
 |---|---|---|
-| COM-01 | Listens actively. | Three observable parts (DEC-0033 §8): **Acknowledges**, **Clarifies**, **Responds** (uses what the member shared). No minimum number of paraphrases or affirmations. Voice cues are extra evidence only. ⚑ The *Acknowledges* part overlaps COM-02 (Q1). |
-| COM-02 | Acknowledges member concerns. | ⚑ Q1 |
-| COM-03 | Manages expectations. | ⚑ Boundary with RC-03 (Q4) |
-| COM-04 | Explains information and decisions clearly. | |
+| COM-01 | Listens actively. | Assessed through **Clarifies** (resolving ambiguity or misunderstanding when necessary) and **Responds** (using what the member shared in later questions, recommendations and actions). Acknowledgment belongs to COM-02 (DEC-0035). Asking again for something already clearly answered may count against this, depending on context. No minimum number of paraphrases or affirmations. Voice cues add evidence but are never required. |
+| COM-02 | Acknowledges member concerns. | Covers acknowledging the member's circumstances, concerns and emotions (DEC-0035; DEC-0033 §8). No scripted empathy (DEC-0026 §1). |
+| COM-03 | Manages expectations. | Keeping expectations realistic **throughout** the interaction (DEC-0035). Setting the path forward belongs to RC-03. |
+| COM-04 | **Clearly explains information, decisions and relevant reasons in a way the member can understand.** | Revised (DEC-0035). Give reasons where they really aid understanding and are appropriate to disclose. Restrictions, uncertainty and consequential decisions usually need more context. The test is whether the explanation is sufficient for the context, not a reason for every statement. |
 
 ## Execution
 | ID | Behavior | Notes |
 |---|---|---|
 | EXE-01 | Completes appropriate system actions. | Includes carrying out the verification procedure (DEC-0033 §3). |
-| EXE-02 | Documents relevant information. | |
-| EXE-03 | Initiates necessary follow-up actions. | ⚑ "Completes a properly documented referral" is an Execution behavior (§9). Whether it falls under EXE-02 or EXE-03 is Q5. |
+| EXE-02 | Documents relevant information. | Accuracy, relevance and sufficiency of documentation, **including referral content** (DEC-0035). |
+| EXE-03 | Initiates necessary follow-up actions. | Whether the necessary follow-up, such as a referral, was **actually started through the right pathway** (DEC-0035). The referral isn't assessed again under EXE-01 just because submitting it is a system action. |
 
 ## Resolution & Closure
-Closing structure (DEC-0033 §7; a service standard, not a script): **Recap, Check, Follow-up, Close.**
+Closing structure (DEC-0033 §7, DEC-0035; a flexible service standard, not a script or fixed order): **Recap, Check, Follow-up, Close.** All five RC behaviors stay.
 
 | ID | Behavior | Closing part | Notes |
 |---|---|---|---|
 | RC-01 | Summarizes decisions and outcomes. | Recap | Information already communicated clearly doesn't need repeating. |
 | RC-02 | Confirms member understanding. | Check | |
-| RC-03 | Communicates outstanding actions, responsibilities and timelines. | Recap, Follow-up | Includes explaining the referral and next steps (§9). ⚑ Q4 and Q2 |
+| RC-03 | **Communicates outstanding actions, responsibilities, timelines and, where appropriate, how the member can reconnect.** | Recap, Follow-up | Expanded (DEC-0035). Sets out a clear path forward, including the referral and next steps (DEC-0033 §9). Doesn't have to happen only at the close. |
 | RC-04 | Addresses remaining questions. | Check | |
-| RC-05 | Closes the interaction professionally. | Close | Signals the conclusion and thanks the member as appropriate, with a respectful tone throughout. Doesn't require the member to be satisfied. ⚑ Q2 |
+| RC-05 | Closes the interaction professionally. | Close | Signals the conclusion and thanks the member as appropriate, with a respectful tone throughout. Doesn't require the member to be satisfied. |
 
 ## Traceability to earlier labels
 These are the shorthand labels used in DES-COV-P01 v0.1.0.
@@ -72,7 +72,7 @@ These are the shorthand labels used in DES-COV-P01 v0.1.0.
 | v0.1.0 label | Now |
 |---|---|
 | DIS-1, DIS-3 | DIS-01, DIS-03 |
-| DIS-2 "verifies relevant information" | DIS-02 (revised). The identity-verification part moves to JUD-01 (recognizing when it's required) and EXE-01 (doing it). |
+| DIS-2 "verifies relevant information" | DIS-02 (revised). The identity-verification part moves to **JUD-03** (recognizing when it's required, DEC-0035) and EXE-01 (doing it). |
 | RES-1 | RES-01 |
 | RES-2 | RES-02, with application now explicit in RES-03 |
 | RES-3 "investigates available options" | RES-03 |
@@ -82,11 +82,14 @@ These are the shorthand labels used in DES-COV-P01 v0.1.0.
 | EXE-1 … EXE-3 | EXE-01 … EXE-03 |
 | RC-1 … RC-5 | RC-01 … RC-05 |
 
-## Open structural questions (⚑)
-These would change the framework's structure, so they need owner approval. I haven't resolved them.
+## Wording changes (for dependency review)
+| ID | v1.0.0 | v1.1.0 | Meaning changed? |
+|---|---|---|---|
+| JUD-03 | Recognizes limitations of authority. | Recognizes applicable authorization requirements and limitations of authority. | **Yes**, broadened |
+| COM-04 | Explains information and decisions clearly. | Clearly explains information, decisions and relevant reasons in a way the member can understand. | **Yes**, adds relevant reasons and member understanding |
+| RC-03 | Communicates outstanding actions, responsibilities and timelines. | … and, where appropriate, how the member can reconnect. | **Yes**, expanded |
+| COM-01 | (wording unchanged) | Acknowledgment component removed | Scope narrowed |
+| COM-03 | (wording unchanged) | "throughout the interaction" | Scope clarified |
 
-- **Q1. Acknowledging appears twice.** COM-01's *Acknowledges* part (DEC-0033 §8) and COM-02 express the same expectation. DEC-0033 §2 says behavioral expectations must not be duplicated. Options: (a) COM-01 is assessed through *Clarifies* and *Responds*, and acknowledging lives only in COM-02; (b) COM-02 is retired into COM-01; (c) the two are kept with a stated difference in scope.
-- **Q2. The closing structure vs. the RC behaviors.** Four closing parts map onto five behaviors, and *Follow-up* (how the member can get back in touch) is folded into RC-03. Should RC be restructured to match the four parts, or kept with this mapping?
-- **Q3. Recognizing when verification is required.** DEC-0033 §3 gives this to Judgment without a named behavior. It is attributed to JUD-01 for now. Should it be a JUD behavior of its own?
-- **Q4. COM-03 vs. RC-03.** Explaining next steps and timelines is RC (§9), but "manages expectations" can describe the same statements. Where is the line?
-- **Q5. Where the referral goes.** Is "completes a properly documented referral" (§9) EXE-02 (documentation), EXE-03 (follow-up), or a new EXE behavior?
+## Structural questions
+Q1 to Q5 from v1.0.0 were resolved by DEC-0035 (OQ-056 to OQ-060).

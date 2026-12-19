@@ -2,7 +2,7 @@
 id: SVC-004
 title: Communicating Next Steps When a Decision Is Pending
 status: draft
-version: 0.2.0
+version: 0.3.0
 owner: Member Services Supervisor
 supports: [ORG-003-R02, R10, POL-001 §7, POL-001-R10, POL-002-R19, R21, R22, POL-008-R03, R04]
 ---
@@ -13,6 +13,7 @@ DRAFTING NOTE (remove before approval of document text)
 - The general guidance draws on ORG-003-R10 and DEC-0012.
 - The "Language to avoid" table is proposed guidance, not an approved rule.
 - v0.2.0: answers about a denied review and about written hold confirmation follow DEC-0026 §6 (approved).
+- v0.3.0: item 6 (how to reconnect) follows DEC-0035 (RC-03). The "Explain why" paragraph follows DEC-0035 (COM-04). The wording is proposed.
 -->
 
 # SVC-004 — Communicating Next Steps When a Decision Is Pending
@@ -26,6 +27,9 @@ When someone else owns the decision, you still own the conversation. The member 
 3. **When they'll hear back.** Initial follow-up within two business days, even if the decision is still pending (POL-008-R03).
 4. **What they need to do,** including when that's nothing.
 5. **How you'll reach them.** Confirm their preferred contact method.
+6. **How they can reach us,** if something changes before they hear back.
+
+**Explain why, when it helps.** If something is restricted, uncertain or significant for the member, give the reason you're able to share. For example, why a payment is on hold, or why someone else makes the decision. Routine details don't need a reason. Don't share anything that isn't yours to disclose, such as internal review targets (POL-008-R03).
 
 Then **check their understanding** and **ask whether they have other questions.** Asking "Does that all make sense?" is a start. It's better to invite them to say what they expect to happen next, or to ask what's still on their mind.
 

@@ -22,6 +22,7 @@ This package is for designers only. It is **not** an approved production scenari
 | [C-system-inventory.md](C-system-inventory.md) | Conceptual records, fields and actions the representative needs. Not an interface design. |
 | [D-evidence-inventory.md](D-evidence-inventory.md) | Observable evidence by phase, applicability, legitimate alternatives and end states. No scoring. |
 | [E-dependency-check.md](E-dependency-check.md) | Consistency checks and the remaining blockers. |
+| [D2-evidence-inventory-v2.md](D2-evidence-inventory-v2.md) | **Prospective** version 2 of D: behavior IDs, task-fulfillment requirements, and new expectations marked (DEC-0035). D stays the historical baseline. |
 
 **Related cross-cutting files:**
 - `architecture/system-enforcement-requirements.md`

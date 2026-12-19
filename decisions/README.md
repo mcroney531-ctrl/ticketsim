@@ -38,3 +38,5 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0032](DEC-0032-roadmap-sequence-and-design-leadership.md) | Roadmap sequence after P01; instructional design led by owner and GPT | Accepted | 2026-12-18 |
 | [DEC-0033](DEC-0033-assessment-framework-foundations.md) | Reusable assessment framework: ten foundational decisions | Accepted | 2026-12-19 |
 | [DEC-0034](DEC-0034-stable-behavior-identifiers.md) | Stable identifiers for core behaviors | Accepted | 2026-12-19 |
+| [DEC-0035](DEC-0035-assessment-structure-refinements.md) | Assessment structure refinements (OQ-056 to OQ-062, COM-04) | Accepted | 2026-12-19 |
+| [DEC-0036](DEC-0036-evidence-sufficiency.md) | Evidence sufficiency for behavioral conclusions | Accepted | 2026-12-19 |

@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Assessment design principles
@@ -26,8 +26,11 @@ This file collects the approved assessment principles in one place. It is **not*
 | A13 | Three levels: competency, behavior, and scenario-specific evidence. Each scenario states which behaviors it gives a real opportunity to demonstrate. How behaviors roll up into competencies, scoring and weighting are not decided. | DEC-0033 §1 |
 | A14 | **Evidence can be shared, behavioral expectations stay distinct, and coaching is consolidated.** Each behavior has one primary competency. | DEC-0033 §2 |
 | A15 | Opportunities are **Core**, **Conditional** or **Optional**. A learner is never penalized when a conditional opportunity doesn't come up. A learner still can't make a required behavior inapplicable (A3). Coverage is planned across the portfolio. | DEC-0033 §5 |
-| A16 | Task fulfillment is tracked separately from behavioral demonstration. Meeting a requirement doesn't by itself show the skill. A system failure doesn't erase skill the learner showed. The task-fulfillment scheme is not decided. | DEC-0033 §6 |
+| A16 | Task fulfillment and behavioral demonstration are **independent dimensions**. Task fulfillment is classified for each requirement: **Fulfilled / Partially fulfilled / Not fulfilled / Not applicable**. **External blockers are recorded separately.** A successful outcome doesn't by itself show competence. An unsuccessful one doesn't by itself show a behavioral deficiency. | DEC-0033 §6, DEC-0035 |
 | A17 | Don't require reconfirmation of information that is already clear and reliable, and don't create questioning opportunities when the information is already available. | DEC-0033 §3, §6 |
 | A18 | Resourcefulness is judged by the purpose of the investigation. Routine navigation, carrying out a procedure, or just opening a resource is not enough by itself. | DEC-0033 §4 |
-| A19 | Active listening is judged from what can be observed: acknowledging, clarifying and responding. Don't claim to know the learner's internal attention. Text mode must not disadvantage the learner. | DEC-0033 §8 |
-| A20 | Closure is judged by whether each part does its job (recap, check, follow-up, close), not by wording or order. The member doesn't have to be satisfied. | DEC-0033 §7 |
+| A19 | Active listening (COM-01) is judged from what can be observed: **clarifying and responding**. Acknowledgment is assessed only under COM-02. Don't claim to know the learner's internal attention. Text mode must not disadvantage the learner. | DEC-0033 §8, DEC-0035 |
+| A20 | Closure is judged by whether each part does its job (recap, check, follow-up, close), not by wording or order. Next steps may be communicated before the close. The member doesn't have to be satisfied. | DEC-0033 §7, DEC-0035 |
+| A21 | **Evidence sufficiency.** Accessing a resource doesn't by itself show resourcefulness, but observable application of relevant information can. Learners don't narrate their reasoning for assessment. Don't infer intent when the observable evidence can't tell intents apart; use **Insufficient evidence**. Tell routine from transferable competence by varying scenario opportunities. | DEC-0036 |
+| A22 | Explanations (COM-04) are judged on whether they're **sufficient for the context**. Give reasons where they aid understanding and are appropriate to disclose. Not every statement needs a reason. | DEC-0035 |
+| A23 | One expectation, one behavior: acknowledgment is COM-02, clarifying and responding are COM-01; realistic expectations throughout are COM-03, the path forward is RC-03; documentation quality is EXE-02, starting follow-up is EXE-03. | DEC-0035 |

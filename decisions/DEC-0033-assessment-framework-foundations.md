@@ -7,6 +7,7 @@ decided_by: Project owner (with GPT), from review of DES-COV-P01 at 432fd14
 category: assessment framework (with two business-standard elements: §7 closing structure and §10 knowledge-base authenticity)
 amends: [DEC-0001 (Discovery and Resourcefulness behaviors), DEC-0005 (adds task fulfillment beside the five classifications)]
 resolves: [DES-COV-P01 Q1–Q10]
+amended_by: [DEC-0035 (§6 task-fulfillment scheme, §8 COM-01 components)]
 affects: [DES-COMP, DES-ASMT, DES-BMAP, DES-EVID, DES-COV-P01, POL-008, SVC-007]
 ---
 
@@ -94,6 +95,7 @@ This is not a mandatory script. Assessment looks at whether each part does its j
 - Professional closure doesn't require the member to be satisfied with the outcome.
 
 ## 8. Active listening
+*(Amended by DEC-0035: Acknowledges now belongs to COM-02. COM-01 is assessed through Clarifies and Responds.)*
 Active listening is assessed through three observable components:
 - **Acknowledges:** recognizes relevant member concerns, circumstances and emotions.
 - **Clarifies:** deals with ambiguity or misunderstanding when necessary.

@@ -1,5 +1,7 @@
 # D. Preliminary evidence inventory
 
+> **Historical validation baseline (DEC-0035).** This version was used for the completed P01 walkthrough runs and is kept unchanged. The prospective version with behavior IDs, task-fulfillment requirements and the new closing and listening expectations is `D2-evidence-inventory-v2.md`. Earlier runs are not reassessed against expectations that are new in version 2.
+
 This inventory sets out what *could* be observed in P01. It contains **no scoring, weights, critical-error classifications or coaching content**. Those are for the owner and GPT to decide (DEC-0018).
 
 Applicability follows DEC-0011. It is set by the circumstances: a failed notice, a request after the deadline, a charge tomorrow and an account-holder caller. It is never set by which path the learner chose. Evidence codes are defined in `design/evidence-vocabulary.md`.
