@@ -57,7 +57,7 @@ This register lists every organizational document, both existing and planned. "P
 | SVC-001 | Explaining Financial Commitments and Payment Plans | POL-002 §3, R01 to R06 | |
 | SVC-002 | Refund and Credit Conversations (presenting options without steering) | POL-002-R18, R19 | |
 | SVC-003 | Recommending the Right Membership | ORG-002 §4 | |
-| SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.2.0**) | ORG-003-R10, POL-001 §7 | ✓ |
+| SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.3.0**) | ORG-003-R10, POL-001 §7 | ✓ |
 | SVC-005 | Conversations About Missed Payments | POL-002 §5.3 | |
 | SVC-006 | Handling Renewal Disputes (**draft v0.2.0**) | POL-001-R08, R10 | ✓ |
 | SVC-007 | Closing an Interaction (**draft v0.1.0**) | POL-008-R05 | |
