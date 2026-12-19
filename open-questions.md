@@ -72,6 +72,19 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
+## DS-9 — Assessment framework structure
+*design/competency-framework.md, DES-COV-P01 · raised by applying DEC-0033*
+
+| ID | Type | Question | Blocks | Resolver |
+|---|---|---|---|---|
+| OQ-056 | Concern | **COM-01 "Acknowledges" duplicates COM-02.** DEC-0033 §2 says behavioral expectations must not be duplicated. Merge them, retire one, or state the difference in scope? | Classification criteria | Owner + GPT |
+| OQ-057 | Design | **RC behaviors vs. the four-part closing structure.** Keep RC-01 to RC-05 with the mapping, or restructure to match the four parts? | Classification criteria, coaching | Owner + GPT |
+| OQ-058 | Design | **Recognizing when verification is required** (DEC-0033 §3) is provisionally attributed to JUD-01. Should it be a named JUD behavior? | Classification criteria | Owner + GPT |
+| OQ-059 | Design | **Boundary between COM-03 and RC-03** for statements about next steps and timelines. | Classification criteria | Owner + GPT |
+| OQ-060 | Design | **Where the referral belongs.** EXE-02, EXE-03 or a new EXE behavior? | Classification criteria | Owner + GPT |
+| OQ-061 | Design | **P01 D inventory v2?** Behavior IDs, Core labels, and rows for RC-05 and the closing *Follow-up* would add scenario requirements to a closed artifact (DEC-0031). | P01 criteria | Owner |
+| OQ-062 | Design | **Task-fulfillment classification scheme** (DEC-0033 §6, not decided), including whether DIS-02 evidence is recorded separately from information requirements. | Assessment framework | Owner + GPT |
+
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*

@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Assessment design principles
@@ -22,4 +22,12 @@ This file collects the approved assessment principles in one place. It is **not*
 | A9 | Don't penalize a missing expedited flag when the urgency has already been resolved. | DEC-0021 |
 | A10 | Evaluation accounts for the modality. Gaps from transcription errors or technical problems aren't treated as learner deficiencies. | DEC-0007, DEC-0011 |
 | A11 | Assess how expectations are managed and how clearly the learner communicates, **not** how fast they navigate. Accessibility needs and technical delays never count against the learner. | DEC-0025 |
-| A12 | Appropriate escalation is a sign of good judgment. Escalation followed by closing communication with the member is a valid endpoint. | DEC-0004, DEC-0008 |
+| A12 | Escalation is assessed in context. Appropriate escalation, followed by closing communication with the member, is a valid endpoint. Unnecessary escalation may be a Judgment development opportunity. Failing to seek needed specialist help may be a Resourcefulness development opportunity. | DEC-0004, DEC-0008, DEC-0033 §9 |
+| A13 | Three levels: competency, behavior, and scenario-specific evidence. Each scenario states which behaviors it gives a real opportunity to demonstrate. How behaviors roll up into competencies, scoring and weighting are not decided. | DEC-0033 §1 |
+| A14 | **Evidence can be shared, behavioral expectations stay distinct, and coaching is consolidated.** Each behavior has one primary competency. | DEC-0033 §2 |
+| A15 | Opportunities are **Core**, **Conditional** or **Optional**. A learner is never penalized when a conditional opportunity doesn't come up. A learner still can't make a required behavior inapplicable (A3). Coverage is planned across the portfolio. | DEC-0033 §5 |
+| A16 | Task fulfillment is tracked separately from behavioral demonstration. Meeting a requirement doesn't by itself show the skill. A system failure doesn't erase skill the learner showed. The task-fulfillment scheme is not decided. | DEC-0033 §6 |
+| A17 | Don't require reconfirmation of information that is already clear and reliable, and don't create questioning opportunities when the information is already available. | DEC-0033 §3, §6 |
+| A18 | Resourcefulness is judged by the purpose of the investigation. Routine navigation, carrying out a procedure, or just opening a resource is not enough by itself. | DEC-0033 §4 |
+| A19 | Active listening is judged from what can be observed: acknowledging, clarifying and responding. Don't claim to know the learner's internal attention. Text mode must not disadvantage the learner. | DEC-0033 §8 |
+| A20 | Closure is judged by whether each part does its job (recap, check, follow-up, close), not by wording or order. The member doesn't have to be satisfied. | DEC-0033 §7 |

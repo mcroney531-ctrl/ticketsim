@@ -8,6 +8,7 @@
 | ORG-003 | v0.2.0 at `57942ba` | No material concerns for the baseline prototype |
 | PRO-007 | v0.1.0 at `57942ba` | Reviewed. v0.2.0, which adds the seven elements, is not yet reviewed |
 | P01 README | at `57942ba` | Reviewed |
+| DES-COV-P01 | v0.1.0 at `432fd14` | Ten questions resolved (DEC-0033) |
 | All other documents, versions after those listed, P01 files A–E | — | **Not yet reviewed** |
 
 This register lists every organizational document, both existing and planned. "Prototype" marks documents the March 4 bounced-notice paper prototype is expected to need (DEC-0008).
@@ -33,7 +34,7 @@ This register lists every organizational document, both existing and planned. "P
 | POL-005 | Seating & Accessibility Accommodations | planned | |
 | POL-006 | Exceptions & Discretionary Adjustments | planned | |
 | POL-007 | Account Verification & Information Security | proposed v0.3.0 (V-1 to V-3 and email updates approved; contact email vs verification methods clarified, DEC-0026; V-4 to V-7 open) | ✓ |
-| POL-008 | Member Service & Documentation Standards | partial draft v0.2.0 (follow-up, expediting and documentation standards approved) | ✓ |
+| POL-008 | Member Service & Documentation Standards | partial draft v0.3.0 (follow-up, expediting, documentation and closing standards approved) | ✓ |
 
 ## Procedures (PRO)
 
@@ -59,5 +60,6 @@ This register lists every organizational document, both existing and planned. "P
 | SVC-004 | Communicating Next Steps When a Decision Is Pending (**draft v0.2.0**) | ORG-003-R10, POL-001 §7 | ✓ |
 | SVC-005 | Conversations About Missed Payments | POL-002 §5.3 | |
 | SVC-006 | Handling Renewal Disputes (**draft v0.2.0**) | POL-001-R08, R10 | ✓ |
+| SVC-007 | Closing an Interaction (**draft v0.1.0**) | POL-008-R05 | |
 
 All other PRO and SVC entries are planned. The P01 design-validation milestone is complete (DEC-0031), so the pause on policy development in DEC-0018 has ended.

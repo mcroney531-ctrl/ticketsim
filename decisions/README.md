@@ -36,3 +36,5 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0030](DEC-0030-refund-question-behavior.md) | Refund questions while a decision is pending: D22 reconciled with POL-002-R19 (assessment definition) | Accepted | 2026-12-18 |
 | [DEC-0031](DEC-0031-p01-design-validation-complete.md) | P01 design-validation milestone complete (milestone) | Accepted | 2026-12-18 |
 | [DEC-0032](DEC-0032-roadmap-sequence-and-design-leadership.md) | Roadmap sequence after P01; instructional design led by owner and GPT | Accepted | 2026-12-18 |
+| [DEC-0033](DEC-0033-assessment-framework-foundations.md) | Reusable assessment framework: ten foundational decisions | Accepted | 2026-12-19 |
+| [DEC-0034](DEC-0034-stable-behavior-identifiers.md) | Stable identifiers for core behaviors | Accepted | 2026-12-19 |

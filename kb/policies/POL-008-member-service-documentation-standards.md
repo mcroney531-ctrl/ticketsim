@@ -2,12 +2,12 @@
 id: POL-008
 title: Member Service & Documentation Standards
 status: draft              # partial: referral and follow-up standards approved (DEC-0016); documentation content open
-version: 0.2.0
+version: 0.3.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-003, POL-001, POL-002]
-decisions: [DEC-0016, DEC-0021, DEC-0022]
+decisions: [DEC-0016, DEC-0021, DEC-0022, DEC-0033]
 ---
 
 <!--
@@ -16,6 +16,7 @@ DRAFTING NOTE (remove before approval of document text)
 - R02 to R04 come from DEC-0016 (approved).
 - R01 is from DEC-0022 (approved).
 - R04 is from DEC-0021 (approved).
+- R05 is from DEC-0033 §7 (approved closing standard; the wording here is proposed).
 -->
 
 # POL-008 — Member Service & Documentation Standards
@@ -76,13 +77,32 @@ Whether to request expedited review depends on the urgency that remains after yo
 
 In the referral, record the original urgency and what you did about it. Expedited review does not guarantee a faster outcome. Do not tell the member that it does.
 
+### 2.3 Closing an interaction
+
+**POL-008-R05 — Professional closure.**
+Close every interaction in a way that covers four functions. They are not a script. Use your own words, in the order that suits the conversation:
+
+| Function | What it does |
+|---|---|
+| **Recap** | Summarizes the outcome and any outstanding actions |
+| **Check** | Confirms the member understands, and invites remaining questions |
+| **Follow-up** | Reminds the member how to get back in touch if they need to |
+| **Close** | Signals the end of the interaction and thanks the member as appropriate |
+
+- You don't need to repeat anything you've already explained clearly.
+- Keep a respectful, attentive tone to the end, including when the member is unhappy with the outcome.
+- A professional close doesn't depend on the member being satisfied.
+
+See SVC-007.
+
 ## 3. Related documents
 
-ORG-003, POL-001, POL-002, PRO-004, PRO-007, SVC-004
+ORG-003, POL-001, POL-002, PRO-004, PRO-007, SVC-004, SVC-007
 
 ## 4. Revision history
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-15 | Partial draft: referral and follow-up standards (DEC-0016). |
+| 0.3.0 | 2026-12-19 | R05 professional closure standard (DEC-0033 §7). |
 | 0.2.0 | 2026-12-15 | R01 seven documentation elements (DEC-0022). R04 expedited review based on the urgency that remains (DEC-0021). |

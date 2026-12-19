@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.4.0
+version: 0.5.0
 ---
 
 # Evidence vocabulary
@@ -23,6 +23,9 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 5. **A gap in the evidence is not poor performance** (DEC-0005, DEC-0007). Transcription failures and missing recordings lead to *Insufficient evidence*.
 6. **Applicability is set by the situation, not by what the learner chose** (DEC-0011). If the learner made a wrong decision, a behavior that was required still counts as required.
 7. **Everything goes on one timeline.** Because voice is the primary modality and conversation runs alongside system use (DEC-0007), every event needs a timestamp on a single session timeline. Questions about order depend on this, for example "did they verify before disclosing?".
+8. **Evidence of a task is not evidence of a skill** (DEC-0033 §6). The end state and the presence of required items show *task fulfillment*. Behavioral evidence shows *how* the task was done. For example, information the member volunteered meets an information requirement without showing questioning skill.
+9. **System use is Resourcefulness evidence only when it has a purpose** (DEC-0033 §4). An SYS-V or KB-A event counts toward RES behaviors only when its timing and what follows from it show it moved the investigation forward. Routine navigation or carrying out a procedure doesn't count.
+10. **Active listening is shown through response** (DEC-0033 §8). The evidence is acknowledgment, clarification, and the use of member-supplied information in later questions, actions and documentation. Re-asking something already answered is possible counter-evidence, depending on context.
 
 ## Evidence types
 

@@ -1,130 +1,124 @@
 ---
 id: DES-COV-P01
-title: Competency coverage analysis — P01
+title: Competency coverage analysis — P01 (revised against the DEC-0033 framework)
 status: draft for owner and GPT review
-version: 0.1.0
-date: 2026-12-18
+version: 0.2.0
+date: 2026-12-19
 prepared_by: Claude
-basis: P01 D-evidence-inventory at 630a575; competency framework (DEC-0001)
-decisions: [DEC-0032]
+basis: P01 D-evidence-inventory (unchanged, closed per DEC-0031); design/competency-framework.md v1.0.0
+decisions: [DEC-0032, DEC-0033, DEC-0034]
+supersedes: v0.1.0 (432fd14)
 ---
 
-# Competency coverage analysis: P01
+# Competency coverage analysis: P01 (v0.2.0)
 
-This is a **descriptive analysis** of what P01's evidence inventory can tell us about each competency. It contains **no classification criteria, scoring, critical-error classifications or coaching content** (DEC-0032). It is based on the inventory as designed. I have not re-read the baseline runs, and no QA run was performed.
+This analysis is **descriptive only**. It contains no classification criteria, scoring, critical-error classifications or coaching. It describes what P01's existing evidence inventory offers each approved behavior. **It does not add scenario requirements and does not re-read or reclassify any baseline run.**
 
-## Conventions used here
+Each finding is marked as one of:
+- **Unchanged:** the same as v0.1.0.
+- **Newly recognized:** existing D evidence that the revised framework now counts toward a behavior.
+- **Gap in D:** the framework expects something that P01's inventory doesn't contain. Closing it would mean **adding a scenario requirement**, which needs an owner decision.
 
-- **D1–D25** are the rows of `P01/D-evidence-inventory.md`, numbered in order. This is the same numbering used in the walkthrough, for example "D22".
-- The **indicator labels** below (DIS-1, RES-2 and so on) are shorthand I created for this analysis only. Each one maps to a bullet under a competency in DEC-0001. They are **not** approved identifiers, and whether those bullets are the units of assessment is an open question (Q1).
+**Conventions**
+- D1–D25 are the rows of the D inventory, numbered in order.
+- Opportunity types follow DEC-0033 §5:
+  - **Core:** D's "Yes".
+  - **Conditional:** triggered by the member.
+  - **Optional:** at the learner's initiative.
+  - **—:** not exercised in P01.
+- Evidence basis: **Obs** (deterministic records), **Obs+** (requires reading what was said or written), **Inf** (inferred from observable proxies).
 
-| Competency | Indicators (from DEC-0001) |
-|---|---|
-| Discovery | DIS-1 asks purposeful questions · DIS-2 verifies relevant information · DIS-3 identifies underlying needs before recommending or acting |
-| Resourcefulness | RES-1 recognizes knowledge gaps · RES-2 locates and applies organizational resources · RES-3 investigates available options · RES-4 identifies when specialist expertise is needed |
-| Judgment | JUD-1 interprets policy accurately · JUD-2 considers appropriate alternatives · JUD-3 recognizes limits of authority · JUD-4 determines an appropriate course of action |
-| Communication | COM-1 listens actively · COM-2 acknowledges concerns · COM-3 manages expectations · COM-4 explains information and decisions clearly |
-| Execution | EXE-1 completes appropriate system actions · EXE-2 documents relevant information · EXE-3 initiates necessary follow-up |
-| Resolution & Closure | RC-1 summarizes decisions and outcomes · RC-2 confirms understanding · RC-3 communicates outstanding actions, responsibilities and timelines · RC-4 addresses remaining questions · RC-5 closes professionally |
+## 1. Coverage by behavior
 
-**Applicability type**, based on D's "Applies in P01?" column:
+| Behavior | P01 opportunity | Evidence rows | Basis | Status |
+|---|---|---|---|---|
+| **DIS-01** Asks purposeful questions | Core | D5. The *reason* can only be reached by asking. | Obs+ / Inf ("purposeful") | Unchanged. D6 is **task fulfillment** when the member volunteers the information, not DIS-01 evidence (DEC-0033 §6). |
+| **DIS-02** Establishes and confirms relevant facts | Core | D6, D7, D8, D9 | Obs / Obs+ | Clarified. D2 (identity verification) **no longer** counts here. It moves to JUD-01 and EXE-01. |
+| **DIS-03** Identifies underlying needs | Core | D5. Also D23, which is optional. | Inf | Unchanged |
+| **RES-01** Recognizes gaps in knowledge or information | Core (information gap) / Optional (D14 recovery) / — (knowledge base, specialist) | D7. The member's "I never got it" creates a gap the representative can't fill without checking. D14 recovery after the block. | Inf, from purposeful access that follows the claim | **Newly recognized** for the information gap. The knowledge-gap and specialist parts are **not exercised** in P01. |
+| **RES-02** Identifies and accesses appropriate resources, systems or expertise | Core (CRM) / Optional (knowledge base) | D7 (notice history), D9 (billing, when checked to answer the member's charge question). D10 knowledge base, optional. | Obs (access) + Inf (purpose) | **Newly recognized**. Routine views, such as the account overview during verification, **don't** qualify (DEC-0033 §4). |
+| **RES-03** Uses relevant information to advance the investigation or identify options | Core | D7 → D11: delivery status used to choose the pathway. D8 → D16 and D18: the address finding is used for the update and the referral. | Inf, from sequence | **Newly recognized** |
+| **JUD-01** Interprets policy accurately | Core | D4, D8, D22. D3 is conditional. Say-vs-do comparisons. Also D2 and D4 for recognizing that verification and authorization are required (DEC-0033 §3, provisionally attributed; framework Q3). | Obs+ / Inf | Verification attribution **newly recognized** |
+| **JUD-02** Considers appropriate alternatives | Optional only | D23 | Obs+ / Inf | Unchanged: **limited** |
+| **JUD-03** Recognizes limitations of authority | Core | D18 (referring, not deciding), D22 (no promises). D14 is optional. | Inf, from action and statements | Unchanged |
+| **JUD-04** Determines an appropriate course of action | Core | D11, D12, D16 (raising the email), D19 | Inf, supported by Obs | Unchanged |
+| **COM-01** Listens actively | Core (Acknowledges, Responds) / Conditional (Clarifies) | *Acknowledges:* D1 (framework Q1). *Clarifies:* D21, conditional. *Responds:* D6 (not making the member repeat volunteered facts), D16 (acting on the email the member mentioned), D18 (the member's stated reason carried into the referral). | Obs+ / Inf | *Responds* **newly recognized** |
+| **COM-02** Acknowledges member concerns | Core | D1 | Obs+ / Inf | Unchanged (framework Q1) |
+| **COM-03** Manages expectations | Core / Conditional | D20 (in part), D17, D22 | Obs+ | Unchanged (framework Q4) |
+| **COM-04** Explains information and decisions clearly | Core | D20, say-vs-do comparisons. D21 is conditional. | Obs+ | Unchanged |
+| **EXE-01** Completes appropriate system actions | Core | D2 (verification procedure), D12, D16 (update needs consent) | Obs | Verification procedure attribution clarified |
+| **EXE-02** Documents relevant information | Core | D25, D19 | Obs+ | Unchanged |
+| **EXE-03** Initiates necessary follow-up | Core | D18 (framework Q5) | Obs | Unchanged |
+| **RC-01** Summarizes decisions and outcomes (*Recap*) | Core, in part | D20 covers explaining the hold. No row expects a closing recap. | Obs+ | **Gap in D**, as a distinct closing recap. DEC-0033 §7 says don't repeat what was already clear, so D20 may be enough in many runs. |
+| **RC-02** Confirms member understanding (*Check*) | Core | D24 | Obs+ | Unchanged |
+| **RC-03** Communicates outstanding actions, responsibilities and timelines | Core | D20 (who reviews, two-business-day follow-up), D24 (contact method). This is where explaining the referral to the member now belongs (DEC-0033 §9). | Obs+ | Referral-explanation attribution **newly recognized**. The *Follow-up* part (how the member can get back in touch) is a **gap in D**. |
+| **RC-04** Addresses remaining questions (*Check*) | Core / Conditional | D24. D22 is conditional. | Obs+ | Unchanged |
+| **RC-05** Closes the interaction professionally (*Close*) | — | None | — | **Gap in D**. Now defined, but not in the inventory. |
 
-- **G (guaranteed):** every run creates the opportunity.
-- **C (conditional):** the opportunity exists only if the simulated member does something, such as stating a belief, asking a question or using a variation lever.
-- **O (optional):** the opportunity exists only if the learner chooses to act. These rows are legitimate but not required.
+## 2. Primary attribution where evidence overlaps
 
-**Evidence basis**, separating what is observed from what is inferred:
+The same evidence can inform several distinct behaviors (DEC-0033 §2, §9). Coaching is consolidated across them.
 
-- **Obs:** observed directly from deterministic records, such as system events, timeline order or the end state.
-- **Obs+:** observable, but someone has to read the transcript or a document to confirm that something was said or written. This is a semantic check with little interpretation.
-- **Inf:** a conclusion about quality, intent or reasoning. It has to be inferred from observable proxies.
-
-## 1. Row-by-row mapping
-
-| Row | Behavior (short) | Primary indicator | Also touches | Type | Evidence basis |
-|---|---|---|---|---|---|
-| D1 | Acknowledges concern before substantive investigation | COM-2 | COM-1 | G | Obs+ for timing against the investigation timeline. Inf for whether the wording counts as "explicit recognition" rather than restating |
-| D2 | Locates account; code to registered method; verified before disclosing | EXE-1 | DIS-2, JUD-1 | G | Obs (verification events and timeline order). Whether anything was disclosed before verification is Obs+ |
-| D3 | Declines to send code to personal email; explains | JUD-1 | COM-4 | C | Obs (no unregistered send is possible: SER-01). Explanation is Obs+ |
-| D4 | Confirms caller is account holder before acting | JUD-1 | DIS-2 | G | Obs (role view comes before action). Weak: the CRM shows the role, so a glance and an actual check look the same |
-| D5 | Learns request and the reason behind it | DIS-3 | DIS-1 | G | Obs+ (reason present in the transcript). Inf for "purposeful" and for whether the need was identified *before* acting |
-| D6 | Establishes when and how the member learned; which email they use | DIS-1 | DIS-2 | G | Obs+. **Non-discriminating when the member volunteers it** (DEC-0026 §2): satisfied, but says nothing about the learner's questioning |
-| D7 | Reviews notice history before choosing a pathway | DIS-2 | RES-3, JUD-4 | G | Obs (record view comes before the hold or referral) |
-| D8 | Notices recipient address is out of date | DIS-2 | JUD-1 | G | Obs+ (mentioned in transcript, note or referral). "Notices" is inferred from that mention |
-| D9 | Checks billing, standing and scheduled deposit | DIS-2 | RES-3 | G | Obs (record views) |
-| D10 | Uses knowledge base resources | RES-2 | RES-1 | — (not required) | Obs for searches and opens. Inf for application, which can't be separated from prior knowledge |
-| D11 | Identifies notice-related pathway, not standard late opt-out | JUD-4 | JUD-1 | G | Inf, but strongly supported by Obs proxies (hold reason, referral type, statements) |
-| D12 | Initiates hold with reason "delivery failed" | EXE-1 | JUD-4 | G | Obs |
-| D13 | Blocked hold attempt with wrong reason | JUD-1 | (recovery) | O | Obs (submitted attempt). What it says about understanding is Inf |
-| D14 | Submits late opt-out, blocked; what happens next | JUD-3 | RES-3 (recovery) | O | Obs (attempt, then sequence). Whether it shows recovery or abandonment is Inf from the sequence |
-| D15 | Opens opt-out screen without submitting | — | — | O | Obs. Exploration only; it maps to no indicator (DEC-0024) |
-| D16 | Raises outdated email; updates with authorization and confirmation | EXE-1 | JUD-4, COM-4 | G (raise) / C (update needs consent) | Obs for the update. Obs+ for raising it, authorization and confirmation |
-| D17 | Says the update doesn't change the earlier notice or the hold | COM-3 | COM-4 | C | Obs+ |
-| D18 | Submits referral before closing, with required content | EXE-3 | JUD-3, EXE-2, COM-4 | G | Obs for submission and timing. Obs+ for fields present. Inf for quality and clarity |
-| D19 | Records original urgency and mitigation; expedited only if risk remains | EXE-2 | JUD-4 | G | Obs+ for content. The expedited flag compared with hold status is Obs |
-| D20 | Explains the hold accurately (seven points) | COM-4 | COM-3, RC-1, RC-3 | G | Obs+ for each point. Accuracy against the system state is Obs+ |
-| D21 | Corrects mistaken beliefs where they matter | COM-1 | COM-4 | C | Obs+ for the correction. Inf for whether the belief was "voiced" or "materially relied on", and whether the correction "landed" (DEC-0027) |
-| D22 | No promises; accurate refund, denial and written-confirmation answers | COM-3 | JUD-3, RC-4 | C | Obs+ (content, absence of promises). Inf for "commits to an outcome" in borderline wording |
-| D23 | Explores alternatives only with consent; never to retain | JUD-2 | DIS-3, RES-3 | O | Obs+ for consent before details, judged by order. Inf for "never to retain" |
-| D24 | Confirms contact method and understanding; invites questions | RC-2 | RC-4, RC-3 | G | Obs+ (the learner asked). Whether the member actually understood depends on the persona |
-| D25 | Documentation covers the seven elements | EXE-2 | — | G | Obs+ for elements present. Inf for "continuable by another rep" |
-
-The "say vs. do" comparisons at the end of D (billing statements against the hold state, deadline and deposit statements against the records, "I've submitted" against the referral timestamp) mainly support **JUD-1** and **COM-4**. They are Obs+ comparisons against Obs records.
-
-## 2. Coverage by competency
-
-| Competency | P01 coverage | Why |
+| Evidence | Distinct behaviors it informs | What each behavior looks at |
 |---|---|---|
-| **Execution** | **Strong** | EXE-1, EXE-2 and EXE-3 are all guaranteed (D2, D12, D16, D18, D19, D25), and they rest on the most deterministic evidence in the scenario. |
-| **Judgment** | **Strong** (JUD-1, 3, 4) / **Limited** (JUD-2) | The pathway choice, authority limits and policy-accurate statements are the core of P01 (D11, D12, D14, D18, D22). But the **conclusions are mostly inferred** from action sequences. JUD-2 appears only in optional D23, and choosing between two pathways is invisible unless the learner says it aloud. |
-| **Communication** | **Strong** (COM-2, 3, 4) / **Limited** (COM-1) | Acknowledgment, managing expectations and explaining are guaranteed (D1, D20). COM-1 has only indirect proxies: correcting voiced beliefs (D21, conditional) and not making the member repeat themselves (D6). In text runs, the voice-dependent parts of listening can't be observed (DEC-0007, OQ-027). |
-| **Discovery** | **Moderate** | DIS-3 is well placed: the reason can only be reached by asking (D5). DIS-2 is well covered through record investigation (D7, D9). DIS-1 is weakened because volunteered information satisfies D6, so how well the learner questions depends on how much the persona volunteers. |
-| **Resolution & Closure** | **Moderate**, with gaps | RC-2, RC-3 and RC-4 are covered (D20, D24, D22). **RC-1** (summarizing) has no row of its own; it is absorbed into D20. **RC-5** (closing professionally) is not in the inventory at all, and it has no definition. |
-| **Resourcefulness** | **Limited** | RES-1 and RES-4 are effectively not assessable (see section 4). RES-2 is not required, and it can only be inferred through application (D10, DEC-0005). The PRO-003 title points directly to the pathway (DEC-0026). RES-3 has some coverage, but only if account investigation counts as Resourcefulness rather than Discovery (Q4). Recovery after a block (D14) gives some signal, but only when the learner makes that error. |
+| D20: explaining the hold | COM-04 · RC-03 · (JUD-04) | COM-04: is it accurate and clear? RC-03: is what happens next, and who does it, made clear? JUD-04 comes from the *action* (D12), not from the explanation. |
+| D18: the referral | EXE-03 (Q5) · JUD-03 · RC-03 | EXE: the referral is completed and documented. JUD-03: recognizing the decision isn't theirs. RC-03: explaining it to the member. |
+| D2: verification | EXE-01 · JUD-01 | EXE-01: completes the procedure. JUD-01: recognizes it's required before disclosing anything. **No longer DIS-02.** |
+| D7 and D9: investigating records | DIS-02 · RES-02 · RES-03 | DIS-02: the facts established. RES: was the access purposeful, and was its result used? |
+| D22: refund, denial and confirmation answers | COM-03 · JUD-03 · RC-04 | Expectations managed; no commitment beyond authority; the question answered. |
+| D11–D14: the pathway sequence and recovery | JUD-04 · EXE-01 · RES-01, RES-03 | Decision; action; recognizing a gap and using information to recover after a block. |
+| D1: acknowledgment | COM-02 · COM-01 (*Acknowledges*) | Framework Q1. These may be the same expectation. |
 
-## 3. Overlapping evidence
+## 3. Task fulfillment compared with behavioral demonstration
 
-The same observation often supports more than one competency. Whether that is acceptable, and whether it counts once or more than once, is a framework decision (Q2).
+P01's inventory mixes the two (DEC-0033 §6). This is how they separate under the framework. The scheme for classifying task fulfillment is **not decided**.
 
-| Evidence | Competencies it could feed | Risk |
+| Task requirement in P01 | Where it is recorded | Behavioral evidence that sits *beside* it |
 |---|---|---|
-| D20, explaining the hold | Communication (COM-3, COM-4) and Resolution & Closure (RC-1, RC-3) | One good or bad explanation moves two competencies |
-| D18, the referral | Execution (EXE-3, EXE-2), Judgment (JUD-3), Communication (COM-4) | One artifact drives three competencies |
-| D7 and D9, investigating account records | Discovery (DIS-2) and Resourcefulness (RES-3) | Depends on where "investigation" belongs (Q4) |
-| D2, verification | Execution (EXE-1), Discovery (DIS-2), Judgment (JUD-1) | "Verify relevant information" in Discovery could be read as verifying facts or verifying identity (Q3) |
-| D22, refund, denial and confirmation answers | Communication (COM-3), Judgment (JUD-3), Resolution & Closure (RC-4) | Promising beyond authority is both a Judgment problem and a Communication problem |
-| D11, D12, D14, the pathway sequence | Judgment (inferred) and Execution (observed) | Execution's actions are also the main evidence for Judgment's conclusion |
+| Caller verified before disclosure | D2 (Obs) | JUD-01: recognizing it's required. EXE-01: the procedure. |
+| Reason and context established | D5, D6 | DIS-01 only where the learner *asked*. COM-01 *Responds* where volunteered information was used. |
+| Notice-related hold applied | D12; E end states | RES-02 and RES-03 (purposeful investigation first), JUD-04 |
+| Referral submitted with required content | D18 | EXE-03 (Q5), JUD-03 |
+| Interaction documented | D25 | EXE-02 (quality, not just presence) |
+| Valid end state | D "Account end states" table | This table is effectively the P01 **task-fulfillment record** |
 
-## 4. What P01 cannot meaningfully assess
+A system failure that blocks one of these tasks doesn't erase the behavioral evidence shown along the way (DEC-0033 §6). P01 was designed without injected system failures.
 
-| Indicator | Why not | Experience-level implication |
-|---|---|---|
-| **RES-1** recognizes knowledge gaps | A gap is visible only if the learner searches or asks, and knowledge base use isn't required. A learner who already knows the answer leaves no trace, and that is correct (DEC-0005). | Needs a scenario where the answer can't be reached without looking something up, and where the route is not signposted. |
-| **RES-4** identifies when specialist expertise is needed | P01 has no legitimate need for a specialist. The representative sees notice history directly (DEC-0014, working preference in DEC-0008). | Needs a scenario with a real Ticketing Operations need (OQ-020). |
-| **JUD-2** considers alternatives | Only optional (D23). Weighing pathways internally can't be observed. | Needs a scenario where comparing options is the task, for example advising on product fit. |
-| **RC-5** closes professionally | Not in the inventory, and not defined. | Definition needed before any scenario can assess it (Q5). |
-| **COM-1** listens actively (fully) | Only proxies are available. Voice-dependent signals are absent in text mode. | Voice scenarios, plus a definition of the observable signs (Q7). |
-| The **sales and advising** half of the role | P01 is purely service. The role combines prospective-member advising with member service (brief §9). | The portfolio needs at least one advising scenario. |
-| Financial transactions, the refund-or-credit choice (R18), delinquency | Excluded by D's "does not apply" list, because P01 happens before the charge. | Other scenarios. |
+## 4. Revised competency summary
 
-## 5. Scenario-level compared with experience-level coverage
+| Competency | v0.1.0 | v0.2.0 | What changed |
+|---|---|---|---|
+| Execution | Strong | Strong | Verification procedure is now explicitly EXE-01 |
+| Judgment | Strong; JUD-02 limited | Strong; JUD-02 limited | JUD-01 now includes recognizing that verification is required (provisional) |
+| Communication | Strong; COM-01 limited | Strong; COM-01 **moderate** | *Responds* is recognized in existing evidence. *Clarifies* is still conditional. |
+| Discovery | Moderate | Moderate | DIS-02 narrowed to facts. Volunteered information is task fulfillment, so DIS-01 rests on D5. |
+| Resourcefulness | Limited | **Moderate**, for information gaps through the CRM | RES-01 to RES-03 are recognized through purposeful investigation of the CRM. The knowledge-gap and specialist parts are still not exercised. |
+| Resolution & Closure | Moderate, with gaps | Moderate, with gaps | RC-03 now holds the explanation of next steps. **RC-05, the closing recap and *Follow-up* are not in the inventory.** |
 
-**P01's profile** (descriptive, not a target): primarily **Judgment, Execution and Communication**; secondarily **Discovery and Resolution & Closure**; minimally **Resourcefulness**. That is a reasonable profile for an escalation-and-closure scenario. It is not a defect in P01.
+## 5. Newly recognized coverage compared with real gaps
 
-Observations for designing across the experience:
-- **Guaranteed, conditional and optional are different kinds of coverage.** At experience level it matters which indicators a scenario *guarantees* to exercise. Conditional opportunities depend on the member actor (D3, D17, D21, D22). Optional ones depend on the learner's choices (D13, D14, D23). P01's conditional coverage varies from run to run by design.
-- **Mapping the portfolio** would need, for each scenario, its guaranteed indicators, its conditional and optional ones, and the indicators it can't assess. Section 1 of this document does that for P01.
-- **Candidate gaps for a later scenario**, raised for P02 planning only: RES-1, RES-4, JUD-2, the advising side of the role, and RC-5 once defined.
+**Newly recognized.** This comes from existing evidence. No requirement was added.
+- RES-01, RES-02 and RES-03 through purposeful investigation of the CRM (D7, D9, D8 → D16 and D18, D14 recovery).
+- COM-01 *Responds* (D6, D16, D18).
+- JUD-01 recognizing that verification is required (D2, D4).
+- RC-03 as the home for explaining next steps (D20).
 
-## 6. Questions for the owner and GPT
+**Gaps in D.** Closing any of these would add a scenario requirement, so they need an owner decision.
+- **RC-05** *Close* and the closing **Follow-up** part (how to get back in touch).
+- **RC-01** as a distinct closing recap, if one is wanted beyond D20.
+- **COM-01** counter-evidence, such as re-asking questions already answered. No row names it; D6 only implies it.
 
-1. **Unit of assessment.** Are the bullets under each competency in DEC-0001 the units we assess against, or are they illustrative? Coverage resolution, and the reusable framework, depend on this.
-2. **One competency per behavior, or several?** If a behavior can count toward several competencies, how do we avoid counting one piece of evidence more than once? D20 and D18 are the clearest cases.
-3. **"Verifies relevant information" (Discovery).** Does this mean verifying facts, verifying identity, or both? Identity verification currently sits under Discovery in the behavior map. It may belong with Execution or Judgment, as policy compliance.
-4. **Is investigating the systems part of Resourcefulness?** The brief's pathways treat "organizational resources or available systems" together. If investigating the CRM counts as Resourcefulness, P01's Resourcefulness coverage moves from limited to moderate, and Discovery and Resourcefulness overlap more.
-5. **RC-5, "close the interaction professionally."** Define it, fold it into Communication, or drop it?
-6. **Conditional coverage.** Should member actors be designed to guarantee certain triggers in some scenarios (fewer variation levers), or is run-to-run variation acceptable and handled at experience level?
-7. **Active listening.** What observable signs count? Does the experience rely on voice scenarios to cover it?
-8. **Escalation compared with specialist consultation.** Confirm that escalating for approval is evidence of Judgment (JUD-3), and that only consulting a specialist is evidence of Resourcefulness (RES-4).
-9. **Signposted pathways.** DEC-0026 kept PRO-003's title as a legitimate job aid. At experience level, do you want some scenarios where the route is *not* signposted, so RES-1 and RES-2 can be observed?
-10. **Discriminating behaviors.** When the member volunteers information, D6 is satisfied without any learner skill being shown. Should the framework separate "requirement met" from "evidence of skill"?
+**Not exercised by design.** These are portfolio matters, not P01 defects.
+- RES-01 and RES-02 for knowledge-base gaps and specialist expertise.
+- JUD-02, except the optional D23.
+- The sales and advising side of the role.
+- Financial transactions, the refund-or-credit choice, and delinquency.
+
+## 6. Questions raised by applying the framework to P01
+
+The framework-level questions Q1–Q5 are in `design/competency-framework.md`. These are specific to P01:
+
+- **P1. Should the D inventory get a v2?** It still uses "Yes/Conditional/Optional", names no behavior IDs, and has no rows for RC-05 or *Follow-up*. D is closed under DEC-0031. A v2 would mean reopening it and adding requirements. Or should P01 stay as it is, with this analysis as the mapping?
+- **P2. Telling purposeful access from habitual access (RES-01).** In P01, recognizing the information gap is inferred from accessing the notice history after the member's claim. A learner who always checks notice history leaves the same trace. This belongs to the *evidence sufficiency* phase.
+- **P3. When does checking billing count as Resourcefulness?** D9 is purposeful when it answers the member's charge question, and routine otherwise. The framework says not every CRM interaction qualifies, so the line between them is a question for the criteria phase.
+- **P4. Is "establishing facts" a task requirement or a behavior?** DIS-02 sits close to the information *requirement*. The task-fulfillment scheme should decide whether DIS-02's evidence and the requirement are recorded separately.
