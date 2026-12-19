@@ -2,9 +2,9 @@
 id: DES-COMP
 title: Competency framework and core behaviors
 status: approved behaviors (DEC-0001 as amended by DEC-0033); identifiers per DEC-0034; component and mapping notes are proposed
-version: 1.1.0
+version: 1.2.0
 date: 2026-12-19
-decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036]
+decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037]
 ---
 
 # Competency framework and core behaviors
@@ -13,6 +13,12 @@ decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036]
 - **Competency:** a broad capability that transfers across situations.
 - **Behavior:** an observable performance expectation. Each behavior has one primary competency.
 - **Scenario-specific evidence:** what a particular scenario offers as evidence for a behavior. It is defined in each scenario's evidence inventory.
+
+**Behavioral aspects (DEC-0037).**
+- A behavior can have distinct **aspects** that are assessed separately. Each aspect may carry its own evidence, findings and coaching recommendations.
+- **Consolidate redundant findings, not distinct development needs.** Strength in one aspect must not hide weakness in another.
+- Aspects are named in words, not codes. They are **not** behavior IDs and are **not** scored separately.
+- The only aspects defined so far are JUD-03's.
 
 The wording of each behavior below is **approved**. "Notes" summarize the decisions that shape how a behavior is read. The structural questions from v1.0.0 were resolved by DEC-0035.
 
@@ -28,7 +34,7 @@ Resourcefulness is defined by the purpose of the investigation, not the tool use
 
 | ID | Behavior | Notes |
 |---|---|---|
-| RES-01 | **Recognizes gaps in knowledge or available information.** | Revised. Includes recognizing that more expertise or information is needed (DEC-0033 §9). |
+| RES-01 | **Recognizes gaps in knowledge or available information.** | Revised. Includes recognizing that more expertise or information is needed (DEC-0033 §9). Expectation unchanged by DEC-0037. Observability improves through scenario design, not narration (portfolio consideration PC-1). |
 | RES-02 | **Identifies and accesses appropriate resources, systems or expertise.** | Revised. Includes identifying and consulting the right specialist (§9). |
 | RES-03 | **Uses relevant information to advance the investigation or identify available options.** | Revised. Covers the relevance and contribution of what was accessed (§4). |
 
@@ -37,7 +43,7 @@ Resourcefulness is defined by the purpose of the investigation, not the tool use
 |---|---|---|
 | JUD-01 | Interprets organizational policies accurately. | Policy interpretation. Recognizing verification and authorization requirements belongs to JUD-03 (DEC-0035). |
 | JUD-02 | Considers appropriate alternatives. | Different from RES-03. RES-03 *identifies* the options; JUD-02 *weighs* them. |
-| JUD-03 | **Recognizes applicable authorization requirements and limitations of authority.** | Revised (DEC-0035). Covers three things: when identity **verification** is required, the **caller's authorization** for a request, and the **representative's own authority**, including recognizing that a decision exceeds it (DEC-0033 §9). |
+| JUD-03 | **Recognizes applicable authorization requirements and limitations of authority.** | Revised (DEC-0035). **Aspects (DEC-0037):** *identity verification* (when verification is required before disclosing or acting); *caller authorization* (what this caller may access or do); *representative authority* (what the representative may decide, including recognizing that a decision exceeds it, DEC-0033 §9). |
 | JUD-04 | Determines an appropriate course of action. | Includes choosing the right escalation pathway (§9). Unnecessary escalation may be a JUD development opportunity. |
 
 ## Communication

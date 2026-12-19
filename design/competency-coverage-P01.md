@@ -2,7 +2,7 @@
 id: DES-COV-P01
 title: Competency coverage analysis — P01 (revised against the DEC-0033 framework)
 status: draft for owner and GPT review
-version: 0.3.0
+version: 0.3.1
 date: 2026-12-19
 prepared_by: Claude
 basis: P01 D-evidence-inventory (unchanged, closed per DEC-0031); design/competency-framework.md v1.0.0
@@ -21,6 +21,8 @@ supersedes: v0.2.0 (430deab)
 > - **RES-01** in P01 will often be *Insufficient evidence* (DEC-0036).
 > - The "Gaps in D" are now addressed as **New** expectations in the prospective `D2-evidence-inventory-v2.md`. The baseline D is unchanged.
 > - Questions P1–P4 are resolved.
+>
+> **v0.3.1 (DEC-0037).** JUD-03's three aspects are noted. RES-01 coverage is now a portfolio consideration (PC-1 in `design/scenario-portfolio.md`), and P01 isn't changed. No other coverage changes.
 
 This analysis is **descriptive only**. It contains no classification criteria, scoring, critical-error classifications or coaching. It describes what P01's existing evidence inventory offers each approved behavior. **It does not add scenario requirements and does not re-read or reclassify any baseline run.**
 

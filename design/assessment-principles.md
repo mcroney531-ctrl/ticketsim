@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.3.0
+version: 0.4.0
 ---
 
 # Assessment design principles
@@ -33,4 +33,6 @@ This file collects the approved assessment principles in one place. It is **not*
 | A20 | Closure is judged by whether each part does its job (recap, check, follow-up, close), not by wording or order. Next steps may be communicated before the close. The member doesn't have to be satisfied. | DEC-0033 §7, DEC-0035 |
 | A21 | **Evidence sufficiency.** Accessing a resource doesn't by itself show resourcefulness, but observable application of relevant information can. Learners don't narrate their reasoning for assessment. Don't infer intent when the observable evidence can't tell intents apart; use **Insufficient evidence**. Tell routine from transferable competence by varying scenario opportunities. | DEC-0036 |
 | A22 | Explanations (COM-04) are judged on whether they're **sufficient for the context**. Give reasons where they aid understanding and are appropriate to disclose. Not every statement needs a reason. | DEC-0035 |
+| A24 | **Premature assurances.** A statement is assessed against the actual state when it's made. Plans are communicated as plans, confirmed outcomes as outcomes. Later success doesn't erase a premature assurance, but it may make it less significant. To judge significance, consider certainty, risk, recovery, later confirmation and what the member ended up understanding. A premature assurance is not automatically a critical error or a missed behavior. | DEC-0037 |
+| A25 | **Behavioral aspects.** A behavior may have distinct aspects, each with its own evidence, findings and coaching. Consolidate redundant findings, not distinct development needs. Strength in one aspect must not hide weakness in another. No extra IDs and no aspect scores. | DEC-0037 |
 | A23 | One expectation, one behavior: acknowledgment is COM-02, clarifying and responding are COM-01; realistic expectations throughout are COM-03, the path forward is RC-03; documentation quality is EXE-02, starting follow-up is EXE-03. | DEC-0035 |

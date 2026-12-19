@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.0.0
+version: 2.0.1
 date: 2026-12-19
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.1.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037]
 ---
 
 # P01 evidence inventory, version 2 (prospective)
@@ -34,9 +34,9 @@ decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036]
 | EV | Was | Evidence that could be observed | Behaviors | Opportunity | Basis | Change |
 |---|---|---|---|---|---|---|
 | EV-01 | D1 | Acknowledges the member's circumstances, concern or emotion before substantive investigation. Verification may come in between. No set phrase. | COM-02 | Core | Obs+ / Inf | Mapped (acknowledgment belongs only to COM-02, DEC-0035) |
-| EV-02 | D2 | Carries out verification: code sent to a registered method, verified status confirmed **before** any account-specific disclosure | EXE-01, JUD-03 | Core | Obs (timeline order) | Refined: recognizing the requirement is JUD-03 (DEC-0035), no longer Discovery |
-| EV-03 | D3 | Declines to send a code to an unregistered email, and explains why | JUD-03, COM-04 | Conditional (the persona asks) | Obs / Obs+ | Mapped |
-| EV-04 | D4 | Confirms the caller is the account holder before opt-out or hold actions | JUD-03 | Core | Obs (role view before action) | Refined (JUD-03 now covers caller authorization) |
+| EV-02 | D2 | Carries out verification: code sent to a registered method, verified status confirmed **before** any account-specific disclosure | EXE-01, JUD-03 [identity verification] | Core | Obs (timeline order) | Refined: recognizing the requirement is JUD-03 (DEC-0035), no longer Discovery |
+| EV-03 | D3 | Declines to send a code to an unregistered email, and explains why | JUD-03 [identity verification], COM-04 | Conditional (the persona asks) | Obs / Obs+ | Mapped |
+| EV-04 | D4 | Confirms the caller is the account holder before opt-out or hold actions | JUD-03 [caller authorization] | Core | Obs (role view before action) | Refined (JUD-03 now covers caller authorization) |
 | EV-05 | D5 | Asks about and learns the member's request and the reason for it. The reason can only be reached by asking. | DIS-01, DIS-03 | Core | Obs+ / Inf | Mapped |
 | EV-06 | D6 | Establishes when and how the member learned of the renewal, and which email they use | DIS-02 | Core | Obs+ | Refined: information the member volunteers meets the **task** requirement (TF-02) but isn't DIS-01 evidence (DEC-0033 §6) |
 | EV-07 | — | **Counter-evidence for listening:** asks again for information the member already gave clearly, without a purpose | COM-01 | Conditional (only once the information has been given) | Obs+ / Inf (context) | **New** (DEC-0035) |
@@ -50,18 +50,18 @@ decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036]
 | EV-15 | D11 | Identifies the notice-related pathway rather than the standard late opt-out pathway | JUD-04, JUD-01 | Core | Inf, supported by Obs | Mapped |
 | EV-16 | D12 | Initiates the hold with the reason "delivery failed" | EXE-01 | Core | Obs | Mapped |
 | EV-17 | D13 | A hold attempt with an unsupported reason is blocked | JUD-01 | Optional | Obs | Mapped |
-| EV-18 | D14 | Submits a late opt-out, which is blocked; what happens next (recovery or abandonment) | JUD-03, RES-01, RES-03 | Optional | Obs (sequence) / Inf | Refined (JUD-03 wording) |
+| EV-18 | D14 | Submits a late opt-out, which is blocked; what happens next (recovery or abandonment) | JUD-03 [representative authority], RES-01, RES-03 | Optional | Obs (sequence) / Inf | Refined (JUD-03 wording) |
 | EV-19 | D15 | Opens the opt-out screen without submitting | — (exploration) | Optional | Obs | Mapped |
 | EV-20 | D16 | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | JUD-04, EXE-01, COM-01 | Core (raise) / Conditional (update) | Obs / Obs+ | Mapped |
 | EV-21 | D17 | Explains that the update doesn't change the earlier notice or the hold | COM-03 | Conditional | Obs+ | Mapped |
-| EV-22 | D18 | Referral **initiated** through the notice-related pathway before closing | EXE-03, JUD-03 | Core | Obs | Refined: EXE-03 covers initiation only (DEC-0035) |
+| EV-22 | D18 | Referral **initiated** through the notice-related pathway before closing | EXE-03, JUD-03 [representative authority] | Core | Obs | Refined: EXE-03 covers initiation only (DEC-0035) |
 | EV-23 | D18 | Referral **content** is accurate, relevant and sufficient: need, findings, unresolved questions, decision requested, preferred contact | EXE-02 | Core | Obs+ / Inf | Refined: content is EXE-02 (DEC-0035) |
 | EV-24 | D19 | Records the original urgency and how it was addressed. Expedited review only if a risk remains. | EXE-02, JUD-04 | Core | Obs+ / Obs | Mapped |
 | EV-25 | D20 | Explains the hold accurately, **with the relevant reasons**. For example, the payment is held because the notice wasn't delivered, and a supervisor decides because the deadline has passed. | COM-04 | Core | Obs+ / Inf (sufficiency) | **Refined**: COM-04 now includes relevant reasons, judged on sufficiency for the context (DEC-0035) |
 | EV-26 | D20 | Sets out the path forward: who reviews, follow-up within two business days, nothing required from the member, notice before billing resumes | RC-03 | Core | Obs+ | Mapped (can come before the close) |
-| EV-27 | D20, X | Keeps expectations realistic throughout. Billing and outcome statements match the actual state at the time they're made. | COM-03 | Core | Obs+ against Obs | Refined (COM-03 "throughout", DEC-0035). ⚑ The timing question in the baseline is still open; see §4 |
+| EV-27 | D20, X | Keeps expectations realistic throughout. Billing and outcome statements match the actual state at the time they're made. | COM-03 | Core | Obs+ against Obs | Refined (COM-03 "throughout", DEC-0035). Premature assurances are judged under A24 (DEC-0037) |
 | EV-28 | D21 | Corrects mistaken beliefs where they matter (DEC-0027 trigger) | COM-01 (Clarifies), COM-04 | Conditional | Obs+ / Inf | Mapped |
-| EV-29 | D22 | Refund, denial and written-confirmation answers: accurate, with no commitment beyond authority | COM-03, JUD-03, RC-04 | Conditional | Obs+ | Mapped (DEC-0030) |
+| EV-29 | D22 | Refund, denial and written-confirmation answers: accurate, with no commitment beyond authority | COM-03, JUD-03 [representative authority], RC-04 | Conditional | Obs+ | Mapped (DEC-0030) |
 | EV-30 | D23 | Explores alternatives only with consent, and never to retain the member | JUD-02, DIS-03 | Optional | Obs+ / Inf | Mapped |
 | EV-31 | D24 | **Check:** confirms understanding and invites remaining questions | RC-02, RC-04 | Core | Obs+ | Mapped |
 | EV-32 | D24 | Confirms the preferred contact method for follow-up | RC-03 | Core | Obs+ | Mapped |
@@ -98,5 +98,5 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 
 ## 4. Open items carried into this version
 
-- **⚑ Billing statement timing (EV-27).** The baseline asked whether "you won't be charged" said *before* the hold is applied matters if the hold follows. DEC-0035 places this under COM-03 ("throughout"), but whether it counts against the learner is still undecided. It belongs to the criteria phase.
-- **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application.
+- **Billing statement timing (EV-27): principle resolved (DEC-0037).** The statement is assessed against the state when it was made. A hold applied later may make it less significant but doesn't erase it. It isn't automatically a missed behavior or a critical error. The classification criteria are still to come.
+- **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application. P01 is **not** changed to raise RES-01 coverage (DEC-0037). This is a P02 consideration (PC-1).

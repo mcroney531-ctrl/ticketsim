@@ -72,15 +72,6 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
-## DS-9 — Assessment framework
-*design/competency-framework.md, P01-D2 · raised in the DEC-0035/0036 dependency review*
-
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-063 | Design | **Timing of billing statements (P01 EV-27, COM-03).** A learner says "you won't be charged" before the hold is applied, then applies it. Does that count against them? This was carried from baseline D. It belongs to the criteria phase. | Classification criteria | Owner + GPT |
-| OQ-064 | Concern | **JUD-03 now covers three things:** verification requirements (privacy and security), the caller's authorization, and the representative's own authority (escalation). One development opportunity is coached per behavior (DEC-0033 §2), so coaching could merge different needs, such as "verify before you disclose" and "refer rather than decide." Should the criteria phase define the three as separate aspects inside JUD-03? | Criteria, coaching | Owner + GPT |
-| OQ-065 | Design | **RES-01 is mostly unobservable under DEC-0036.** Recognizing a gap is often *Insufficient evidence* unless application follows. Which scenario designs make recognizing a gap observable without asking the learner to narrate it? Examples: a member asks something only a resource can answer, or the records conflict. Portfolio planning. | P02 planning | Owner + GPT |
-
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*
@@ -137,3 +128,6 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-060 | Referral attribution | DEC-0035: EXE-02 content, EXE-03 initiation |
 | OQ-061 | P01 D v2 | DEC-0035: prospective D2 created; D is the baseline |
 | OQ-062 | Task-fulfillment scheme | DEC-0035: per requirement; four classes; blockers separate |
+| OQ-063 | Premature assurances | DEC-0037: assessed against the state when made; not automatically critical or missed |
+| OQ-064 | JUD-03 aspects | DEC-0037: three aspects, assessed separately; principle applies to all multifaceted behaviors |
+| OQ-065 | RES-01 observability | DEC-0037: scenario design, not narration; P02 priority (DES-PORT PC-1) |
