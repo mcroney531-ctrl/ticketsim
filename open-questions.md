@@ -72,13 +72,6 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
-## DS-10 — Assessment framework dependencies
-*design/assessment-framework.md §11*
-
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-070 | Design | **How specific system feedback is.** DEC-0039 makes feedback specificity (alerts to a problem, identifies the cause, provides the solution) relevant to assessment. SER-02 and SER-05 say only that a block returns "an explanation". Should the system enforcement requirements state the specificity of each block message? It affects how much a system block helps the learner. | SER, scenario design, errors and recovery | Owner + GPT |
-
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*
@@ -93,6 +86,7 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 
 | ID | Type | Question | Resolver |
 |---|---|---|---|
+| OQ-070 | Design | How specific system messages are. Deferred to system interaction design (DEC-0040). Principle: authentic safeguards, not deliberately vague; specificity is accounted for in assessment. | Owner + GPT |
 | OQ-029 | Design | Learner consent, retention and access for voice recordings. | Owner |
 
 ## Resolved

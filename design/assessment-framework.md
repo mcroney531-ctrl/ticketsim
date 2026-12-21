@@ -2,7 +2,7 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0039); layer 2 criteria not yet developed
-version: 1.1.0
+version: 1.1.1
 date: 2026-12-19
 decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
@@ -129,7 +129,7 @@ Classifications describe **observed performance in one interaction**. They don't
 |---|---|
 | **Was there an error?** | Exploration only (viewing or navigating without submitting; **not an error**, DEC-0024), or a submitted action, statement or omission |
 | **How recovery started** | *Independent* (the learner started it) or *prompted* (it followed feedback; see the table below) |
-| **How far recovery got** | Full correction; *incomplete recovery* (the error or its consequences are only partly addressed); *no recovery* |
+| **How far recovery got** | *Full correction* (DEC-0040); *incomplete recovery* (the error or its consequences are only partly addressed); *no recovery* |
 | **Observable steps** | **Recognition** (said or shown), **corrective action** (submitted), **correction outcome** (the resulting state) |
 
 **Don't infer that the learner was unaware just because no corrective action followed** (DEC-0039). If recognition can't be observed, that part is *Insufficient evidence*, not a shortfall.
@@ -194,4 +194,4 @@ Rules:
 
 The four notes raised with v1.0.0 were resolved by DEC-0039: OQ-066 (downstream consequences; DEC-0011's example amended), OQ-067 (recovery descriptors), OQ-068 (feedback), OQ-069 (authoritative sources).
 
-**Open implementation implication (OQ-070).** The *specificity* of system feedback now affects assessment. The system enforcement requirements say a blocked action returns "an explanation" (SER-02, SER-05), but they don't say how specific it is. For example, P01's "supervisor approval required" arguably *identifies the cause* of the block without *providing the solution*. Each scenario's block messages should be designed knowing their specificity level, and the level should be recorded.
+**Deferred to system interaction design (OQ-070, DEC-0040).** System messages reflect authentic workplace safeguards and are not made deliberately vague. Their specificity is accounted for in assessment through the feedback fields in §7. Background: The *specificity* of system feedback now affects assessment. The system enforcement requirements say a blocked action returns "an explanation" (SER-02, SER-05), but they don't say how specific it is. For example, P01's "supervisor approval required" arguably *identifies the cause* of the block without *providing the solution*. Each scenario's block messages should be designed knowing their specificity level, and the level should be recorded.

@@ -11,6 +11,8 @@ This file lists how the simulated systems apply organizational rules. It is **no
 
 **Design principle (DEC-0019):** prevent unauthorized transactions without doing the representative's thinking for them.
 
+**Message principle (DEC-0040):** block messages and other system messages reflect authentic workplace safeguards. They are not made deliberately vague to raise difficulty. How specific each message is gets recorded and accounted for in assessment (DEC-0039). The detailed message design is deferred to system interaction design (OQ-070).
+
 | ID | Action | Category | Requirement | Rule it enforces | Decision |
 |---|---|---|---|---|---|
 | SER-01 | Send verification code | System-enforced | Codes go only to registered contact methods. There is no way to enter new contact details for a code. | POL-007-R05 | DEC-0017 |
