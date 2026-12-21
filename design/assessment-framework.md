@@ -1,10 +1,10 @@
 ---
 id: DES-ASMF
 title: Reusable assessment framework
-status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0038); layer 2 criteria not yet developed
-version: 1.0.0
+status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0039); layer 2 criteria not yet developed
+version: 1.1.0
 date: 2026-12-19
-decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038]
+decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
 ---
 
@@ -76,7 +76,12 @@ Classifications describe **observed performance in one interaction**. They don't
   - Accessing a resource isn't the same as applying it.
   - Learners aren't required to narrate their reasoning.
   - Intent isn't inferred when the evidence can't tell intents apart (DEC-0036).
-- **Avoid multiplying penalties:** identify the *originating* shortfall, its *downstream consequences*, and any *independently supported* further shortfalls (DEC-0038 §3). See the dependency note on DEC-0011's example in §11.
+- **Avoid multiplying penalties (DEC-0038 §3, DEC-0039).** Distinguish the *originating* shortfall, its *downstream consequences*, and any *further shortfalls the evidence independently supports*. **Accountability follows the required outcome; attribution to a behavior follows the evidence.**
+
+  | Situation | Behavioral finding | Task fulfillment | Missing action |
+  |---|---|---|---|
+  | Wrong pathway, so a required action is never taken | Originating shortfall in the behavior that chose the pathway (for example JUD-04) | Required task: *Not fulfilled* | Kept as an explicit finding **linked to** the originating shortfall. Not automatically an Execution shortfall. |
+  | Right action identified, but not carried out | Execution shortfall assessed **separately** | Required task: *Not fulfilled* | Execution finding |
 - **Premature assurances** are assessed against the state at the time the statement was made. A later success can make one less significant, but doesn't erase it (DEC-0037).
 
 ## 6. Interpreting evidence
@@ -92,21 +97,52 @@ Classifications describe **observed performance in one interaction**. They don't
 - Consider frequency and significance.
 - Keep meaningful positive evidence even within a *Partially demonstrated* finding.
 
-**Conflicting evidence (DEC-0038 §8).**
-- Decide which source is authoritative for each claim.
+**Conflicting evidence (DEC-0038 §8, DEC-0039).**
+- Decide which source is authoritative for each claim, using the default mapping below.
 - Tell real contradictions apart from complementary evidence about different aspects.
 - An unresolved, material contradiction makes the affected findings *Insufficient evidence*. Unrelated findings stand.
 
+**Default authoritative sources (DEC-0039)**
+
+| Claim | Authoritative source |
+|---|---|
+| What the representative communicated | Conversation record |
+| Attempted and completed system actions | System event log |
+| Resulting system changes | Final system state |
+| Organizational permissions and requirements | Canonical policies and procedures |
+| The representative's documentation | Saved documentation |
+| Assistance provided | Assistance event record |
+| What the member communicated | Conversation record |
+| Objective scenario facts | Canonical scenario facts and the relevant system records |
+
+- Being the authoritative source doesn't make the evidence reliable. For example, a transcription error in the conversation record is still an evidence limitation.
+- Distinguish **objective scenario truth** from **what the learner could reasonably access**. A learner is assessed on what they could know or find out, not on designer-only facts.
+- Use more than one source where a finding needs it. Document contextual exceptions and unresolved material contradictions.
+
 **Shared evidence (DEC-0033 §2).** One piece of evidence can support distinct behaviors. Coaching is consolidated.
 
-## 7. Errors and recovery (DEC-0024, DEC-0038 §5)
+## 7. Errors and recovery (DEC-0024, DEC-0038 §5, DEC-0039)
 
-| Situation | Meaning |
+**Descriptors:** Exploration · Independent recovery · Prompted recovery · Incomplete recovery · No recovery. These are **not mutually exclusive**. How a recovery started is recorded separately from how far it got.
+
+| Recorded separately | Values |
 |---|---|
-| Exploration, no error | Viewing or navigating without submitting anything. **Not an error** (DEC-0024). |
-| Independent recovery | The learner spots and corrects the error themselves |
-| Prompted recovery | The error is corrected after a prompt, such as a system block, the member or instructional support |
-| Incomplete recovery | The correction doesn't fully address the error or its consequences |
+| **Was there an error?** | Exploration only (viewing or navigating without submitting; **not an error**, DEC-0024), or a submitted action, statement or omission |
+| **How recovery started** | *Independent* (the learner started it) or *prompted* (it followed feedback; see the table below) |
+| **How far recovery got** | Full correction; *incomplete recovery* (the error or its consequences are only partly addressed); *no recovery* |
+| **Observable steps** | **Recognition** (said or shown), **corrective action** (submitted), **correction outcome** (the resulting state) |
+
+**Don't infer that the learner was unaware just because no corrective action followed** (DEC-0039). If recognition can't be observed, that part is *Insufficient evidence*, not a shortfall.
+
+**Feedback and prompted recovery (DEC-0039).** System feedback can start a prompted recovery. Receiving feedback isn't, by itself, dependence or poor performance. For each piece of feedback, record:
+
+| Field | Values |
+|---|---|
+| Source | System · member · workplace resource · instructional support |
+| Specificity | Alerts to a problem · identifies the cause · provides the solution |
+| What the learner did independently afterward | What the learner worked out and corrected without further help |
+
+Feedback that points out a problem is different from guidance that replaces the learner's reasoning. Where the evidence supports it, keep evidence of independent Resourcefulness, Judgment and Execution during the recovery.
 
 - Assess the original error and the recovery **separately**, then decide the classification.
 - Consider severity, independence, timeliness and completeness.
@@ -154,9 +190,8 @@ Rules:
 
 **How this works is deferred** until the practice and coaching experiences are designed.
 
-## 11. Dependency notes (for owner review)
+## 11. Dependency notes
 
-- **DEC-0011's worked example and "without multiplying penalties."** DEC-0011's example says a learner who takes the standard pathway after a failed delivery "still gets 'hold not initiated' evaluated as a missed opportunity." Under DEC-0038 §3, the missing hold looks like a **downstream consequence** of the originating pathway shortfall (JUD-04), not automatically an independent shortfall. The requirement still applies (DEC-0011 stands). What's open is whether the omission is recorded as a separate *Missed opportunity* under EXE-01, or as a consequence attached to the JUD-04 finding (OQ-066).
-- **There's no category for "no recovery".** The four situations in §7 don't name the case where an error is never corrected. DEC-0024 called it "repeated failures or giving up." Is it *incomplete recovery*, or a fifth descriptor? (OQ-067)
-- **What counts as prompted.** Is a system block (SER-05) a prompt? A system block is real workplace support, but if it counts as prompting, almost every recovery in P01 is "prompted". (OQ-068)
-- **Authoritative sources need naming.** §6 needs a default list of authoritative sources for each type of claim. For example: the system log for actions; the transcript for what was said; documentation for what was recorded; the knowledge base for what policy requires. (OQ-069)
+The four notes raised with v1.0.0 were resolved by DEC-0039: OQ-066 (downstream consequences; DEC-0011's example amended), OQ-067 (recovery descriptors), OQ-068 (feedback), OQ-069 (authoritative sources).
+
+**Open implementation implication (OQ-070).** The *specificity* of system feedback now affects assessment. The system enforcement requirements say a blocked action returns "an explanation" (SER-02, SER-05), but they don't say how specific it is. For example, P01's "supervisor approval required" arguably *identifies the cause* of the block without *providing the solution*. Each scenario's block messages should be designed knowing their specificity level, and the level should be recorded.

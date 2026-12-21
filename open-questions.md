@@ -73,14 +73,11 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-10 — Assessment framework dependencies
-*design/assessment-framework.md §11 · raised in the DEC-0038 dependency review*
+*design/assessment-framework.md §11*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-066 | Concern | **DEC-0011's worked example and "without multiplying penalties."** After a wrong pathway, is a missed required action (such as the hold) a separate *Missed opportunity* under its own behavior (EXE-01), or recorded as a downstream consequence of the originating shortfall (JUD-04)? The requirement still applies either way. | Layer 2 criteria (Execution, Judgment) | Owner + GPT |
-| OQ-067 | Design | **No category for "no recovery".** The four situations don't name an error that's never corrected. Is it *incomplete recovery*, or a fifth descriptor? | Errors and recovery | Owner + GPT |
-| OQ-068 | Design | **Is a system block a prompt?** If a block like SER-05 counts as prompting, almost all recovery in P01 becomes "prompted". Should real system feedback count as a prompt, separately from member prompts and instructional prompts? | Errors and recovery, assistance | Owner + GPT |
-| OQ-069 | Design | **Default authoritative source for each claim type.** For example: system log for actions; transcript for what was said; documentation for what was recorded; knowledge base for policy requirements. | Conflicting evidence, implementation | Owner + GPT (Claude can draft) |
+| OQ-070 | Design | **How specific system feedback is.** DEC-0039 makes feedback specificity (alerts to a problem, identifies the cause, provides the solution) relevant to assessment. SER-02 and SER-05 say only that a block returns "an explanation". Should the system enforcement requirements state the specificity of each block message? It affects how much a system block helps the learner. | SER, scenario design, errors and recovery | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -141,3 +138,7 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-063 | Premature assurances | DEC-0037: assessed against the state when made; not automatically critical or missed |
 | OQ-064 | JUD-03 aspects | DEC-0037: three aspects, assessed separately; principle applies to all multifaceted behaviors |
 | OQ-065 | RES-01 observability | DEC-0037: scenario design, not narration; P02 priority (DES-PORT PC-1) |
+| OQ-066 | Downstream consequences | DEC-0039: originating shortfall + unfulfilled task + linked finding; DEC-0011 example amended |
+| OQ-067 | No-recovery category | DEC-0039: five descriptors, not mutually exclusive; initiation recorded separately from completeness |
+| OQ-068 | System block as prompt | DEC-0039: can start a prompted recovery; record source, specificity and what the learner did independently afterward |
+| OQ-069 | Authoritative sources | DEC-0039: default mapping for each claim |

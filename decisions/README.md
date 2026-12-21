@@ -42,3 +42,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0036](DEC-0036-evidence-sufficiency.md) | Evidence sufficiency for behavioral conclusions | Accepted | 2026-12-19 |
 | [DEC-0037](DEC-0037-premature-assurances-aspects-res01.md) | Premature assurances, behavioral aspects, RES-01 coverage | Accepted | 2026-12-19 |
 | [DEC-0038](DEC-0038-reusable-assessment-framework.md) | Reusable assessment framework: classifications, evidence, errors, critical errors, synthesis | Accepted | 2026-12-19 |
+| [DEC-0039](DEC-0039-framework-dependency-resolutions.md) | Downstream consequences, recovery descriptors, feedback, authoritative sources (amends DEC-0011 example) | Accepted | 2026-12-21 |

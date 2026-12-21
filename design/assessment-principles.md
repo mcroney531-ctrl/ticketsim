@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.5.0
+version: 0.6.0
 ---
 
 # Assessment design principles
@@ -38,9 +38,10 @@ This file collects the approved assessment principles in one place. It is **not*
 | A24 | **Premature assurances.** A statement is assessed against the actual state when it's made. Plans are communicated as plans, confirmed outcomes as outcomes. Later success doesn't erase a premature assurance, but it may make it less significant. To judge significance, consider certainty, risk, recovery, later confirmation and what the member ended up understanding. A premature assurance is not automatically a critical error or a missed behavior. | DEC-0037 |
 | A26 | **Universal classification definitions**, meaningful shortfalls, sufficiency for *Missed opportunity*, and no multiplying of penalties. | DEC-0038 §1–3 |
 | A27 | **Three layers:** universal standards, reusable behavior criteria, scenario evidence. | DEC-0038 §4 |
-| A28 | **Errors and recovery:** exploration, independent recovery, prompted recovery, incomplete recovery. Assess the error and the recovery separately. | DEC-0038 §5 |
+| A28 | **Errors and recovery:** exploration, independent recovery, prompted recovery, incomplete recovery, no recovery. Not mutually exclusive. Record how recovery started separately from how far it got, and recognition, corrective action and outcome separately. Don't infer unawareness from the absence of correction. Record each piece of feedback's source, specificity and what the learner did independently afterward. | DEC-0038 §5, DEC-0039 |
 | A29 | **Assistance** is judged by how much it replaced the learner's own reasoning or action. Real workplace support is distinct from instructional support. | DEC-0038 §6 |
-| A30 | **Repeated opportunities** are assessed as a pattern. **Conflicting evidence** is resolved by the source authoritative for that claim; otherwise it's *Insufficient evidence*. | DEC-0038 §7–8 |
+| A30 | **Repeated opportunities** are assessed as a pattern. **Conflicting evidence** is resolved using the default authoritative source for each claim. Authority doesn't guarantee reliability. A learner is assessed on what they could reasonably access. An unresolved material contradiction is *Insufficient evidence*. | DEC-0038 §7–8, DEC-0039 |
+| A33 | **Accountability follows the required outcome; attribution to a behavior follows the evidence.** A wrong pathway produces an originating shortfall plus an unfulfilled task, with the missing action linked to it. It isn't automatically a second behavioral shortfall. | DEC-0039 |
 | A31 | **Critical errors** are a separate dimension, written as fully specified rules. They aren't offset or automatically erased by recovery. No pass/fail. | DEC-0038 §9 |
 | A32 | **Five dimensions**, never collapsed. Internal assessment is kept separate from selective coaching. **Longitudinal mechanics are deferred.** | DEC-0038 §10–11 |
 | A25 | **Behavioral aspects.** A behavior may have distinct aspects, each with its own evidence, findings and coaching. Consolidate redundant findings, not distinct development needs. Strength in one aspect must not hide weakness in another. No extra IDs and no aspect scores. | DEC-0037 |
