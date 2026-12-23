@@ -34,7 +34,7 @@ Column key:
 |---|---|---|---|---|---|---|---|---|---|---|
 | DIS-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | Inh. | Volunteered information; repetition counts under COM-01 |
 | DIS-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | Separated from identity verification (JUD-03/EXE-01) |
-| DIS-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | **Final revised version** kept, verbatim. Audit A-5, proposal P-3 |
+| DIS-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (revised, DEC-0043) | — | Inh. | Final revised version kept. Consent and control added (DEC-0043) |
 | RES-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | Inh. + IE (habitual vs purposeful) | Audit A-1 |
 | RES-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. + IE (routine navigation) | |
 | RES-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (P01) | — | Inh. | Audit A-2 |
@@ -50,11 +50,11 @@ Column key:
 | EXE-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Quality criteria (not aspects) | Inh. | |
 | EXE-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | |
 | RC-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | |
-| RC-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. (proposal P-1) | **Final revised version** kept (reasonable efforts). Audit A-6 |
+| RC-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (+ boundary illustrations) | — | Inh. | Final revised version kept. Boundary added (DEC-0043); P-1 rejected |
 | RC-03 | **Abbreviated in packet** | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | Inh. | Canonical title and scope kept, as the packet instructs |
 | RC-04 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | Inh. | |
-| RC-05 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. (proposal P-2) | Avoids double penalties with RC-01 to RC-04 |
+| RC-05 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | **+ interruption guidance** (DEC-0043) | Avoids double penalties with RC-01 to RC-04 |
 
 **Coverage result:** 22 of 22 canonical behaviors have every required element. No missing approvals.
 
-**Wording (DES-CRIT v1.1.0):** every behavior section is the packet text verbatim, under canonical headings. The only differences are marked approved additions (DEC-0041, DEC-0042).
+**Wording (DES-CRIT v1.2.0):** every behavior section is the packet text verbatim, under canonical headings. 66 of 66 classification criteria are identical. Every other difference is a marked approved addition (DEC-0041, DEC-0042, DEC-0043). See audit §5.

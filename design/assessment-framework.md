@@ -2,9 +2,9 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria documented in DES-CRIT (pending independent review and owner acceptance)
-version: 1.3.0
+version: 1.4.0
 date: 2026-12-19
-decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042]
+decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
 ---
 
@@ -83,11 +83,14 @@ Classifications describe **observed performance in one interaction**. They don't
   | Wrong pathway, so a required action is never taken | Originating shortfall: the **earliest one the evidence supports** (DEC-0042), for example DIS-01, DIS-02, RES-02, RES-03, JUD-01, or JUD-04 when facts and policy were correct | Required task: *Not fulfilled* | Kept as an explicit finding **linked to** the originating shortfall. Not automatically an Execution shortfall. |
   | Right action identified, but not carried out | Execution shortfall assessed **separately** | Required task: *Not fulfilled* | Execution finding |
 - **Attributing the primary shortfall (DEC-0042).** When several behaviors could explain the same incorrect outcome, the primary shortfall is the **earliest shortfall the evidence supports**, not an assumption about where the reasoning broke down. Different origins mean different development needs and different coaching. If the origin can't be reliably identified, keep the observable shortfall and don't invent a diagnosis. Shortfalls that are independently supported are assessed separately. This is not a fixed hierarchy of competencies.
-- **Reasonably available information (DEC-0041). Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
+- **Undetermined origin (DEC-0043).** Keep an observable shortfall distinct from its cause. Record it under the behavior the evidence directly supports, even when the origin is undetermined. JUD-04 may capture an observed inappropriate decision where sufficient information and opportunity are established, but unsuccessful outcomes are **not** attributed to JUD-04 automatically. Assess earlier behaviors independently, using *Insufficient evidence* where warranted. Record task fulfillment separately. Coaching doesn't invent an underlying development need.
+- **Reasonably available information (DEC-0041).** Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
   - Assess reasonable efforts (for example, to confirm understanding), not internal states nobody can observe.
   - Ordinary conversational confirmation is accepted when the circumstances make it appropriate. Further clarification is required when observable signs reasonably call for it.
   - A misunderstanding the representative couldn't reasonably detect is not a shortfall.
   - Keep the evaluator's ground truth (canonical scenario facts, persona files) separate from what the representative could access (DEC-0039).
+  - **Scope (DEC-0043).** This principle governs *behavioral* assessment. Task fulfillment records actual outcomes, with external blockers recorded separately. Critical-error rules define their own trigger conditions.
+  - *Insufficient evidence* concerns the evaluator's ability to establish the **representative's performance**, not the ability to prove the member's internal comprehension (DEC-0043).
 - **Premature assurances** are assessed against the state at the time the statement was made. A later success can make one less significant, but doesn't erase it (DEC-0037).
 
 ## 6. Interpreting evidence
@@ -174,7 +177,7 @@ A **separate dimension**, not a sixth classification. It is defined by unaccepta
 |---|---|
 | Prohibited action or omission | |
 | Organizational requirement it rests on | The rule ID it comes from |
-| Trigger conditions and the point the violation occurs | |
+| Trigger conditions and the point the violation occurs | Must state explicitly the relevant **knowledge, opportunity and control** of the representative (DEC-0043) |
 | Do attempted violations count? | Must be consistent with DEC-0015 and DEC-0024 for blocked attempts |
 | Why it carries consequences | |
 | How risk, actual consequences and recovery are taken into account | Actual, potential or prevented consequence; any mitigation afterward |

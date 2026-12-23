@@ -1,7 +1,7 @@
 ---
 id: BRIEF-REV-CRIT
 title: Independent review brief — reusable behavior-specific assessment criteria
-status: for independent review (GPT) and owner acceptance
+status: revised for FINAL independent review (GPT) and owner acceptance
 date: 2026-12-23
 prepared_by: Claude
 ---
@@ -13,7 +13,8 @@ prepared_by: Claude
 ## Files to review
 | File | What it is |
 |---|---|
-| `design/behavior-criteria.md` (DES-CRIT v1.1.0) | Canonical layer 2 criteria for 22 behaviors, **in the approved wording** |
+| `design/behavior-criteria.md` (DES-CRIT v1.2.0) | Canonical layer 2 criteria for 22 behaviors, in the approved wording, plus marked refinements (DEC-0042, DEC-0043) |
+| `decisions/DEC-0042-…`, `decisions/DEC-0043-…` | Attribution principle; final reconciliation |
 | `decisions/DEC-0041-behavior-criteria-and-reasonably-available-information.md` | **New.** Criteria approval, the new universal principle, inventory erratum, COM-01 aspects |
 | `design/reviews/behavior-criteria-reconciliation.md` | **New.** Inventory and matrix of each behavior |
 | `design/reviews/behavior-criteria-consistency-audit.md` | **New.** Framework alignment, findings A-1 to A-9, editorial changes E-1 to E-7, proposals P-1 and P-2 |
@@ -36,12 +37,11 @@ The historical P01 baseline (`D-evidence-inventory.md`) is **unchanged**.
 7. Findings A-1 to A-9 are each resolved, deferred or accepted as worded.
 8. No scoring, P01 criteria, critical-error rules, coaching content or implementation is introduced.
 
-## Unresolved issues (summary)
-- A-1 to A-4: which behavior is originating for assumptions, a wrong pathway, unauthorized promises, and inaccurate information (OQ-071 to OQ-074).
-- A-5: the DIS-03 example compared with SVC-006 and the consent rule (OQ-075).
-- A-6: the RC-02 Partially/Missed boundary (OQ-076).
-- A-7, A-8, A-9: confirmations (COM-01 aspects, the principle's scope, the erratum).
-- P-1, P-2, P-3: optional clarifications for RC-02 and RC-05, and the DIS-03 consent sentence.
+## Unresolved issues
+
+**None.** All audit findings (A-1 to A-9) and proposals (P-1 to P-3) are closed by DEC-0042 and DEC-0043. OQ-071 to OQ-077 are resolved. Verification and the dependency review are in the audit (§5 and §6).
+
+The milestone stays **pending final independent review and owner acceptance**.
 
 ## Next phase (after acceptance; not started)
 P01-specific assessment criteria. A-2 bears on it directly.

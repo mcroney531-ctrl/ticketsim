@@ -1,18 +1,18 @@
 ---
 id: DES-CRIT
 title: Reusable behavior-specific assessment criteria (assessment layer 2)
-status: documented; criteria approved by owner (DEC-0041); documentation pending independent review and owner acceptance
-version: 1.1.0
+status: documented; criteria approved by owner (DEC-0041, refined by DEC-0042, DEC-0043); documentation pending final independent review and owner acceptance
+version: 1.2.0
 date: 2026-12-23
 prepared_by: Claude (documentation and reconciliation only)
 source: TicketSim Behavior Criteria Working Session packet (owner and GPT), reconciled against the repository at e1a08cb
-decisions: [DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042]
+decisions: [DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043]
 related: [design/assessment-framework.md, design/competency-framework.md]
 ---
 
 # Reusable behavior-specific assessment criteria
 
-> **v1.1.0: approved wording.** Everything below the conventions heading, including each behavior's purpose, criteria, considerations, examples and notes, uses the **exact approved wording** of the working-session packet (DEC-0041). Canonical behavior titles are used for the headings. The only additions are the approved principles marked **[Approved addition]**.
+> **v1.2.0: approved wording plus approved refinements.** Everything below the conventions heading, including each behavior's purpose, criteria, considerations, examples and notes, uses the **exact approved wording** of the working-session packet (DEC-0041). Canonical behavior titles are used for the headings. The only additions are the approved principles marked **[Approved addition]**.
 
 This is **layer 2** of the assessment architecture (`design/assessment-framework.md` §1). It covers the **22** canonical behaviors. *Not applicable* and *Insufficient evidence* use the universal definitions unless a behavior has its own guidance. Scenario evidence inventories (layer 3) put these criteria in context.
 
@@ -48,6 +48,9 @@ The existing framework governs applicability, evidence sufficiency, task fulfill
 - **[Approved addition, DEC-0041] Aspects and quality criteria.** JUD-03 has three aspects (identity verification, caller authorization, representative authority). COM-01 has two (Clarifies, Responds). EXE-02's accuracy, relevance and sufficiency are qualities of the record, not aspects. None is scored separately.
 - **[Approved addition, DEC-0041] Reasonably available information.** Assess performance against information reasonably available to the representative at that point in the interaction, not privileged evaluator knowledge or the member's undisclosed thoughts, beliefs or understanding (`design/assessment-framework.md` §5).
 - **[Approved addition, DEC-0042] Attribution.** When several behaviors could explain one incorrect outcome, the primary shortfall is the **earliest shortfall the evidence supports**, not an assumed breakdown in reasoning. If the origin can't be reliably identified, keep the observable shortfall without inventing a diagnosis. Independently supported shortfalls are assessed separately. There is no fixed hierarchy of competencies.
+- **[Approved addition, DEC-0043] Undetermined origin.** Keep an observable shortfall distinct from its underlying cause. Record the shortfall under the behavior the evidence directly supports, even if its origin is undetermined. Assess earlier behaviors independently, using *Insufficient evidence* where applicable and warranted. Record task fulfillment separately. Coaching addresses observable performance without inventing an underlying development need.
+- **[Approved addition, DEC-0043] Scope of the reasonably-available-information principle.** It governs behavioral assessment. Task fulfillment records actual outcomes, with external blockers recorded separately. Critical-error specifications define their own trigger conditions, including relevant knowledge, opportunity and control.
+- **[Approved addition, DEC-0043] Insufficient evidence** concerns the evaluator's ability to establish the representative's performance, not the ability to prove the member's internal comprehension.
 - *Note:* the working recommendation above on OQ-070 and "full correction" was later decided in DEC-0040.
 
 ---
@@ -110,6 +113,7 @@ The existing framework governs applicability, evidence sufficiency, task fulfill
 - Distinguish understanding the member's needs from selecting the appropriate solution (Judgment).
 - Respect the member's preferences and decisions.
 - Identifying a need does not authorize overriding a member's request or steering them toward an unwanted alternative. The goal is not sales or retention for its own sake.
+- **[Approved addition, DEC-0043]** Understanding underlying needs is distinct from presenting alternatives. Presenting alternatives requires the member's consent to discuss them (DEC-0026 §3). Alternatives must not obstruct or delay a request the member is entitled to make, and the member keeps control of the decision. DIS-03 can be fully demonstrated even when the member declines alternatives.
 
 **Observable evidence may include:**
 
@@ -124,7 +128,7 @@ None of these individual techniques is mandatory.
 
 - A member seeking cancellation because they cannot attend 20 games may benefit from a smaller package; a member permanently relocating may not.
 - Explicit confirmation: “Okay, so you're looking to reduce your financial commitment rather than give up your membership entirely.”
-- Applied understanding: the representative investigates smaller packages rather than immediately initiating cancellation, where that is appropriate and consistent with the member's preferences and applicable policy.
+- **[Approved addition, DEC-0043]** A member requests cancellation because they can no longer attend enough games to justify their membership. After establishing that underlying need and receiving consent to discuss alternatives, the representative explores a more suitable membership option. *(Replaces the working session's "applied understanding" example.)*
 
 The owner specifically questioned how “understands” could be evaluated. The final criteria reflect the observable manifestation of understanding, including the owner's example of a representative saying “Okay so you're _____” and then going down the appropriate path. Restating the need is not mandatory if subsequent actions demonstrate that it was established and considered.
 
@@ -217,6 +221,7 @@ The owner specifically questioned how “understands” could be evaluated. The 
 - In ambiguous situations, seeking appropriate clarification can demonstrate sound Judgment.
 - Do not penalize a learner for unresolved contradictions or gaps in the policy itself.
 - Verification, caller authorization and representative authority specifically belong under JUD-03.
+- **[Approved addition, DEC-0043]** Assess JUD-01 for inaccurate information only when evidence establishes incorrect policy interpretation. If the cause of an inaccuracy can't be reliably established, assess the observable communication shortfall (COM-03 or COM-04) without inferring a policy knowledge deficiency.
 
 **Illustrative example:** Recognizing that the standard renewal deadline has passed but overlooking the notice-related exception may represent a consequential policy-interpretation shortfall. **[Approved addition, DEC-0042]** JUD-01 is the primary shortfall only when the evidence shows the facts were established but the policy was misinterpreted.
 
@@ -268,6 +273,10 @@ The owner specifically questioned how “understands” could be evaluated. The 
 - Assess attempted violations and recovery under the approved framework.
 - Preserve distinct findings across the applicable aspects; a strength in one must not hide a consequential deficiency in another.
 - Assess critical errors separately.
+- **[Approved addition, DEC-0043]** **Unauthorized promises.** JUD-03 applies when evidence establishes that the representative incorrectly represents or exercises their authority. An unsupported promise does not on its own establish that the representative misunderstood their authority. That is assessed under COM-03.
+  - "I can approve your cancellation myself.": JUD-03.
+  - "It needs supervisor approval, but I'm sure they'll approve it.": COM-03.
+  - "Your cancellation will be approved.": COM-03, unless additional evidence establishes a distinct authority shortfall.
 
 **Illustrative example:** A representative correctly verifies the caller but improperly promises that an exception will be approved. These involve distinct aspects of JUD-03.
 
@@ -289,6 +298,7 @@ The owner specifically questioned how “understands” could be evaluated. The 
 - Distinguish selecting an action from executing it.
 - A correct outcome alone does not establish sound Judgment when the evidence indicates incorrect reasoning or does not support independent selection.
 - Do not require narration of the reasoning.
+- **[Approved addition, DEC-0043]** JUD-04 may capture an observed inappropriate decision where sufficient information and reasonable opportunity are established. Do not automatically attribute unsuccessful outcomes to JUD-04. Assess earlier behaviors independently (DEC-0042).
 
 **Illustrative example:** In P01, applying a notice-related hold and referring the cancellation request to a supervisor can represent an appropriate course of action even though the cancellation has not been resolved.
 
@@ -366,6 +376,7 @@ The owner specifically questioned how “understands” could be evaluated. The 
 - Consider later corrections under the recovery framework.
 - Distinguish managing expectations throughout the interaction from communicating the concrete path forward (RC-03).
 - Materially consequential misinformation is assessed separately under applicable critical-error rules.
+- **[Approved addition, DEC-0043]** COM-03 covers unsupported assurances or commitments, including promising an outcome that needs someone else's approval ("It needs supervisor approval, but I'm sure they'll approve it."), and unsupported expectations about an outcome, timeline or commitment. Avoid duplicate findings with JUD-03, JUD-01 or COM-04 unless the evidence independently supports distinct shortfalls.
 
 **Illustrative examples**
 
@@ -400,6 +411,7 @@ The goal is supported commitments, not avoidance of commitments.
 - Distinguish policy interpretation (JUD-01), expectation management (COM-03) and the accessibility of an explanation (COM-04).
 - Do not assume an explanation was poor solely because a member remains confused; assess how the learner responds.
 - Checking understanding is distinct and belongs under RC-02.
+- **[Approved addition, DEC-0043]** COM-04 applies where evidence establishes an inaccurate, confusing or misleading explanation. Where the cause can't be reliably established, assess the observable communication shortfall here without inferring a policy knowledge deficiency (JUD-01).
 
 The expectation is making what is happening and, when meaningful, why it is happening clear to the member.
 
@@ -535,6 +547,10 @@ The purpose describes the service goal. The final criteria below assess the repr
 - Do not require agreement or satisfaction.
 - Distinguish checking understanding from inviting and addressing remaining questions (RC-04).
 - Do not hold the representative responsible for guaranteeing the member's comprehension.
+- **[Approved addition, DEC-0043]** **Boundary between Partially demonstrated and Missed opportunity.** A meaningful but inadequate effort to address an observable misunderstanding differs from failing to address it. An earlier understanding check does not excuse ignoring a consequential misunderstanding later. For example, the member asks: "So my membership is officially canceled?"
+  - Demonstrated: "Not yet. Your payment is on hold, and a supervisor still needs to review your request."
+  - Partially demonstrated: "Not quite, there's still some processing to do."
+  - Missed opportunity: "Alright, thanks for calling!"
 
 **Final owner clarification:** The owner questioned whether a representative could actually determine if the member understands, given that a member might answer “yes” without comprehending the explanation. The approved distinction is that a response of “yes” to “Does that make sense?” can be sufficient unless the representative has a reasonable indication that further clarification is needed. Do not penalize a representative for misunderstanding that was not reasonably detectable. Do not use private member-persona beliefs available to the evaluator but unavailable to the representative to establish a deficiency.
 
@@ -597,6 +613,7 @@ The expectation is allowing a reasonable opportunity to handle unfinished busine
 - Assess tone and closure in context; a natural, concise conclusion may suffice.
 - Do not penalize a learner for a member-initiated disconnect or technical failure outside their control.
 - Do not use member satisfaction as a proxy.
+- **[Approved addition, DEC-0043]** **Interruptions.** An unexpected interruption before a closing opportunity exists: *Not applicable*. Not enough evidence to determine what happened: *Insufficient evidence*. The representative ends the interaction abruptly despite a reasonable opportunity to close professionally: *Missed opportunity*. Professional closure already shown before an interruption: *Demonstrated*. An interruption does not invalidate existing evidence.
 - Omitted recaps, checks and follow-up explanations are assessed against their respective behaviors; do not penalize them again here.
 
 **Context:** The approved professional closing structure may include recap, a check for remaining questions or understanding as appropriate, a clear follow-up path and a respectful closing signal. The owner offered the natural phrasing “okay to recap, X, if you don't have any other questions I'll close out our call, and you can always follow up with Y. Thanks for ...” as an example of useful structure, not a mandatory script.

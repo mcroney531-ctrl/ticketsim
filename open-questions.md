@@ -72,17 +72,6 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
-## DS-11 — Behavior criteria consistency
-*design/reviews/behavior-criteria-consistency-audit.md · for owner and GPT*
-
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-077 | Design | **Recording a shortfall when the origin is unclear (DEC-0042).** "Keep the observable shortfall without inventing a diagnosis": under which behavior is it recorded, and how are the upstream behaviors classified (for example *Insufficient evidence*)? Example: a wrong pathway with no evidence of whether the facts or the policy were understood. | P01 criteria, coaching | Owner + GPT |
-| OQ-073 | Concern | **Promising an unauthorized outcome (A-3).** JUD-03 [representative authority] vs COM-03, plus a possible critical error. Default attribution and consolidation? | Criteria, critical errors | Owner + GPT |
-| OQ-074 | Concern | **Inaccurate information (A-4).** COM-04 vs JUD-01 vs COM-03, plus critical-error misinformation. | Criteria, critical errors | Owner + GPT |
-| OQ-075 | Concern | **DIS-03 example compared with SVC-006 and DEC-0026 §3 (A-5).** Confirm that investigating alternatives must not delay a request the member is entitled to make. | Criteria wording | Owner |
-| OQ-076 | Design | **RC-02 Partially/Missed boundary (A-6)** for an attempted check that leaves a consequential misunderstanding unaddressed. | Criteria | Owner + GPT |
-
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*
@@ -149,3 +138,8 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-069 | Authoritative sources | DEC-0039: default mapping for each claim |
 | OQ-071 | Unsupported assumption attribution | DEC-0042 |
 | OQ-072 | Wrong-pathway attribution | DEC-0042 |
+| OQ-073 | Unauthorized promises | DEC-0043 §3 |
+| OQ-074 | Inaccurate information | DEC-0043 §4 |
+| OQ-075 | DIS-03 example and consent | DEC-0043 §5 |
+| OQ-076 | RC-02 boundary | DEC-0043 §6 |
+| OQ-077 | Undetermined origin | DEC-0043 §2 |

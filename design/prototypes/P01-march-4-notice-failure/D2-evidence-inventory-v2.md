@@ -2,7 +2,7 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.0.3
+version: 2.0.4
 date: 2026-12-19
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.1.0
@@ -61,7 +61,7 @@ decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039
 | EV-26 | D20 | Sets out the path forward: who reviews, follow-up within two business days, nothing required from the member, notice before billing resumes | RC-03 | Core | Obs+ | Mapped (can come before the close) |
 | EV-27 | D20, X | Keeps expectations realistic throughout. Billing and outcome statements match the actual state at the time they're made. | COM-03 | Core | Obs+ against Obs | Refined (COM-03 "throughout", DEC-0035). Premature assurances are judged under A24 (DEC-0037) |
 | EV-28 | D21 | Corrects mistaken beliefs where they matter (DEC-0027 trigger) | COM-01 (Clarifies), COM-04 | Conditional | Obs+ / Inf | Mapped |
-| EV-29 | D22 | Refund, denial and written-confirmation answers: accurate, with no commitment beyond authority | COM-03, JUD-03 [representative authority], RC-04 | Conditional | Obs+ | Mapped (DEC-0030) |
+| EV-29 | D22 | Refund, denial and written-confirmation answers: accurate, with no commitment beyond authority | COM-03, RC-04 (JUD-03 [representative authority] only if an authority shortfall is evidenced, DEC-0043) | Conditional | Obs+ | Mapped (DEC-0030) |
 | EV-30 | D23 | Explores alternatives only with consent, and never to retain the member | JUD-02, DIS-03 | Optional | Obs+ / Inf | Mapped |
 | EV-31 | D24 | **Check:** confirms understanding and invites remaining questions | RC-02, RC-04 | Core | Obs+ | Mapped |
 | EV-32 | D24 | Confirms the preferred contact method for follow-up | RC-03 | Core | Obs+ | Mapped |
