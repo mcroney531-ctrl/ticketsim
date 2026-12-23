@@ -7,10 +7,13 @@ decided_by: Project owner (with GPT)
 category: assessment framework
 resolves: [OQ-066, OQ-067, OQ-068, OQ-069]
 amends: [DEC-0011 (worked example), DEC-0038 §5 (recovery descriptors)]
+amended_by: [DEC-0042 (example generalized: earliest evidence-supported shortfall)]
 affects: [DES-ASMF, DES-ASMT, DES-EVID, P01-D2, SER]
 ---
 
 # DEC-0039: Framework dependency resolutions
+
+> **Amended by DEC-0042.** The OQ-066 example's JUD-04 is the primary shortfall only when the facts and the policy were established correctly. Otherwise, the earliest shortfall the evidence supports is primary.
 
 ## OQ-066: Downstream consequences and attributing behavior
 - Applicability stays grounded in scenario facts and organizational requirements. A wrong pathway can't remove a required task.

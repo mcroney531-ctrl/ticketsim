@@ -34,13 +34,13 @@ subject: design/behavior-criteria.md v1.0.0 (DES-CRIT)
 
 ## 2. Substantive findings (owner review)
 
-**A-1. "Unsupported assumption" could be penalized three times.**
+**A-1. "Unsupported assumption" could be penalized three times.** *Resolved by DEC-0042 (earliest shortfall the evidence supports).*
 - The Missed criteria for **DIS-01** ("relies on unsupported assumptions"), **DIS-02** ("proceeds on materially unsupported assumptions") and **RES-01** ("proceeds on unsupported assumptions despite a reasonably identifiable information gap") can all be triggered by the same action.
 - DEC-0039 requires identifying the *originating* shortfall, but the criteria don't say which behavior is the origin.
 - *Possible rule:* information obtainable by asking → DIS-01; facts available but not established → DIS-02; a gap that needed investigation beyond the conversation → RES-01.
 - *Decision needed.*
 
-**A-2. Which behavior is originating when the pathway is wrong?**
+**A-2. Which behavior is originating when the pathway is wrong?** *Resolved by DEC-0042. The owner refined the proposal from "earliest broken link" to "earliest shortfall the evidence supports", and made it a universal principle, not a hierarchy.*
 - DEC-0039's example names **JUD-04** as the originating shortfall when a learner takes the wrong pathway.
 - The criteria's examples attach the same P01 event to **RES-03** (the bounced finding not used), **JUD-01** (the notice-related exception overlooked) and **JUD-04** (the wrong course chosen).
 - *Possible rule:* attribute to the earliest observable link that broke:
@@ -96,6 +96,7 @@ subject: design/behavior-criteria.md v1.0.0 (DES-CRIT)
 | E-4 | The RES-01 and RES-02 considerations about evidence sufficiency are labeled "Insufficient evidence:". The wording is unchanged. |
 | E-5 | Formatting normalized. "Observable evidence may include" lists are kept as non-mandatory. The owner's approval notes for DIS-03 and RC-02 are kept as "Approval note" paragraphs. |
 | E-6 | The packet's §2 "working design recommendation" on OQ-070 and "full correction" was already decided in DEC-0040. It is consistent and was not re-recorded. |
+| E-8 | **Reverted after review.** The 61 paraphrased classification-criteria entries were restored to the packet's exact wording (all 66 now match). The purpose lines (20 of 22 differ from the packet), the considerations and the examples remain editorially consolidated. They can be restored verbatim if the owner wants. |
 | E-7 | Each JUD-01 and JUD-03 example now has a pointer to audit finding A-2 or A-3, so a reviewer sees the open attribution question next to it. These pointers can be removed once A-2 and A-3 are resolved. |
 
 ## 4. Proposed clarifications (not added)

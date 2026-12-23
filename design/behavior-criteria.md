@@ -2,15 +2,17 @@
 id: DES-CRIT
 title: Reusable behavior-specific assessment criteria (assessment layer 2)
 status: documented; criteria approved by owner (DEC-0041); documentation pending independent review and owner acceptance
-version: 1.0.0
+version: 1.0.1
 date: 2026-12-23
 prepared_by: Claude (documentation and reconciliation only)
 source: TicketSim Behavior Criteria Working Session packet (owner and GPT), reconciled against the repository at e1a08cb
-decisions: [DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041]
+decisions: [DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042]
 related: [design/assessment-framework.md, design/competency-framework.md]
 ---
 
 # Reusable behavior-specific assessment criteria
+
+> **v1.0.1.** The 66 classification-criteria entries (Demonstrated, Partially demonstrated and Missed opportunity for each behavior) use the **exact approved wording** from the working-session packet. Purposes, considerations and examples are still editorially consolidated (REV-CRIT-AUDIT E-8).
 
 This is **layer 2** of the assessment architecture (DES-ASMF §1). It sets out what *Demonstrated*, *Partially demonstrated* and *Missed opportunity* look like for each of the **22** canonical behaviors.
 - *Not applicable* and *Insufficient evidence* use the universal definitions (DES-ASMF §3), unless a behavior has its own guidance below.
@@ -30,6 +32,7 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | **Assess against information reasonably available to the representative** at that point in the interaction. Not privileged evaluator knowledge, hidden scenario facts, or the member's undisclosed thoughts, beliefs or understanding. | DEC-0041 (DES-ASMF §5) |
 | **Context decides what's sufficient.** No scripts, question counts, word counts, fixed order, or unnecessary observable actions. | DEC-0033, DEC-0038 §2 |
 | **A meaningful shortfall** is judged by its effect on effectiveness, operational risk and the member's experience. | DEC-0038 §2 |
+| **Attribute to the earliest shortfall the evidence supports.** When several behaviors could explain one incorrect outcome, the primary shortfall is the earliest one the evidence supports, not an assumed breakdown in reasoning. If the origin is unclear, keep the observable shortfall without a diagnosis. There is no fixed hierarchy. | DEC-0042 |
 | **Keep the expectation separate from its evidence.** One exchange can support several distinct behaviors. One originating shortfall isn't multiplied across its downstream consequences. A missing required outcome belongs in the task-fulfillment record. | DEC-0033 §2, DEC-0038 §3, DEC-0039 |
 | **Keep skill separate from task completion.** A correct outcome reached with help doesn't on its own show independent Judgment. Consider the source and specificity of any assistance, and what the learner showed independently before and after. | DEC-0035, DEC-0038 §6, DEC-0039 |
 | **Keep recovery and critical errors distinct.** A correction is not the same as never making the error. Critical errors are a separate dimension, based on consequence or material risk. | DEC-0038 §5, §9, DEC-0039 |
@@ -44,9 +47,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Asks relevant, well-targeted questions that address meaningful information gaps. |
-| Partially demonstrated | Asks useful questions but leaves meaningful gaps that could reasonably have been discovered, or adds unnecessary friction through ineffective questioning. |
-| Missed opportunity | Fails to ask necessary questions, or relies on unsupported assumptions, despite an applicable opportunity. |
+| Demonstrated | Asks relevant, appropriately targeted questions that address meaningful information gaps. |
+| Partially demonstrated | Asks useful questions but leaves meaningful, reasonably discoverable gaps or introduces unnecessary friction through ineffective questioning. |
+| Missed opportunity | Fails to ask necessary questions or relies on unsupported assumptions despite an applicable opportunity. |
 
 **Assessment considerations**
 - Judge questions against what the representative already knows and reasonably needs to establish.
@@ -60,9 +63,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Establishes relevant facts, and confirms information when uncertainty, inconsistency or risk calls for it. |
-| Partially demonstrated | Establishes useful facts but leaves meaningful uncertainties unresolved, or relies on information that wasn't adequately confirmed. |
-| Missed opportunity | Fails to establish essential facts that could reasonably have been discovered, or proceeds on materially unsupported assumptions. |
+| Demonstrated | Establishes relevant facts and appropriately confirms information when uncertainty, inconsistency or risk warrants it. |
+| Partially demonstrated | Establishes useful facts but leaves meaningful uncertainties unresolved or relies on inadequately confirmed information. |
+| Missed opportunity | Fails to establish essential, reasonably discoverable facts or proceeds on materially unsupported assumptions. |
 
 **Assessment considerations**
 - Facts may be established through what the member says, system records, organizational resources or appropriate consultation.
@@ -79,7 +82,7 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Identifies the relevant underlying need and shows it was taken into account through later questions, explanations, recommendations or actions. |
+| Demonstrated | Identifies the relevant underlying need and demonstrates its consideration through subsequent questions, explanations, recommendations or actions. |
 | Partially demonstrated | Identifies some relevant needs but overlooks meaningful circumstances or constraints that could affect the response. |
 | Missed opportunity | Proceeds without establishing a relevant underlying need despite a meaningful opportunity to do so. |
 
@@ -114,8 +117,8 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Classification | Criteria |
 |---|---|
 | Demonstrated | Responds to a meaningful information gap or uncertainty by identifying what needs to be established before proceeding. |
-| Partially demonstrated | Recognizes some information gaps but overlooks other consequential uncertainties, or proceeds before dealing with them adequately. |
-| Missed opportunity | Proceeds on unsupported assumptions despite a reasonably identifiable information gap that calls for further investigation. |
+| Partially demonstrated | Recognizes some information gaps but overlooks other consequential uncertainties or proceeds before adequately addressing them. |
+| Missed opportunity | Proceeds on unsupported assumptions despite a reasonably identifiable information gap that warrants further investigation. |
 
 **Observable evidence may include:** identifying conflicting records, stating uncertainty, directing investigation toward missing information, or recognizing the need for specialist expertise.
 
@@ -131,9 +134,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Chooses and accesses resources, systems or expertise that fit the information need. |
-| Partially demonstrated | Accesses useful resources but overlooks materially relevant sources, relies on less appropriate ones, or adds unnecessary friction to the investigation. |
-| Missed opportunity | Fails to access relevant resources that are reasonably available when they're needed, or relies on inappropriate sources when suitable ones exist. |
+| Demonstrated | Selects and accesses resources, systems or expertise suited to the information need. |
+| Partially demonstrated | Accesses useful resources but overlooks materially relevant sources, relies on less appropriate sources or introduces unnecessary investigative friction. |
+| Missed opportunity | Fails to access reasonably available, relevant resources when needed or relies on inappropriate sources despite suitable alternatives. |
 
 **Assessment considerations**
 - Don't require a single source when several authoritative sources are appropriate.
@@ -150,9 +153,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Uses relevant information to resolve uncertainties, narrow the investigation, identify available options, or establish the next investigative step. |
-| Partially demonstrated | Applies some relevant information but overlooks, misapplies, or fails to reconcile consequential findings. |
-| Missed opportunity | Obtains relevant information but disregards it or doesn't use it, despite a meaningful opportunity to move the interaction forward. |
+| Demonstrated | Uses relevant information to resolve uncertainties, narrow the investigation, identify available options or establish the next investigative step. |
+| Partially demonstrated | Applies some relevant information but overlooks, misapplies or fails to reconcile consequential findings. |
+| Missed opportunity | Obtains relevant information but disregards it or fails to use it despite a meaningful opportunity to advance the interaction. |
 
 **Assessment considerations**
 - Accessing or reading information isn't the same as applying it.
@@ -172,9 +175,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Accurately applies the relevant policy provisions to the established circumstances, including applicable conditions and exceptions. |
-| Partially demonstrated | Interprets relevant provisions partly correctly but overlooks or misreads a consequential condition, restriction or exception. |
-| Missed opportunity | Materially misreads applicable policy, or disregards a relevant requirement, despite having enough information and a reasonable opportunity to establish its meaning. |
+| Demonstrated | Accurately applies relevant policy provisions to the established circumstances, including applicable conditions and exceptions. |
+| Partially demonstrated | Interprets relevant provisions correctly in part but overlooks or misinterprets a consequential condition, restriction or exception. |
+| Missed opportunity | Materially misinterprets applicable policy or disregards a relevant requirement despite sufficient information and a reasonable opportunity to establish its meaning. |
 
 **Assessment considerations**
 - Interpretation can show in explanations, recommendations, decisions or actions.
@@ -184,16 +187,16 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 - Don't penalize a learner for contradictions or gaps in the policy itself.
 - Verification, caller authorization and representative authority belong to JUD-03.
 
-**Example** *(P01 illustration)*: recognizing that the standard renewal deadline has passed, but overlooking the notice-related exception, may be a consequential interpretation shortfall. *(See audit finding A-2 on attributing this.)*
+**Example** *(P01 illustration)*: recognizing that the standard renewal deadline has passed, but overlooking the notice-related exception, may be a consequential interpretation shortfall. It is primary only when the evidence shows the learner established the facts but misread the policy (DEC-0042).
 
 ### JUD-02 — Considers appropriate alternatives.
 **Purpose:** Weighs viable alternatives against the member's needs, the established facts and organizational requirements.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Meaningfully considers relevant alternatives and accounts for their suitability, limits and implications. |
-| Partially demonstrated | Considers some appropriate alternatives but overlooks a consequential option, or doesn't adequately account for relevant trade-offs. |
-| Missed opportunity | Defaults to one option despite a meaningful opportunity to consider relevant alternatives that could materially affect the outcome. |
+| Demonstrated | Meaningfully considers relevant alternatives and accounts for their suitability, limitations and implications. |
+| Partially demonstrated | Considers some appropriate alternatives but overlooks a consequential option or inadequately accounts for relevant trade-offs. |
+| Missed opportunity | Defaults to a particular option despite a meaningful opportunity to consider relevant alternatives that could materially affect the outcome. |
 
 **Observable evidence may include:** comparing membership options, ruling out unsuitable ones, explaining a trade-off, or adapting a recommendation to the member's circumstances.
 
@@ -211,9 +214,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Recognizes and respects applicable authorization requirements and authority limits when deciding how to proceed. |
-| Partially demonstrated | Recognizes some applicable requirements but overlooks or misreads a consequential authorization condition or authority limit. |
-| Missed opportunity | Disregards, or fails to recognize, an applicable authorization requirement or authority limit despite a reasonable opportunity to establish it. |
+| Demonstrated | Recognizes and respects applicable authorization requirements and authority limitations when determining how to proceed. |
+| Partially demonstrated | Recognizes some applicable requirements but overlooks or misinterprets a consequential authorization condition or authority limitation. |
+| Missed opportunity | Disregards or fails to recognize an applicable authorization requirement or authority limitation despite a reasonable opportunity to establish it. |
 
 **Behavioral aspects (DEC-0037)**
 
@@ -238,9 +241,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Chooses an appropriate course of action, supported by the established facts, the member's needs and the applicable requirements. |
-| Partially demonstrated | Chooses a generally appropriate course but overlooks a consequential consideration or includes an inappropriate part. |
-| Missed opportunity | Chooses a materially inappropriate course, or fails to settle on a workable next step, despite enough information and opportunity. |
+| Demonstrated | Selects an appropriate course of action supported by established facts, member needs and applicable organizational requirements. |
+| Partially demonstrated | Selects a generally appropriate course of action but overlooks a consequential consideration or includes an inappropriate component. |
+| Missed opportunity | Selects a materially inappropriate course of action or fails to determine a viable next step despite sufficient information and opportunity. |
 
 **Assessment considerations**
 - Several courses of action may be equally appropriate.
@@ -261,9 +264,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Responds in ways that reflect what the member said, and clarifies meaningful ambiguity or misunderstanding when necessary. |
-| Partially demonstrated | Uses some of what the member said but overlooks, misreads, or unnecessarily revisits relevant information in ways that meaningfully affect the interaction. |
-| Missed opportunity | Disregards or materially misreads relevant member communication despite a reasonable opportunity to clarify or respond appropriately. |
+| Demonstrated | Responds in ways that reflect what the member communicated and clarifies meaningful ambiguity or misunderstanding when necessary. |
+| Partially demonstrated | Incorporates some member communication but overlooks, misinterprets or unnecessarily revisits relevant information in ways that meaningfully affect the interaction. |
+| Missed opportunity | Disregards or materially misinterprets relevant member communication despite a reasonable opportunity to clarify or respond appropriately. |
 
 **Behavioral aspects (DEC-0035, DEC-0041)**
 - **Clarifies:** resolves ambiguity, checks interpretations when necessary, and deals with misunderstandings.
@@ -283,8 +286,8 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Acknowledges relevant concerns or circumstances in proportion to the situation and with respect for the member's experience. |
-| Partially demonstrated | Acknowledges some concerns but overlooks meaningful circumstances, or responds in a way that doesn't adequately address the concern the member expressed. |
+| Demonstrated | Acknowledges relevant concerns or circumstances in a manner proportionate to the situation and respectful of the member's experience. |
+| Partially demonstrated | Acknowledges some concerns but overlooks meaningful circumstances or responds in a manner that inadequately addresses the member's expressed concern. |
 | Missed opportunity | Ignores, dismisses or minimizes a relevant concern despite a meaningful opportunity to acknowledge it. |
 
 **Examples**
@@ -305,9 +308,9 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Sets accurate, appropriately qualified expectations, and updates them when relevant circumstances change. |
-| Partially demonstrated | Sets generally realistic expectations but introduces meaningful uncertainty, premature assurances, or commitments that aren't adequately qualified. |
-| Missed opportunity | Creates, or leaves in place, materially inaccurate expectations despite a reasonable opportunity to set or correct them. |
+| Demonstrated | Communicates accurate, appropriately qualified expectations and updates them when relevant circumstances change. |
+| Partially demonstrated | Establishes generally realistic expectations but introduces meaningful uncertainty, premature assurances or inadequately qualified commitments. |
+| Missed opportunity | Creates or leaves materially inaccurate expectations despite a reasonable opportunity to establish or correct them. |
 
 **Observable evidence may include:** explaining what's about to be investigated, separating a pending decision from a confirmed outcome, giving realistic timelines, or correcting an earlier assurance.
 
@@ -331,9 +334,9 @@ The goal is commitments that can be backed up, not avoiding commitments.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Gives accurate, clear enough explanations, including relevant reasons where they genuinely help the member understand. |
-| Partially demonstrated | Communicates generally accurate information but leaves meaningful ambiguity, omits important context, or doesn't adequately explain a consequential decision. |
-| Missed opportunity | Fails to give a necessary explanation, or communicates materially inaccurate or misleading information, despite a reasonable opportunity to explain it accurately. |
+| Demonstrated | Provides accurate, sufficiently clear explanations, including relevant reasons when they meaningfully support member understanding. |
+| Partially demonstrated | Communicates generally accurate information but leaves meaningful ambiguity, omits important context or inadequately explains a consequential decision. |
+| Missed opportunity | Fails to provide a necessary explanation or communicates materially inaccurate or misleading information despite a reasonable opportunity to explain it accurately. |
 
 **Examples**
 - "You'll receive an update within two business days." Possibly enough for a routine timeline.
@@ -360,9 +363,9 @@ The expectation is making clear what is happening and, where it matters, why.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Completes the applicable system actions accurately, including required procedural steps and, where appropriate, confirming they succeeded. |
+| Demonstrated | Completes applicable system actions accurately, including required procedural steps and confirmation of successful execution where appropriate. |
 | Partially demonstrated | Completes some required actions but introduces meaningful procedural errors, omissions or inaccuracies. |
-| Missed opportunity | Fails to carry out an identified, required action despite having the authority, the means and a reasonable opportunity, or carries it out materially incorrectly. |
+| Missed opportunity | Fails to execute an identified, required action despite having the authority, means and reasonable opportunity to do so, or executes it materially incorrectly. |
 
 **Assessment considerations**
 - Deciding what action to take is Judgment. Carrying it out is Execution.
@@ -380,9 +383,9 @@ The expectation is making clear what is happening and, where it matters, why.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Documents relevant information accurately and in enough detail for its operational purpose. |
-| Partially demonstrated | Creates a generally useful record, but meaningful inaccuracies, omissions, ambiguity or unnecessary information reduce its usefulness. |
-| Missed opportunity | Fails to create required documentation, or produces a materially inaccurate or insufficient record that can't reliably serve its purpose. |
+| Demonstrated | Documents relevant information accurately and with sufficient detail to support its intended operational purpose. |
+| Partially demonstrated | Creates a generally useful record but includes meaningful inaccuracies, omissions, ambiguity or unnecessary information that reduces its usefulness. |
+| Missed opportunity | Fails to create required documentation or produces a materially inaccurate or insufficient record that cannot reliably support its intended purpose. |
 
 **Documentation quality criteria.** These are qualities of the record. They are **not** separately scored behaviors, and **not** behavioral aspects.
 
@@ -406,9 +409,9 @@ The expectation is making clear what is happening and, where it matters, why.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Starts the required follow-up through the appropriate channels, within applicable timelines and with appropriate routing. |
-| Partially demonstrated | Starts the follow-up but with meaningful problems in timing, routing or completeness. |
-| Missed opportunity | Fails to start an identified, necessary follow-up despite having the means and a reasonable opportunity. |
+| Demonstrated | Initiates required follow-up actions through the appropriate channels, within applicable timelines and with appropriate routing. |
+| Partially demonstrated | Initiates follow-up but introduces meaningful deficiencies in timing, routing or completeness. |
+| Missed opportunity | Fails to initiate an identified, necessary follow-up action despite having the means and reasonable opportunity to do so. |
 
 **Assessment considerations**
 - Intending, promising or preparing something is different from actually starting it.
@@ -432,9 +435,9 @@ The expectation is making clear what is happening and, where it matters, why.
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Summarizes the relevant decisions and outcomes accurately and clearly enough to establish where the member's request stands. |
-| Partially demonstrated | Gives a generally accurate summary but omits, or doesn't adequately communicate, a meaningful decision, outcome or unresolved matter. |
-| Missed opportunity | Fails to give a clear summary when one is warranted, or materially misrepresents the outcome of the interaction. |
+| Demonstrated | Accurately summarizes relevant decisions and outcomes with sufficient clarity to establish the current status of the member's request. |
+| Partially demonstrated | Provides a generally accurate summary but omits or inadequately communicates a meaningful decision, outcome or unresolved matter. |
+| Missed opportunity | Fails to establish a clear summary when warranted or materially misrepresents the outcome of the interaction. |
 
 **Assessment considerations**
 - Whether a recap is needed, and how detailed, depends on complexity and significance.
@@ -452,9 +455,9 @@ The purpose describes the service goal. The criteria assess the representative's
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Takes reasonable, context-appropriate steps to confirm the member understands, and deals with observable misunderstandings. |
-| Partially demonstrated | Tries to confirm understanding but doesn't respond adequately to observable signs of confusion or misunderstanding. |
-| Missed opportunity | Fails to check understanding when it's warranted, or leaves an observable, consequential misunderstanding unaddressed. |
+| Demonstrated | Takes reasonable, context-appropriate steps to confirm member understanding and addresses observable misunderstandings. |
+| Partially demonstrated | Attempts to confirm understanding but inadequately responds to observable indications of confusion or misunderstanding. |
+| Missed opportunity | Fails to check understanding when warranted or leaves an observable, consequential misunderstanding unaddressed. |
 
 **Examples**
 - "Does that make sense?" Can be a sufficient check, depending on context.
@@ -477,9 +480,9 @@ The purpose describes the service goal. The criteria assess the representative's
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Clearly and accurately communicates the applicable next steps, responsibilities and timelines, and how to reconnect where appropriate. |
-| Partially demonstrated | Communicates a generally appropriate path forward but leaves meaningful uncertainty about responsibilities, timing or required actions. |
-| Missed opportunity | Fails to set out necessary next steps, or communicates a materially inaccurate path forward. |
+| Demonstrated | Clearly and accurately communicates applicable next steps, responsibilities, timelines and how to reconnect when appropriate. |
+| Partially demonstrated | Communicates a generally appropriate path forward but leaves meaningful uncertainty regarding responsibilities, timing or required actions. |
+| Missed opportunity | Fails to establish necessary next steps or communicates a materially inaccurate path forward. |
 
 **Assessment considerations**
 - Make clear who is responsible for what.
@@ -497,9 +500,9 @@ The purpose describes the service goal. The criteria assess the representative's
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Gives a reasonable opportunity for remaining questions, and deals appropriately with those raised. |
-| Partially demonstrated | Gives an opportunity, or deals with some remaining questions, but leaves meaningful concerns inadequately addressed. |
-| Missed opportunity | Fails to give an opportunity when warranted, or disregards relevant outstanding questions despite a reasonable opportunity to respond. |
+| Demonstrated | Provides a reasonable opportunity for remaining questions and appropriately addresses those raised. |
+| Partially demonstrated | Provides an opportunity or addresses some remaining questions but leaves meaningful concerns inadequately addressed. |
+| Missed opportunity | Fails to provide an opportunity when warranted or disregards relevant outstanding questions despite a reasonable opportunity to respond. |
 
 **Assessment considerations**
 - Don't require a scripted question.
@@ -516,9 +519,9 @@ The expectation is a reasonable chance to deal with unfinished business, not mec
 
 | Classification | Criteria |
 |---|---|
-| Demonstrated | Ends the interaction professionally, with an appropriate closing signal and a tone suited to the circumstances. |
-| Partially demonstrated | Ends the interaction, but in a way that introduces meaningful awkwardness, uncertainty or unnecessary friction. |
-| Missed opportunity | Ends the interaction abruptly, dismissively or inappropriately, despite a reasonable opportunity to close professionally. |
+| Demonstrated | Concludes the interaction professionally, with an appropriate closing signal and tone suited to the circumstances. |
+| Partially demonstrated | Concludes the interaction but does so in a manner that introduces meaningful awkwardness, uncertainty or unnecessary friction. |
+| Missed opportunity | Abruptly, dismissively or inappropriately ends the interaction despite a reasonable opportunity to conclude professionally. |
 
 **Assessment considerations**
 - Don't require specific closing language, thanks, or a branded statement.

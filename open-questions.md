@@ -77,8 +77,7 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-071 | Concern | **"Unsupported assumption" across DIS-01, DIS-02 and RES-01 (A-1).** One action can trigger three Missed criteria. Which behavior is originating? | P01 criteria, coaching consolidation | Owner + GPT |
-| OQ-072 | Concern | **Which behavior is originating for a wrong pathway (A-2).** DEC-0039 names JUD-04, but the criteria examples attach the same event to RES-03 and JUD-01. Use the "earliest observable broken link" rule? | **P01 criteria** | Owner + GPT |
+| OQ-077 | Design | **Recording a shortfall when the origin is unclear (DEC-0042).** "Keep the observable shortfall without inventing a diagnosis": under which behavior is it recorded, and how are the upstream behaviors classified (for example *Insufficient evidence*)? Example: a wrong pathway with no evidence of whether the facts or the policy were understood. | P01 criteria, coaching | Owner + GPT |
 | OQ-073 | Concern | **Promising an unauthorized outcome (A-3).** JUD-03 [representative authority] vs COM-03, plus a possible critical error. Default attribution and consolidation? | Criteria, critical errors | Owner + GPT |
 | OQ-074 | Concern | **Inaccurate information (A-4).** COM-04 vs JUD-01 vs COM-03, plus critical-error misinformation. | Criteria, critical errors | Owner + GPT |
 | OQ-075 | Concern | **DIS-03 example compared with SVC-006 and DEC-0026 §3 (A-5).** Confirm that investigating alternatives must not delay a request the member is entitled to make. | Criteria wording | Owner |
@@ -148,3 +147,5 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-067 | No-recovery category | DEC-0039: five descriptors, not mutually exclusive; initiation recorded separately from completeness |
 | OQ-068 | System block as prompt | DEC-0039: can start a prompted recovery; record source, specificity and what the learner did independently afterward |
 | OQ-069 | Authoritative sources | DEC-0039: default mapping for each claim |
+| OQ-071 | Unsupported assumption attribution | DEC-0042 |
+| OQ-072 | Wrong-pathway attribution | DEC-0042 |

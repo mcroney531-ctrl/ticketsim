@@ -5,7 +5,7 @@ status: accepted
 date: 2026-12-15
 decided_by: Project owner
 resolves: [OQ-024, OQ-025]
-amended_by: [DEC-0039 (worked example)]
+amended_by: [DEC-0039 (worked example), DEC-0042 (attribution generalized)]
 related: [DEC-0038 §3]
 ---
 
@@ -18,7 +18,7 @@ related: [DEC-0038 §3]
 - **An incorrect decision by the learner never makes an otherwise necessary behavior disappear from evaluation.**
 - Applicability is decided from the scenario's circumstances, the organization's requirements and the legitimate decision pathways. It is **not** decided only from what the learner chose to do.
 
-*Amended example (DEC-0039, 2026-12-21):* if the notice bounced, the notice-related pathway applies and the hold is a required task. A learner who treats the call as a standard late opt-out has a **Judgment shortfall (JUD-04)** and an **unfulfilled task** (the hold). The missing hold is kept as an explicit finding linked to the JUD-04 shortfall. It is **not** marked not applicable, and it is **not** automatically a separate Execution shortfall. Execution is assessed separately only if the learner identified the hold as required and then didn't carry it out.
+*Amended example (DEC-0039, 2026-12-21):* if the notice bounced, the notice-related pathway applies and the hold is a required task. A learner who treats the call as a standard late opt-out has an originating shortfall, which is the **earliest one the evidence supports** (DEC-0042), for example JUD-04 if facts and policy were established correctly, and an **unfulfilled task** (the hold). The missing hold is kept as an explicit finding linked to that originating shortfall. It is **not** marked not applicable, and it is **not** automatically a separate Execution shortfall. Execution is assessed separately only if the learner identified the hold as required and then didn't carry it out.
 
 *Original example (superseded):* if the notice bounced, the notice-related review pathway applies. Starting the hold is then a required behavior. A learner who treats the call as a standard late opt-out still gets "hold not initiated" evaluated as a missed opportunity. It is **not** marked not applicable.
 

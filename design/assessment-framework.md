@@ -2,9 +2,9 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria documented in DES-CRIT (pending independent review and owner acceptance)
-version: 1.2.0
+version: 1.3.0
 date: 2026-12-19
-decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041]
+decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
 ---
 
@@ -80,9 +80,10 @@ Classifications describe **observed performance in one interaction**. They don't
 
   | Situation | Behavioral finding | Task fulfillment | Missing action |
   |---|---|---|---|
-  | Wrong pathway, so a required action is never taken | Originating shortfall in the behavior that chose the pathway (for example JUD-04) | Required task: *Not fulfilled* | Kept as an explicit finding **linked to** the originating shortfall. Not automatically an Execution shortfall. |
+  | Wrong pathway, so a required action is never taken | Originating shortfall: the **earliest one the evidence supports** (DEC-0042), for example DIS-01, DIS-02, RES-02, RES-03, JUD-01, or JUD-04 when facts and policy were correct | Required task: *Not fulfilled* | Kept as an explicit finding **linked to** the originating shortfall. Not automatically an Execution shortfall. |
   | Right action identified, but not carried out | Execution shortfall assessed **separately** | Required task: *Not fulfilled* | Execution finding |
-- **Reasonably available information (DEC-0041).** Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
+- **Attributing the primary shortfall (DEC-0042).** When several behaviors could explain the same incorrect outcome, the primary shortfall is the **earliest shortfall the evidence supports**, not an assumption about where the reasoning broke down. Different origins mean different development needs and different coaching. If the origin can't be reliably identified, keep the observable shortfall and don't invent a diagnosis. Shortfalls that are independently supported are assessed separately. This is not a fixed hierarchy of competencies.
+- **Reasonably available information (DEC-0041). Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
   - Assess reasonable efforts (for example, to confirm understanding), not internal states nobody can observe.
   - Ordinary conversational confirmation is accepted when the circumstances make it appropriate. Further clarification is required when observable signs reasonably call for it.
   - A misunderstanding the representative couldn't reasonably detect is not a shortfall.
