@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.6.0
+version: 0.7.0
 ---
 
 # Assessment design principles
@@ -41,6 +41,8 @@ This file collects the approved assessment principles in one place. It is **not*
 | A28 | **Errors and recovery:** exploration, independent recovery, prompted recovery, incomplete recovery, no recovery. Not mutually exclusive. Record how recovery started separately from how far it got, and recognition, corrective action and outcome separately. Don't infer unawareness from the absence of correction. Record each piece of feedback's source, specificity and what the learner did independently afterward. | DEC-0038 §5, DEC-0039 |
 | A29 | **Assistance** is judged by how much it replaced the learner's own reasoning or action. Real workplace support is distinct from instructional support. | DEC-0038 §6 |
 | A30 | **Repeated opportunities** are assessed as a pattern. **Conflicting evidence** is resolved using the default authoritative source for each claim. Authority doesn't guarantee reliability. A learner is assessed on what they could reasonably access. An unresolved material contradiction is *Insufficient evidence*. | DEC-0038 §7–8, DEC-0039 |
+| A34 | **Reasonably available information.** Judge performance against what the representative could reasonably know at that point, never against evaluator-only knowledge or undisclosed member states. Assess reasonable efforts, not unobservable comprehension. | DEC-0041 |
+| A35 | **Layer 2 criteria** for all 22 behaviors are in `design/behavior-criteria.md`. *Not applicable* and *Insufficient evidence* are inherited unless a behavior has its own guidance. | DEC-0041 |
 | A33 | **Accountability follows the required outcome; attribution to a behavior follows the evidence.** A wrong pathway produces an originating shortfall plus an unfulfilled task, with the missing action linked to it. It isn't automatically a second behavioral shortfall. | DEC-0039 |
 | A31 | **Critical errors** are a separate dimension, written as fully specified rules. They aren't offset or automatically erased by recovery. No pass/fail. | DEC-0038 §9 |
 | A32 | **Five dimensions**, never collapsed. Internal assessment is kept separate from selective coaching. **Longitudinal mechanics are deferred.** | DEC-0038 §10–11 |

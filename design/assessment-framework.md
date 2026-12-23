@@ -1,10 +1,10 @@
 ---
 id: DES-ASMF
 title: Reusable assessment framework
-status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0039); layer 2 criteria not yet developed
-version: 1.1.1
+status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria documented in DES-CRIT (pending independent review and owner acceptance)
+version: 1.2.0
 date: 2026-12-19
-decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039]
+decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
 ---
 
@@ -26,7 +26,7 @@ This is the canonical description of how TicketSim turns evidence from an intera
 
 **Content hierarchy (DEC-0033 §1, DEC-0037)**
 - *Competency*: one of the six.
-- *Behavior*: 23 in total, with stable IDs.
+- *Behavior*: **22** in total, with stable IDs (DEC-0041 §3 corrects an earlier "23").
 - *Aspect*: where a behavior has distinct aspects, such as JUD-03.
 - *Scenario-specific evidence*.
 
@@ -35,7 +35,7 @@ This is the canonical description of how TicketSim turns evidence from an intera
 | Layer | What it holds | Status |
 |---|---|---|
 | 1. Universal classification standards | The five classifications and the rules in §3 to §8 of this document | **Approved** |
-| 2. Reusable behavior-specific criteria | What each classification looks like for each of the 23 behaviors. *Not applicable* and *Insufficient evidence* are inherited from layer 1 unless a behavior needs its own guidance. | **Not developed.** The owner and GPT lead this. The proposed order is one competency at a time, starting with Discovery. |
+| 2. Reusable behavior-specific criteria | What each classification looks like for each of the 22 behaviors. Documented in `design/behavior-criteria.md` (DES-CRIT). *Not applicable* and *Insufficient evidence* are inherited from layer 1 unless a behavior needs its own guidance. | **Criteria approved (DEC-0041). Documentation pending independent review and owner acceptance.** |
 | 3. Scenario-specific evidence | Each scenario's evidence inventory, such as P01 D2. It puts layer 2 into context; it doesn't rebuild it. | P01 D2 prospective draft |
 
 ## 2. Five assessment dimensions (DEC-0038 §10)
@@ -82,6 +82,11 @@ Classifications describe **observed performance in one interaction**. They don't
   |---|---|---|---|
   | Wrong pathway, so a required action is never taken | Originating shortfall in the behavior that chose the pathway (for example JUD-04) | Required task: *Not fulfilled* | Kept as an explicit finding **linked to** the originating shortfall. Not automatically an Execution shortfall. |
   | Right action identified, but not carried out | Execution shortfall assessed **separately** | Required task: *Not fulfilled* | Execution finding |
+- **Reasonably available information (DEC-0041).** Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
+  - Assess reasonable efforts (for example, to confirm understanding), not internal states nobody can observe.
+  - Ordinary conversational confirmation is accepted when the circumstances make it appropriate. Further clarification is required when observable signs reasonably call for it.
+  - A misunderstanding the representative couldn't reasonably detect is not a shortfall.
+  - Keep the evaluator's ground truth (canonical scenario facts, persona files) separate from what the representative could access (DEC-0039).
 - **Premature assurances** are assessed against the state at the time the statement was made. A later success can make one less significant, but doesn't erase it (DEC-0037).
 
 ## 6. Interpreting evidence

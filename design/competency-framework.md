@@ -2,12 +2,14 @@
 id: DES-COMP
 title: Competency framework and core behaviors
 status: approved behaviors (DEC-0001 as amended by DEC-0033); identifiers per DEC-0034; component and mapping notes are proposed
-version: 1.2.0
+version: 1.3.0
 date: 2026-12-19
-decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037]
+decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0041]
 ---
 
 # Competency framework and core behaviors
+
+**Inventory: 22 behaviors** (DIS 3 · RES 3 · JUD 4 · COM 4 · EXE 3 · RC 5). An earlier "23" was a counting error (DEC-0041 §3). Classification criteria for each behavior are in `design/behavior-criteria.md` (DES-CRIT).
 
 **Three levels of assessment (DEC-0033 §1)**
 - **Competency:** a broad capability that transfers across situations.
@@ -18,7 +20,7 @@ decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037]
 - A behavior can have distinct **aspects** that are assessed separately. Each aspect may carry its own evidence, findings and coaching recommendations.
 - **Consolidate redundant findings, not distinct development needs.** Strength in one aspect must not hide weakness in another.
 - Aspects are named in words, not codes. They are **not** behavior IDs and are **not** scored separately.
-- The only aspects defined so far are JUD-03's.
+- Defined aspects: **JUD-03** (identity verification, caller authorization, representative authority) and **COM-01** (Clarifies, Responds; DEC-0041). EXE-02 has documentation *quality criteria* (accuracy, relevance, sufficiency). These are not aspects.
 
 The wording of each behavior below is **approved**. "Notes" summarize the decisions that shape how a behavior is read. The structural questions from v1.0.0 were resolved by DEC-0035.
 

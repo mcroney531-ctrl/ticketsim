@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.8.0
+version: 0.9.0
 ---
 
 # Evidence vocabulary
@@ -31,6 +31,7 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 13. **Assistance and feedback events** (DEC-0038 §6, DEC-0039). Each piece of assistance or feedback is recorded as an event on the timeline with: its **source** (system, member, workplace resource or instructional support); its **specificity** (alerts to a problem, identifies the cause, or provides the solution); its content; and **what the learner did independently afterward**. These events are what the *assistance and recovery* dimension is built from. The assistance event record is the authoritative source for what assistance was given.
 14. **Per-claim authority** (DEC-0038 §8, DEC-0039). Conflicting evidence is resolved using the default mapping in `design/assessment-framework.md` §6. The conversation record covers what either party said. The system event log covers attempted and completed actions. The final system state covers resulting changes. Canonical policies and procedures cover requirements. Saved documentation covers what was recorded. The assistance event record covers assistance. Canonical scenario facts and the relevant system records cover objective facts. Authority doesn't guarantee reliability.
 15. **Context kept for later profiles** (DEC-0038 §11). Each assessment keeps the scenario's complexity, the assistance given, the applicable opportunities and the date, so later longitudinal profiles don't need re-derivation.
+16. **Evaluator truth compared with what the representative could know** (DEC-0041). Evidence inventories mark which facts the representative could reasonably access, and when. Designer-only facts and persona beliefs never establish a shortfall on their own.
 
 ## Evidence types
 

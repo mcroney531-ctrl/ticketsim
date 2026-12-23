@@ -44,3 +44,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0038](DEC-0038-reusable-assessment-framework.md) | Reusable assessment framework: classifications, evidence, errors, critical errors, synthesis | Accepted | 2026-12-19 |
 | [DEC-0039](DEC-0039-framework-dependency-resolutions.md) | Downstream consequences, recovery descriptors, feedback, authoritative sources (amends DEC-0011 example) | Accepted | 2026-12-21 |
 | [DEC-0040](DEC-0040-full-correction-and-system-message-principle.md) | "Full correction" retained; system message specificity deferred (authentic, not deliberately vague) | Accepted | 2026-12-21 |
+| [DEC-0041](DEC-0041-behavior-criteria-and-reasonably-available-information.md) | Behavior criteria approved (documentation pending review); reasonably-available-information principle; inventory is 22 | Accepted | 2026-12-23 |

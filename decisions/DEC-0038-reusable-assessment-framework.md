@@ -7,9 +7,12 @@ decided_by: Project owner (with GPT)
 category: assessment framework
 amends: [DEC-0005 (classification definitions), DEC-0024 (recovery categories), DEC-0011 (penalty multiplication; see DES-ASMF §3 note)]
 affects: [DES-ASMF, DES-ASMT, DES-EVID, DES-BMAP, DES-COMP, P01-D2]
+errata: [DEC-0041 §3 — "23 behaviors" should read 22]
 ---
 
 # DEC-0038: Reusable assessment framework
+
+> **Erratum (DEC-0041 §3).** References below to "the existing 23 behaviors" should read **22**. This was a counting error that came from the brief's original four Resourcefulness behaviors. No decision is affected.
 
 The canonical consolidated text is `design/assessment-framework.md` (DES-ASMF). This record holds the decisions as they were approved.
 
