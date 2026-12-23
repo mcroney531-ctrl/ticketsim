@@ -12,7 +12,7 @@ affects: [DES-CRIT, DES-ASMF, DES-ASMT, DES-COMP, DES-EVID]
 # DEC-0041: Behavior criteria, reasonably available information, inventory
 
 ## 1. Behavior-specific criteria (layer 2)
-The owner approved the criteria for all 22 behaviors in the six competencies. Each behavior has a purpose; criteria for Demonstrated, Partially demonstrated and Missed opportunity; assessment considerations; and examples. They were documented, with editorial consolidation only, in `design/behavior-criteria.md` (DES-CRIT v1.0.0).
+The owner approved the criteria for all 22 behaviors in the six competencies. Each behavior has a purpose; criteria for Demonstrated, Partially demonstrated and Missed opportunity; assessment considerations; and examples. They are documented **in the approved wording** in `design/behavior-criteria.md`. v1.1.0 restores the packet text verbatim, under canonical headings; the only differences are marked approved additions.
 - *Not applicable* and *Insufficient evidence* inherit their universal definitions (DEC-0038 §1), unless behavior-specific guidance applies.
 - Examples illustrate. They are not scripts or requirements.
 - **COM-01 aspects are now defined:** *Clarifies* and *Responds*. This amends DEC-0037, which said only JUD-03's aspects were defined.

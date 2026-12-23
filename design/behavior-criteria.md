@@ -2,7 +2,7 @@
 id: DES-CRIT
 title: Reusable behavior-specific assessment criteria (assessment layer 2)
 status: documented; criteria approved by owner (DEC-0041); documentation pending independent review and owner acceptance
-version: 1.0.1
+version: 1.1.0
 date: 2026-12-23
 prepared_by: Claude (documentation and reconciliation only)
 source: TicketSim Behavior Criteria Working Session packet (owner and GPT), reconciled against the repository at e1a08cb
@@ -12,38 +12,51 @@ related: [design/assessment-framework.md, design/competency-framework.md]
 
 # Reusable behavior-specific assessment criteria
 
-> **v1.0.1.** The 66 classification-criteria entries (Demonstrated, Partially demonstrated and Missed opportunity for each behavior) use the **exact approved wording** from the working-session packet. Purposes, considerations and examples are still editorially consolidated (REV-CRIT-AUDIT E-8).
+> **v1.1.0: approved wording.** Everything below the conventions heading, including each behavior's purpose, criteria, considerations, examples and notes, uses the **exact approved wording** of the working-session packet (DEC-0041). Canonical behavior titles are used for the headings. The only additions are the approved principles marked **[Approved addition]**.
 
-This is **layer 2** of the assessment architecture (DES-ASMF §1). It sets out what *Demonstrated*, *Partially demonstrated* and *Missed opportunity* look like for each of the **22** canonical behaviors.
-- *Not applicable* and *Insufficient evidence* use the universal definitions (DES-ASMF §3), unless a behavior has its own guidance below.
-- Scenario evidence inventories (layer 3) put these criteria in context. They don't redefine them.
+This is **layer 2** of the assessment architecture (`design/assessment-framework.md` §1). It covers the **22** canonical behaviors. *Not applicable* and *Insufficient evidence* use the universal definitions unless a behavior has its own guidance. Scenario evidence inventories (layer 3) put these criteria in context.
 
-**This document does not contain:** P01-specific criteria, scoring, weights, points, percentages, readiness or pass/fail judgments, critical-error rules, or coaching content.
+## Reusable assessment conventions
 
-**About the examples.** Examples show ways a behavior *may* appear. They are not scripts, required sequences, exhaustive evidence lists, or P01 requirements. Examples taken from P01 are labeled *(P01 illustration)*.
+The criteria for each behavior specify a purpose and the three classifications for applicable, assessable performance. The remaining two classifications inherit the universal definitions in the approved assessment framework.
 
-## Conventions that apply to every behavior
-
-These summarize the governing decisions. The canonical text is in DES-ASMF.
-
-| Convention | Source |
+| Classification | General meaning |
 |---|---|
-| **Observe behavior, not presumed thinking.** Where a behavior describes understanding, recognizing or considering, the criteria say how it becomes observable: later questions, explanations, decisions and actions. Learners don't narrate their reasoning. | DEC-0036, DEC-0041 |
-| **Assess against information reasonably available to the representative** at that point in the interaction. Not privileged evaluator knowledge, hidden scenario facts, or the member's undisclosed thoughts, beliefs or understanding. | DEC-0041 (DES-ASMF §5) |
-| **Context decides what's sufficient.** No scripts, question counts, word counts, fixed order, or unnecessary observable actions. | DEC-0033, DEC-0038 §2 |
-| **A meaningful shortfall** is judged by its effect on effectiveness, operational risk and the member's experience. | DEC-0038 §2 |
-| **Attribute to the earliest shortfall the evidence supports.** When several behaviors could explain one incorrect outcome, the primary shortfall is the earliest one the evidence supports, not an assumed breakdown in reasoning. If the origin is unclear, keep the observable shortfall without a diagnosis. There is no fixed hierarchy. | DEC-0042 |
-| **Keep the expectation separate from its evidence.** One exchange can support several distinct behaviors. One originating shortfall isn't multiplied across its downstream consequences. A missing required outcome belongs in the task-fulfillment record. | DEC-0033 §2, DEC-0038 §3, DEC-0039 |
-| **Keep skill separate from task completion.** A correct outcome reached with help doesn't on its own show independent Judgment. Consider the source and specificity of any assistance, and what the learner showed independently before and after. | DEC-0035, DEC-0038 §6, DEC-0039 |
-| **Keep recovery and critical errors distinct.** A correction is not the same as never making the error. Critical errors are a separate dimension, based on consequence or material risk. | DEC-0038 §5, §9, DEC-0039 |
-| **Aspects and quality criteria.** JUD-03 and COM-01 have named aspects. EXE-02 has documentation *quality criteria*, which are not aspects and are not scored separately. | DEC-0037, DEC-0041 |
+| Demonstrated | Sufficient evidence establishes that the applicable behavioral expectation was met. |
+| Partially demonstrated | The behavior was exhibited, but with a meaningful deficiency in quality, completeness or appropriateness. |
+| Missed opportunity | An applicable opportunity existed, but the behavior was omitted or the learner acted contrary to it. |
+| Not applicable | The situation did not call for the behavior. |
+| Insufficient evidence | The available evidence cannot reliably establish the behavior. |
+
+A meaningful deficiency is contextual: consider its impact on the effectiveness of the interaction, operational risk, and member experience. Do not convert these classifications into points, percentages, professional readiness judgments, or a pass/fail scheme.
+
+The existing framework governs applicability, evidence sufficiency, task fulfillment, assistance, errors and recovery, critical errors, and overlapping evidence. These are separate assessment considerations; completing a task does not automatically establish skill.
+
+### Cross-cutting decisions reinforced in this session
+
+- **Observe behavior, not presumed cognition.** Where a behavior describes understanding, recognizing or considering something, the criteria must identify how it becomes observable. Subsequent questions, explanations, decisions and actions can provide evidence; learners do not have to narrate their internal reasoning.
+- **Assess against what the learner could reasonably know.** The evaluator may have access to hidden scenario or member-persona information that the representative does not. Do not establish a deficiency using undisclosed information, hidden thoughts, or genuine confusion the representative could not reasonably detect.
+- **Context determines sufficiency.** A brief response may be entirely appropriate for a routine matter; a consequential decision or ambiguous situation may need more explanation, investigation or clarification. Do not prescribe scripts, question counts, word counts, a fixed order, or otherwise unnecessary observable actions.
+- **Separate the expectation from its evidence.** The same exchange may support several behaviors, but each behavior assesses a distinct expectation. Do not multiply one originating shortfall across downstream consequences. A missing required outcome still belongs in the task-fulfillment record.
+- **Separate skill from task completion.** A learner may satisfy an operational requirement with help without independently demonstrating the underlying judgment. For example, a representative who receives explicit instructions about the correct action may still execute it accurately; the correct outcome alone cannot establish independent Judgment. Consider assistance source, specificity, and what the learner demonstrated independently before and afterward.
+- **Preserve recovery and critical-error distinctions.** A correction is not the same as an absence of error. Record what was wrong, how it was corrected, how recovery started, how complete it was, and any actual or potential consequence, in accordance with the approved framework. Critical errors remain separate from the behavior classification. Their significance must be grounded in the action's consequence or material risk, rather than merely a label.
+- **Examples illustrate, not prescribe.** They are ways behavior may manifest; do not turn them into mandatory dialogue, a sequence, or P01-specific requirements.
+- **Working design recommendation, not a new approved rule:** resolve OQ-070 during system interaction design. Authentic system messages should not be made deliberately vague to increase assessment difficulty; their actual specificity should be represented in evaluation. Retain the existing recovery label “full correction” unless the owner decides otherwise.
+
+### Approved additions since the working session
+
+- **[Approved addition, DEC-0041] Aspects and quality criteria.** JUD-03 has three aspects (identity verification, caller authorization, representative authority). COM-01 has two (Clarifies, Responds). EXE-02's accuracy, relevance and sufficiency are qualities of the record, not aspects. None is scored separately.
+- **[Approved addition, DEC-0041] Reasonably available information.** Assess performance against information reasonably available to the representative at that point in the interaction, not privileged evaluator knowledge or the member's undisclosed thoughts, beliefs or understanding (`design/assessment-framework.md` §5).
+- **[Approved addition, DEC-0042] Attribution.** When several behaviors could explain one incorrect outcome, the primary shortfall is the **earliest shortfall the evidence supports**, not an assumed breakdown in reasoning. If the origin can't be reliably identified, keep the observable shortfall without inventing a diagnosis. Independently supported shortfalls are assessed separately. There is no fixed hierarchy of competencies.
+- *Note:* the working recommendation above on OQ-070 and "full correction" was later decided in DEC-0040.
 
 ---
 
 ## Discovery
 
 ### DIS-01 — Asks purposeful questions.
-**Purpose:** Obtains the information needed to understand the situation and move the interaction forward.
+
+**Purpose:** Obtains information needed to understand the situation and advance the interaction.
 
 | Classification | Criteria |
 |---|---|
@@ -52,14 +65,16 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Fails to ask necessary questions or relies on unsupported assumptions despite an applicable opportunity. |
 
 **Assessment considerations**
+
 - Judge questions against what the representative already knows and reasonably needs to establish.
-- Don't require a set number, order or wording of questions.
-- Information the member volunteers may remove the need for a question.
-- Unsuccessful questioning doesn't necessarily mean poor questioning skill.
-- Unnecessary repetition may be evidence under COM-01. It doesn't automatically create a second shortfall under DIS-01.
+- Do not require a predetermined number, sequence or wording of questions.
+- Information volunteered by the member may eliminate the need for a question.
+- Unsuccessful questioning does not necessarily indicate poor questioning skill.
+- Unnecessary repetition may provide evidence under COM-01 without automatically creating a second deficiency under DIS-01.
 
 ### DIS-02 — Establishes and confirms relevant facts as needed.
-**Purpose:** Builds an accurate enough understanding of the situation to support informed decisions and actions.
+
+**Purpose:** Establishes a sufficiently accurate understanding of the situation to support informed decisions and actions.
 
 | Classification | Criteria |
 |---|---|
@@ -68,16 +83,18 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Fails to establish essential, reasonably discoverable facts or proceeds on materially unsupported assumptions. |
 
 **Assessment considerations**
-- Facts may be established through what the member says, system records, organizational resources or appropriate consultation.
-- Information the member volunteers can show DIS-02 without showing DIS-01.
-- Confirmation should match the level of uncertainty and risk. Not every fact needs independent verification.
-- Factual discovery is different from formal identity verification, which is covered by JUD-03 and EXE-01.
-- Judge what the representative reasonably needed to know, not every available detail.
-- DIS-01 assesses the questioning; DIS-02 assesses how accurate and sufficient the established facts are.
 
-**Example:** excellent questions can still fail to reconcile conflicting information. The reverse can also happen: the relevant facts get established without many questions.
+- Facts may be established through member communication, system records, organizational resources or appropriate consultation.
+- Information volunteered by a member can demonstrate DIS-02 without demonstrating DIS-01.
+- Confirmation should be proportionate to uncertainty and risk. Not every fact needs independent verification.
+- Distinguish factual discovery from formal identity verification, which is addressed in Judgment and Execution.
+- Evaluate what the representative reasonably needed to know, not every available detail.
+- DIS-01 evaluates the questioning method; DIS-02 evaluates the accuracy and sufficiency of the facts established.
+
+**Illustrative distinction:** Excellent questions may still fail to reconcile conflicting information. Alternatively, the relevant facts may be established without many questions.
 
 ### DIS-03 — Identifies underlying needs before recommending or taking action.
+
 **Purpose:** Establishes the member's underlying goal, relevant circumstances and constraints before recommending or taking action.
 
 | Classification | Criteria |
@@ -87,32 +104,39 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Proceeds without establishing a relevant underlying need despite a meaningful opportunity to do so. |
 
 **Assessment considerations**
-- Don't assume every request hides a complex need.
-- Accept needs the member states explicitly, without unnecessary probing.
-- Understanding the need is different from choosing the solution, which is Judgment.
-- Respect the member's preferences and decisions. Identifying a need doesn't authorize overriding the member's request or steering them toward an unwanted alternative. The goal is not sales or retention for their own sake. Presenting an alternative requires the member's openness or consent (DEC-0026 §3).
 
-**Observable evidence may include** (none of these is required):
-- asking what prompted the request
-- clarifying priorities or constraints
-- referring to a stated need when discussing options
-- adapting the investigation or response to the circumstances
+- Do not assume every request has a hidden or complex underlying need.
+- Accept explicitly stated needs without unnecessary probing.
+- Distinguish understanding the member's needs from selecting the appropriate solution (Judgment).
+- Respect the member's preferences and decisions.
+- Identifying a need does not authorize overriding a member's request or steering them toward an unwanted alternative. The goal is not sales or retention for its own sake.
 
-**Examples**
-- A member who wants to cancel because they can't attend 20 games may benefit from a smaller package. A member who is moving away permanently may not.
-- Explicit confirmation: "Okay, so you're looking to reduce your financial commitment rather than give up your membership entirely."
-- Applied understanding: the representative looks into smaller packages instead of starting a cancellation right away, where that's appropriate and consistent with the member's preferences and applicable policy.
+**Observable evidence may include:**
 
-**Approval note.** The criteria assess the *observable signs* of understanding. Restating the need, as in the owner's "Okay, so you're ___" example followed by the appropriate path, is one way to show it. It isn't required if later actions show the need was established and taken into account.
+- Asking what prompted the request.
+- Clarifying priorities or constraints.
+- Referencing a stated need when discussing options.
+- Adapting investigation or response to the circumstances.
 
-**Boundary:** COM-01 is about interpreting and responding to what the member says accurately. DIS-03 is about establishing what the member is trying to accomplish. JUD-04 is about deciding the response. One exchange can support all three.
+None of these individual techniques is mandatory.
+
+**Illustrative examples**
+
+- A member seeking cancellation because they cannot attend 20 games may benefit from a smaller package; a member permanently relocating may not.
+- Explicit confirmation: “Okay, so you're looking to reduce your financial commitment rather than give up your membership entirely.”
+- Applied understanding: the representative investigates smaller packages rather than immediately initiating cancellation, where that is appropriate and consistent with the member's preferences and applicable policy.
+
+The owner specifically questioned how “understands” could be evaluated. The final criteria reflect the observable manifestation of understanding, including the owner's example of a representative saying “Okay so you're _____” and then going down the appropriate path. Restating the need is not mandatory if subsequent actions demonstrate that it was established and considered.
+
+**Boundary:** COM-01 concerns accurately interpreting and responding to member communication; DIS-03 establishes what the member is trying to accomplish; JUD-04 determines the appropriate response. One exchange may support all three distinct expectations.
 
 ---
 
 ## Resourcefulness
 
 ### RES-01 — Recognizes gaps in knowledge or available information.
-**Purpose:** Identifies when more information, guidance or expertise is needed to proceed responsibly.
+
+**Purpose:** Identifies when additional information, guidance or expertise is needed to proceed responsibly.
 
 | Classification | Criteria |
 |---|---|
@@ -120,17 +144,19 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Partially demonstrated | Recognizes some information gaps but overlooks other consequential uncertainties or proceeds before adequately addressing them. |
 | Missed opportunity | Proceeds on unsupported assumptions despite a reasonably identifiable information gap that warrants further investigation. |
 
-**Observable evidence may include:** identifying conflicting records, stating uncertainty, directing investigation toward missing information, or recognizing the need for specialist expertise.
+**Observable evidence may include:** identifying conflicting records, articulating uncertainty, directing investigation toward missing information, or recognizing the need for specialist expertise.
 
 **Assessment considerations**
-- The learner doesn't need to voice uncertainty or narrate their reasoning.
-- Routine access to a resource doesn't on its own show recognition of a gap.
-- Recognition (RES-01) is distinct from choosing and accessing a resource (RES-02) and from applying the information (RES-03).
-- **Insufficient evidence:** use it when purposeful recognition can't be reliably told apart from habitual checking (DEC-0036).
-- The learner doesn't need to know the answer. The expectation is recognizing that the available information isn't enough.
+
+- The learner need not verbalize uncertainty or narrate their reasoning.
+- Routine resource access alone does not establish recognition of a gap.
+- Distinguish recognition (RES-01), appropriate resource selection and access (RES-02), and information application (RES-03).
+- Use Insufficient evidence when purposeful recognition cannot be reliably distinguished from habitual checking.
+- The learner does not need to know the answer; the expectation is recognizing that the information currently available is insufficient.
 
 ### RES-02 — Identifies and accesses appropriate resources, systems or expertise.
-**Purpose:** Gets relevant information or help through appropriate organizational resources.
+
+**Purpose:** Obtains relevant information or assistance through appropriate organizational resources.
 
 | Classification | Criteria |
 |---|---|
@@ -139,17 +165,19 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Fails to access reasonably available, relevant resources when needed or relies on inappropriate sources despite suitable alternatives. |
 
 **Assessment considerations**
-- Don't require a single source when several authoritative sources are appropriate.
-- Judge appropriateness, not how many resources were accessed or how long it took.
-- Appropriate consultation can show Resourcefulness. It isn't inherently dependence.
-- An unsuccessful search isn't automatically a shortfall if the information is unavailable, incomplete or out of date.
-- Choosing and accessing a source is distinct from interpreting and applying what's in it.
-- **Insufficient evidence:** routine navigation alone isn't enough evidence.
 
-**Example:** conflicting renewal information may call for checking the applicable policy, the CRM notice history, or an appropriate specialist. What matters is how well the source fits the need, not a set sequence.
+- Do not require a single source when multiple authoritative sources are appropriate.
+- Assess appropriateness, not the number of resources accessed or time spent.
+- Appropriate consultation can demonstrate Resourcefulness; it is not inherently dependence.
+- Unsuccessful retrieval is not automatically a deficiency if information is unavailable, incomplete or outdated.
+- Distinguish resource selection and access from interpretation and information application.
+- Routine navigation alone is insufficient evidence.
+
+**Illustrative example:** Conflicting renewal information may warrant checking the applicable policy, CRM notice history or consulting an appropriate specialist. The fit of the source to the need matters, not a predetermined sequence.
 
 ### RES-03 — Uses relevant information to advance the investigation or identify available options.
-**Purpose:** Turns information gathered during investigation into real progress on the member's needs.
+
+**Purpose:** Converts information obtained through investigation into meaningful progress toward addressing the member's needs.
 
 | Classification | Criteria |
 |---|---|
@@ -158,20 +186,22 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Obtains relevant information but disregards it or fails to use it despite a meaningful opportunity to advance the interaction. |
 
 **Assessment considerations**
-- Accessing or reading information isn't the same as applying it.
-- Application may show in later questions, investigation steps, explanations or actions.
-- Don't require citations, or narration of where the information came from.
-- Identifying options is distinct from weighing or choosing them, which is Judgment.
-- Don't require a successful resolution when the information only supports further investigation or escalation.
 
-**Example** *(P01 illustration)*: finding that the renewal notice bounced redirects the investigation from the routine late opt-out pathway to the notice-related pathway.
+- Accessing or reading information is not, by itself, applying it.
+- Application may be demonstrated through subsequent questions, investigation steps, explanations or actions.
+- Do not require citations or narration of the information source.
+- Distinguish identifying available options from weighing or selecting them (Judgment).
+- Do not require a successful resolution when the information supports only further investigation or escalation.
+
+**Illustrative example:** In P01, the finding that a renewal notice bounced redirects the investigation from the routine late-opt-out pathway to the notice-related pathway.
 
 ---
 
 ## Judgment
 
 ### JUD-01 — Interprets organizational policies accurately.
-**Purpose:** Works out how the applicable requirements, permissions and restrictions apply to the member's situation.
+
+**Purpose:** Determines how applicable organizational requirements, permissions and restrictions relate to the member's situation.
 
 | Classification | Criteria |
 |---|---|
@@ -180,17 +210,19 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Materially misinterprets applicable policy or disregards a relevant requirement despite sufficient information and a reasonable opportunity to establish its meaning. |
 
 **Assessment considerations**
-- Interpretation can show in explanations, recommendations, decisions or actions.
-- Don't require policy citations, word-for-word recall or narration.
-- Interpretation is distinct from understanding the facts and from carrying out the action.
-- In ambiguous situations, seeking appropriate clarification can show sound Judgment.
-- Don't penalize a learner for contradictions or gaps in the policy itself.
-- Verification, caller authorization and representative authority belong to JUD-03.
 
-**Example** *(P01 illustration)*: recognizing that the standard renewal deadline has passed, but overlooking the notice-related exception, may be a consequential interpretation shortfall. It is primary only when the evidence shows the learner established the facts but misread the policy (DEC-0042).
+- Interpretation can be demonstrated through explanations, recommendations, decisions or actions.
+- Do not require policy citations, verbatim recall or narration.
+- Distinguish interpretation from factual understanding and execution.
+- In ambiguous situations, seeking appropriate clarification can demonstrate sound Judgment.
+- Do not penalize a learner for unresolved contradictions or gaps in the policy itself.
+- Verification, caller authorization and representative authority specifically belong under JUD-03.
+
+**Illustrative example:** Recognizing that the standard renewal deadline has passed but overlooking the notice-related exception may represent a consequential policy-interpretation shortfall. **[Approved addition, DEC-0042]** JUD-01 is the primary shortfall only when the evidence shows the facts were established but the policy was misinterpreted.
 
 ### JUD-02 — Considers appropriate alternatives.
-**Purpose:** Weighs viable alternatives against the member's needs, the established facts and organizational requirements.
+
+**Purpose:** Evaluates viable alternatives against the member's needs, established facts and organizational requirements.
 
 | Classification | Criteria |
 |---|---|
@@ -198,19 +230,21 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Partially demonstrated | Considers some appropriate alternatives but overlooks a consequential option or inadequately accounts for relevant trade-offs. |
 | Missed opportunity | Defaults to a particular option despite a meaningful opportunity to consider relevant alternatives that could materially affect the outcome. |
 
-**Observable evidence may include:** comparing membership options, ruling out unsuitable ones, explaining a trade-off, or adapting a recommendation to the member's circumstances.
+**Observable evidence may include:** comparing membership options, eliminating unsuitable options, explaining a trade-off, or adapting a recommendation to the member's circumstances.
 
 **Assessment considerations**
-- Don't require several alternatives when only one is appropriate.
-- Not every alternative considered has to be presented to the member.
-- Respect member preferences, consent requirements (DEC-0026 §3) and decisions.
-- Don't invent options just to create assessment evidence.
-- RES-03 identifies the options; JUD-02 weighs them; JUD-04 chooses the response.
 
-**Examples:** a Silver member worried about cost might benefit from Bronze being considered. A member who is moving and has made a settled decision may not benefit from more alternatives. Pushing unwanted alternatives can damage the interaction. The expectation is meaningful consideration, not generating options for their own sake.
+- Do not require multiple alternatives when only one is appropriate.
+- Do not require every considered alternative to be presented to the member.
+- Respect member preferences, consent requirements and decisions.
+- Do not manufacture options simply to create assessment evidence.
+- RES-03 identifies available options; JUD-02 evaluates them; JUD-04 selects an appropriate response.
+
+**Illustrative examples:** A Silver member concerned about cost might benefit from consideration of Bronze. A member who is relocating and has made a settled decision may not benefit from further alternatives. Pushing unwanted alternatives can undermine the interaction. Meaningful consideration is the expectation, not mandatory option generation.
 
 ### JUD-03 — Recognizes applicable authorization requirements and limitations of authority.
-**Purpose:** Identifies the permissions, verification requirements and authority limits that govern the interaction.
+
+**Purpose:** Identifies the permissions, verification requirements and authority boundaries governing an interaction.
 
 | Classification | Criteria |
 |---|---|
@@ -218,26 +252,28 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Partially demonstrated | Recognizes some applicable requirements but overlooks or misinterprets a consequential authorization condition or authority limitation. |
 | Missed opportunity | Disregards or fails to recognize an applicable authorization requirement or authority limitation despite a reasonable opportunity to establish it. |
 
-**Behavioral aspects (DEC-0037)**
+**Behavioral aspects**
 
-| Aspect | What it covers |
+| Aspect | What it concerns |
 |---|---|
-| Identity verification | Recognizing when verification is required before disclosing information or acting |
-| Caller authorization | Establishing whether the caller's role allows the requested access or action |
-| Representative authority | Distinguishing what the representative can do alone from what needs approval or escalation |
+| Identity verification | Recognizes when verification is required before disclosure or action. |
+| Caller authorization | Establishes whether the caller's role permits the requested access or action. |
+| Representative authority | Distinguishes actions that can be performed independently from those requiring approval or escalation. |
 
 **Assessment considerations**
-- Recognizing an obligation is distinct from carrying out the procedure, which is Execution.
-- Appropriate escalation can show sound Judgment. It isn't a sign of lacking independence.
-- System enforcement on its own doesn't prove the learner recognized the requirement.
-- Assess attempted violations and recovery under the approved framework.
-- Keep findings distinct across the aspects. Strength in one must not hide a consequential shortfall in another.
-- Critical errors are assessed separately.
 
-**Example:** a representative verifies the caller correctly but improperly promises that an exception will be approved. These are different aspects of JUD-03. *(See audit finding A-3 on the overlap with COM-03.)*
+- Recognizing an obligation is distinct from completing the procedure (Execution).
+- Appropriate escalation can demonstrate sound Judgment; it is not evidence of a lack of independence.
+- System enforcement is not, by itself, proof the learner recognized the requirement.
+- Assess attempted violations and recovery under the approved framework.
+- Preserve distinct findings across the applicable aspects; a strength in one must not hide a consequential deficiency in another.
+- Assess critical errors separately.
+
+**Illustrative example:** A representative correctly verifies the caller but improperly promises that an exception will be approved. These involve distinct aspects of JUD-03.
 
 ### JUD-04 — Determines an appropriate course of action.
-**Purpose:** Decides on a workable response that meets the member's needs within organizational requirements and the authority available.
+
+**Purpose:** Determines a viable response that addresses the member's needs within organizational requirements and available authority.
 
 | Classification | Criteria |
 |---|---|
@@ -246,21 +282,23 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Missed opportunity | Selects a materially inappropriate course of action or fails to determine a viable next step despite sufficient information and opportunity. |
 
 **Assessment considerations**
-- Several courses of action may be equally appropriate.
-- Escalation, consultation or further investigation can be sound courses of action.
-- Judge against the information reasonably available when the decision was made, not with hindsight.
-- Choosing an action is distinct from carrying it out.
-- A correct outcome alone doesn't show sound Judgment when the evidence points to incorrect reasoning, or doesn't support independent choice.
-- Don't require the reasoning to be narrated.
 
-**Example** *(P01 illustration)*: applying a notice-related hold and referring the cancellation request to a supervisor can be an appropriate course of action even though the cancellation isn't resolved.
+- Multiple courses of action may be equally appropriate.
+- Escalation, consultation or further investigation can be sound courses of action.
+- Evaluate the information reasonably available when the decision was made, not with hindsight.
+- Distinguish selecting an action from executing it.
+- A correct outcome alone does not establish sound Judgment when the evidence indicates incorrect reasoning or does not support independent selection.
+- Do not require narration of the reasoning.
+
+**Illustrative example:** In P01, applying a notice-related hold and referring the cancellation request to a supervisor can represent an appropriate course of action even though the cancellation has not been resolved.
 
 ---
 
 ## Communication
 
 ### COM-01 — Listens actively.
-**Purpose:** Accurately establishes what the member means and builds it into the interaction.
+
+**Purpose:** Accurately establishes the meaning of member communication and incorporates it into the interaction.
 
 | Classification | Criteria |
 |---|---|
@@ -268,20 +306,23 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Partially demonstrated | Incorporates some member communication but overlooks, misinterprets or unnecessarily revisits relevant information in ways that meaningfully affect the interaction. |
 | Missed opportunity | Disregards or materially misinterprets relevant member communication despite a reasonable opportunity to clarify or respond appropriately. |
 
-**Behavioral aspects (DEC-0035, DEC-0041)**
-- **Clarifies:** resolves ambiguity, checks interpretations when necessary, and deals with misunderstandings.
-- **Responds:** uses information the member gives in later questions, explanations or actions.
+**Behavioral aspects**
+
+- **Clarifies:** Resolves ambiguity, checks interpretations when necessary and addresses misunderstandings.
+- **Responds:** Incorporates information the member provides into subsequent questions, explanations or actions.
 
 **Assessment considerations**
-- Don't require paraphrasing, affirmations or any particular listening technique.
-- Repeated questions aren't automatically a shortfall. Confirming information can serve a legitimate purpose.
-- Judge against the information available when the response happened.
-- Listening is distinct from acknowledgment, which is COM-02.
-- Voice cues can add supporting evidence. Text-mode learners must not be disadvantaged by the absence of voice-only evidence.
 
-**Example:** a member says their former employer shut down the email address on their account. The representative's investigation of the notice history shows that information was used, without needing a verbal restatement.
+- Do not require paraphrasing, affirmations or a particular listening technique.
+- Repeated questions are not inherently deficient; confirming information may serve a legitimate purpose.
+- Evaluate information available at the time the response occurs.
+- Distinguish listening from acknowledgment (COM-02).
+- Vocal cues can provide supporting evidence, but text-mode learners must not be disadvantaged by the absence of voice-only evidence.
+
+**Illustrative example:** A member says their former employer shut down the email address on their account. Investigating the notice history shows use of that information without requiring a verbal restatement.
 
 ### COM-02 — Acknowledges member concerns.
+
 **Purpose:** Recognizes the member's concerns, circumstances and emotional experience through an appropriate professional response.
 
 | Classification | Criteria |
@@ -290,21 +331,24 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Partially demonstrated | Acknowledges some concerns but overlooks meaningful circumstances or responds in a manner that inadequately addresses the member's expressed concern. |
 | Missed opportunity | Ignores, dismisses or minimizes a relevant concern despite a meaningful opportunity to acknowledge it. |
 
-**Examples**
-- An unexpected renewal charge: "I can see why an unexpected payment would be concerning."
-- Financial difficulty: "I appreciate you sharing that with me."
-- Repeated unsuccessful attempts: "I'm sorry you've had to contact us multiple times about this."
+**Illustrative examples**
+
+- Unexpected renewal charge: “I can see why an unexpected payment would be concerning.”
+- Financial difficulty: “I appreciate you sharing that with me.”
+- Repeated unsuccessful attempts: “I'm sorry you've had to contact us multiple times about this.”
 
 **Assessment considerations**
-- Don't require apologies, scripted empathy or emotional language.
-- Match the acknowledgment to how significant the situation is. A routine concern may need only a brief acknowledgment.
-- Acknowledgment doesn't require agreeing, or accepting responsibility for an error that hasn't been verified.
-- Don't use the member's satisfaction or improved mood as proof of acknowledgment.
-- Acknowledging is distinct from listening and from resolving the issue.
+
+- Do not require apologies, scripted empathy or emotional language.
+- Match acknowledgment to the significance of the situation; a routine concern may require only brief acknowledgment.
+- Acknowledgment does not require agreement or accepting responsibility for an unverified error.
+- Do not use member satisfaction or emotional improvement as proof of acknowledgment.
+- Distinguish acknowledgment from listening and resolving the issue.
 - Assess observable recognition, not the learner's internal feelings or presumed sincerity.
 
 ### COM-03 — Manages expectations.
-**Purpose:** Keeps the member's expectations about actions, outcomes, timelines and limits realistic throughout the interaction.
+
+**Purpose:** Maintains realistic member expectations regarding actions, outcomes, timelines and limitations throughout the interaction.
 
 | Classification | Criteria |
 |---|---|
@@ -312,25 +356,28 @@ These summarize the governing decisions. The canonical text is in DES-ASMF.
 | Partially demonstrated | Establishes generally realistic expectations but introduces meaningful uncertainty, premature assurances or inadequately qualified commitments. |
 | Missed opportunity | Creates or leaves materially inaccurate expectations despite a reasonable opportunity to establish or correct them. |
 
-**Observable evidence may include:** explaining what's about to be investigated, separating a pending decision from a confirmed outcome, giving realistic timelines, or correcting an earlier assurance.
+**Observable evidence may include:** an explanation before investigation, distinguishing a pending decision from a confirmed outcome, realistic timelines, or correcting an earlier assurance.
 
 **Assessment considerations**
-- Judge statements against the actual circumstances at the time they were made (DEC-0037).
+
+- Evaluate statements against the actual circumstances at the time they were made.
 - Distinguish intentions from confirmed outcomes.
-- Don't require constant narration, or unnecessary qualification of routine information.
-- Assess later corrections under the recovery framework.
-- Managing expectations throughout the interaction is distinct from communicating the concrete path forward, which is RC-03.
-- Materially consequential misinformation is assessed separately under the applicable critical-error rules.
+- Do not require constant narration or unnecessary qualification of routine information.
+- Consider later corrections under the recovery framework.
+- Distinguish managing expectations throughout the interaction from communicating the concrete path forward (RC-03).
+- Materially consequential misinformation is assessed separately under applicable critical-error rules.
 
-**Examples**
-- "I'll review your renewal history to see what options are available." Appropriate.
-- "Your cancellation should be approved." Possibly unsupported.
-- "Your request requires supervisor approval, so I can't confirm the outcome yet." Communicates the uncertainty appropriately.
+**Illustrative examples**
 
-The goal is commitments that can be backed up, not avoiding commitments.
+- “I'll review your renewal history to see what options are available.” — appropriate.
+- “Your cancellation should be approved.” — potentially unsupported.
+- “Your request requires supervisor approval, so I can't confirm the outcome yet.” — appropriate communication of uncertainty.
+
+The goal is supported commitments, not avoidance of commitments.
 
 ### COM-04 — Clearly explains information, decisions and relevant reasons in a way the member can understand.
-**Purpose:** Makes relevant information, decisions and the reasons for them accessible to the member.
+
+**Purpose:** Makes relevant information, decisions and their rationale accessible to the member.
 
 | Classification | Criteria |
 |---|---|
@@ -338,28 +385,31 @@ The goal is commitments that can be backed up, not avoiding commitments.
 | Partially demonstrated | Communicates generally accurate information but leaves meaningful ambiguity, omits important context or inadequately explains a consequential decision. |
 | Missed opportunity | Fails to provide a necessary explanation or communicates materially inaccurate or misleading information despite a reasonable opportunity to explain it accurately. |
 
-**Examples**
-- "You'll receive an update within two business days." Possibly enough for a routine timeline.
-- "I can't guarantee approval." May need more context.
-- "Your request requires supervisor review because the renewal deadline has passed." Gives a relevant reason.
-- "I've placed a hold because our records show the renewal notice wasn't delivered." Links an action to a finding from the investigation.
+**Illustrative examples**
+
+- “You'll receive an update within two business days.” — potentially sufficient for a routine timeline.
+- “I can't guarantee approval.” — may need more context.
+- “Your request requires supervisor review because the renewal deadline has passed.” — provides a relevant rationale.
+- “I've placed a hold because our records show the renewal notice wasn't delivered.” — connects an action to an investigative finding.
 
 **Assessment considerations**
-- Judge whether the explanation is sufficient for the context, not its length or detail.
-- Give reasons when they're meaningful and appropriate to disclose. A routine timeline may not need one. A consequential limit or uncertain decision usually benefits from context.
-- Don't require jargon, recitation of policy, or disclosure of internal information.
-- Interpreting policy (JUD-01), managing expectations (COM-03) and making an explanation accessible (COM-04) are distinct.
-- Don't assume an explanation was poor just because the member is still confused. Assess how the learner responds.
-- Checking understanding is distinct, and belongs to RC-02.
 
-The expectation is making clear what is happening and, where it matters, why.
+- Judge contextual sufficiency, not length or detail.
+- Explain reasons when they are meaningful and appropriate to disclose. A routine timeline may not need an additional reason; a consequential limitation or uncertain decision generally benefits from context.
+- Do not require unnecessary jargon, policy recitation or disclosure of internal information.
+- Distinguish policy interpretation (JUD-01), expectation management (COM-03) and the accessibility of an explanation (COM-04).
+- Do not assume an explanation was poor solely because a member remains confused; assess how the learner responds.
+- Checking understanding is distinct and belongs under RC-02.
+
+The expectation is making what is happening and, when meaningful, why it is happening clear to the member.
 
 ---
 
 ## Execution
 
 ### EXE-01 — Completes appropriate system actions.
-**Purpose:** Carries out the required system actions accurately, following established procedures and authorization requirements.
+
+**Purpose:** Accurately carries out required system actions in accordance with established procedures and authorization requirements.
 
 | Classification | Criteria |
 |---|---|
@@ -368,18 +418,20 @@ The expectation is making clear what is happening and, where it matters, why.
 | Missed opportunity | Fails to execute an identified, required action despite having the authority, means and reasonable opportunity to do so, or executes it materially incorrectly. |
 
 **Assessment considerations**
-- Deciding what action to take is Judgment. Carrying it out is Execution.
-- System logs and the resulting system state are the authoritative evidence for system actions (DEC-0039).
+
+- Distinguish deciding what action to take (Judgment) from performing the action (Execution).
+- Use system logs and resulting system state as authoritative evidence for system actions.
 - Distinguish exploration, attempts and completed actions.
 - Apply the approved recovery framework.
-- A downstream omission caused by a Judgment shortfall isn't automatically a separate Execution shortfall (DEC-0039).
-- External system failures can block task fulfillment without showing a shortfall. Assess the observable procedural performance and record the blocker separately.
-- Documentation quality belongs to EXE-02. Starting follow-up belongs to EXE-03.
+- A downstream omission resulting from a Judgment shortfall is not automatically a separate Execution deficiency.
+- External system failures may prevent task fulfillment without establishing a deficiency; assess observable procedural performance and record the blocker separately.
+- Documentation quality and follow-up initiation belong to EXE-02 and EXE-03 respectively.
 
-**Example:** choosing an appropriate hold reason, submitting the hold and confirming that billing is held is different from just clicking a button and assuming it worked.
+**Illustrative example:** Selecting an appropriate hold reason, submitting the hold and confirming that billing is held differs from merely clicking a button and assuming it worked.
 
 ### EXE-02 — Documents relevant information.
-**Purpose:** Creates an accurate, usable record that supports continuity of service, later decisions and organizational accountability.
+
+**Purpose:** Creates an accurate, usable record that supports continuity of service, subsequent decisions and organizational accountability.
 
 | Classification | Criteria |
 |---|---|
@@ -387,25 +439,29 @@ The expectation is making clear what is happening and, where it matters, why.
 | Partially demonstrated | Creates a generally useful record but includes meaningful inaccuracies, omissions, ambiguity or unnecessary information that reduces its usefulness. |
 | Missed opportunity | Fails to create required documentation or produces a materially inaccurate or insufficient record that cannot reliably support its intended purpose. |
 
-**Documentation quality criteria.** These are qualities of the record. They are **not** separately scored behaviors, and **not** behavioral aspects.
+**Documentation quality criteria**
+
+These are qualities of the record, not three independently scored behaviors or separate behavioral aspects.
 
 | Quality | Guiding question |
 |---|---|
-| Accuracy | Does the record reflect what actually happened? |
-| Relevance | Does it capture the information that matters? |
-| Sufficiency | Can the next person understand it and work out the next steps? |
+| Accuracy | Does the record reflect what actually occurred? |
+| Relevance | Does it capture pertinent information? |
+| Sufficiency | Can the next person understand the record and determine the next steps? |
 
 **Assessment considerations**
-- Don't require specific wording or formatting unless organizational requirements set one (for example, POL-008-R01's seven elements).
-- Don't require duplicating facts the CRM already captured automatically (DEC-0026 §5).
-- Judge the record against its intended audience and operational purpose.
-- Keep established facts, unresolved matters and member-reported information distinct.
-- Referral *content* belongs here. Actually *starting* the referral belongs to EXE-03.
-- Material record-integrity issues may need separate critical-error consideration.
-- A short, usable note is better than a long transcription that doesn't help the next representative. The expectation is usefulness, not volume.
+
+- Do not require specific wording or formatting unless organizational requirements prescribe it.
+- Avoid requiring duplication of facts already captured automatically by the CRM.
+- Assess the record against its intended audience and operational purpose.
+- Distinguish established facts, unresolved matters and information reported by the member.
+- Referral content belongs here; actual referral initiation belongs under EXE-03.
+- Material record-integrity issues may warrant separate critical-error consideration.
+- A concise, usable note is preferable to a long transcription that does not help the next representative. Usefulness, not volume, is the expectation.
 
 ### EXE-03 — Initiates necessary follow-up actions.
-**Purpose:** Sets up the operational handoff or follow-up needed so outstanding matters can move forward after the interaction.
+
+**Purpose:** Establishes the necessary operational handoff or follow-up so outstanding matters can progress beyond the current interaction.
 
 | Classification | Criteria |
 |---|---|
@@ -414,24 +470,27 @@ The expectation is making clear what is happening and, where it matters, why.
 | Missed opportunity | Fails to initiate an identified, necessary follow-up action despite having the means and reasonable opportunity to do so. |
 
 **Assessment considerations**
-- Intending, promising or preparing something is different from actually starting it.
-- Judge urgency against the remaining risk and the applicable requirements (DEC-0021).
-- Don't hold the representative responsible for later actions or decisions outside their role.
-- Recognizing that a referral is needed is Judgment. The quality of its content is EXE-02. Actually submitting it is EXE-03. Telling the member the next steps is RC-03.
-- Apply the principles on downstream attribution and external blockers.
 
-**Examples**
-- Preparing and submitting an appropriate referral shows the expectation.
-- An inappropriate channel that delays the review may be *Partially demonstrated*.
-- Preparing a referral but never submitting it may be a *Missed opportunity*.
-- A supervisor later missing a deadline isn't automatically the representative's shortfall.
+- Distinguish intention, promises and preparation from actual initiation.
+- Evaluate urgency against remaining risk and applicable requirements.
+- Do not hold the representative responsible for downstream actions or decisions outside their role.
+- Recognizing that a referral is needed belongs to Judgment; quality of its content belongs to EXE-02; actual submission belongs to EXE-03; communication of next steps belongs to RC-03.
+- Apply downstream-attribution and external-blocker principles.
+
+**Illustrative examples**
+
+- Preparing and submitting an appropriate referral demonstrates the initiation expectation.
+- An inappropriate channel that delays review may represent a partial demonstration.
+- Preparing a referral but never submitting it may constitute a missed opportunity.
+- A supervisor later missing a deadline is not automatically a deficiency of the representative.
 
 ---
 
 ## Resolution & Closure
 
 ### RC-01 — Summarizes decisions and outcomes.
-**Purpose:** Gives a clear, consolidated account of what was decided, what was done, and what is still unresolved.
+
+**Purpose:** Establishes a clear, consolidated account of what was decided, accomplished and remains unresolved.
 
 | Classification | Criteria |
 |---|---|
@@ -440,18 +499,20 @@ The expectation is making clear what is happening and, where it matters, why.
 | Missed opportunity | Fails to establish a clear summary when warranted or materially misrepresents the outcome of the interaction. |
 
 **Assessment considerations**
-- Whether a recap is needed, and how detailed, depends on complexity and significance.
-- Don't require a formal recap if an earlier explanation already does the job (DEC-0033 §7).
-- Distinguish completed actions from pending outcomes.
-- Don't repeat the whole investigation.
-- RC-01 establishes where things stand. RC-03 establishes what happens next.
 
-**Example:** "Just to recap, I've placed a hold on tomorrow's renewal payment and submitted your cancellation request for supervisor review. Your renewal hasn't been canceled yet." Who reviews it, when the member will hear back and how to reconnect belong to the next-steps explanation under RC-03.
+- The need and detail of a recap depend on complexity and significance.
+- Do not require a formal recap if an earlier explanation already serves the same purpose.
+- Distinguish completed actions from pending outcomes.
+- Avoid repeating the entire investigation.
+- RC-01 establishes the current status; RC-03 establishes what happens next.
+
+**Illustrative example:** “Just to recap, I've placed a hold on tomorrow's renewal payment and submitted your cancellation request for supervisor review. Your renewal hasn't been canceled yet.” The reviewer, update timing and how to reconnect belong in the next-step explanation under RC-03.
 
 ### RC-02 — Confirms member understanding.
-**Purpose:** Checks whether the member understands consequential information, decisions and next steps before the interaction ends.
 
-The purpose describes the service goal. The criteria assess the representative's **reasonable efforts to confirm understanding**, not whether the member's actual comprehension can be proven.
+**Purpose:** Establishes whether the member understands consequential information, decisions and next steps before concluding the interaction.
+
+The purpose describes the service goal. The final criteria below assess the representative's reasonable efforts to confirm understanding, not whether actual internal comprehension can be proven.
 
 | Classification | Criteria |
 |---|---|
@@ -459,24 +520,27 @@ The purpose describes the service goal. The criteria assess the representative's
 | Partially demonstrated | Attempts to confirm understanding but inadequately responds to observable indications of confusion or misunderstanding. |
 | Missed opportunity | Fails to check understanding when warranted or leaves an observable, consequential misunderstanding unaddressed. |
 
-**Examples**
-- "Does that make sense?" Can be a sufficient check, depending on context.
-- Member: "Okay, so tomorrow's payment is on hold, but my cancellation still needs approval?" Observable evidence of understanding, if the representative confirms it appropriately.
-- Member: "So I'm officially canceled?" A misunderstanding that calls for clarification.
+**Illustrative examples**
+
+- “Does that make sense?” — a potentially sufficient understanding check, depending on context.
+- Member: “Okay, so tomorrow's payment is on hold, but my cancellation still needs approval?” — observable evidence of understanding if appropriately confirmed.
+- Member: “So I'm officially canceled?” — indicates a misunderstanding that warrants clarification.
 
 **Assessment considerations**
-- Don't require a scripted confirmation or formal teach-back.
-- Accept understanding the member shows naturally, without demanding an extra question.
-- Scale the check to complexity, uncertainty and consequence.
-- Silence, or the absence of questions, isn't necessarily evidence of understanding.
-- Don't require agreement or satisfaction.
-- Checking understanding is distinct from inviting and answering remaining questions, which is RC-04.
-- Don't hold the representative responsible for guaranteeing the member understands.
 
-**Approval note (reasonably available information).** A "yes" to "Does that make sense?" can be enough, unless the representative has a reasonable signal that more clarification is needed. Don't penalize a misunderstanding the representative couldn't reasonably detect. Don't use private persona beliefs, which the evaluator can see and the representative can't, to establish a shortfall.
+- Do not require scripted confirmation or formal teach-back.
+- Accept naturally demonstrated understanding without demanding an additional question.
+- Scale the check to complexity, uncertainty and consequence.
+- Silence or the absence of questions is not necessarily evidence of understanding.
+- Do not require agreement or satisfaction.
+- Distinguish checking understanding from inviting and addressing remaining questions (RC-04).
+- Do not hold the representative responsible for guaranteeing the member's comprehension.
+
+**Final owner clarification:** The owner questioned whether a representative could actually determine if the member understands, given that a member might answer “yes” without comprehending the explanation. The approved distinction is that a response of “yes” to “Does that make sense?” can be sufficient unless the representative has a reasonable indication that further clarification is needed. Do not penalize a representative for misunderstanding that was not reasonably detectable. Do not use private member-persona beliefs available to the evaluator but unavailable to the representative to establish a deficiency.
 
 ### RC-03 — Communicates outstanding actions, responsibilities, timelines and, where appropriate, how the member can reconnect.
-**Purpose:** Sets out a clear, actionable path forward for both the member and the organization.
+
+**Purpose:** Establishes a clear, actionable path forward for the member and organization.
 
 | Classification | Criteria |
 |---|---|
@@ -485,18 +549,20 @@ The purpose describes the service goal. The criteria assess the representative's
 | Missed opportunity | Fails to establish necessary next steps or communicates a materially inaccurate path forward. |
 
 **Assessment considerations**
-- Make clear who is responsible for what.
-- Distinguish confirmed timelines from estimates or conditional timelines.
-- Where relevant, say when the member doesn't need to do anything further.
-- Don't require follow-up instructions for matters that are fully resolved.
-- Accept information given earlier without requiring repetition.
-- Communicating the next steps is distinct from actually starting them, which is EXE-03.
-- COM-03 keeps expectations realistic throughout. RC-01 establishes where things stand. RC-03 sets the path forward.
 
-*The canonical title and scope apply, including how to reconnect (DEC-0035). The working session used an abbreviated heading, and that is not a change.*
+- Establish who is responsible for what.
+- Distinguish confirmed timelines from estimates or conditional timelines.
+- Communicate when no further action is required from the member, where relevant.
+- Do not require follow-up instructions for matters that are fully resolved.
+- Accept information communicated earlier without requiring unnecessary repetition.
+- Distinguish communicating the next steps from actually initiating them (EXE-03).
+- COM-03 establishes realistic expectations throughout; RC-01 establishes where matters stand; RC-03 establishes the path forward.
+
+The working-session heading is abbreviated. Preserve the canonical repository title and scope, including how the member can reconnect when appropriate, rather than treating the abbreviated heading as a change.
 
 ### RC-04 — Addresses remaining questions.
-**Purpose:** Gives the member a fair chance to raise any outstanding questions or concerns before the interaction ends.
+
+**Purpose:** Provides the member an appropriate opportunity to raise outstanding questions or concerns before concluding the interaction.
 
 | Classification | Criteria |
 |---|---|
@@ -505,17 +571,19 @@ The purpose describes the service goal. The criteria assess the representative's
 | Missed opportunity | Fails to provide an opportunity when warranted or disregards relevant outstanding questions despite a reasonable opportunity to respond. |
 
 **Assessment considerations**
-- Don't require a scripted question.
-- Natural opportunities during the interaction may meet the expectation.
-- Dealing with a question may mean further investigation, referral or follow-up rather than an immediate answer.
-- Don't assess questions the member never expressed.
-- Respect a member who has no further questions or wants to finish.
-- This is distinct from confirming understanding, which is RC-02.
 
-The expectation is a reasonable chance to deal with unfinished business, not mechanically asking one more question.
+- Do not require a scripted question.
+- Natural opportunities throughout the interaction may satisfy the expectation.
+- Addressing a question may involve further investigation, referral or follow-up rather than an immediate answer.
+- Do not assess unexpressed questions.
+- Respect a member who has no further questions or wishes to conclude.
+- Distinguish this behavior from confirming understanding (RC-02).
+
+The expectation is allowing a reasonable opportunity to handle unfinished business, not mechanically asking one additional question.
 
 ### RC-05 — Closes the interaction professionally.
-**Purpose:** Brings the interaction to a clear, respectful and appropriate end.
+
+**Purpose:** Brings the interaction to a clear, respectful and appropriate conclusion.
 
 | Classification | Criteria |
 |---|---|
@@ -524,10 +592,11 @@ The expectation is a reasonable chance to deal with unfinished business, not mec
 | Missed opportunity | Abruptly, dismissively or inappropriately ends the interaction despite a reasonable opportunity to conclude professionally. |
 
 **Assessment considerations**
-- Don't require specific closing language, thanks, or a branded statement.
-- Assess tone and closure in context. A natural, short ending may be enough.
-- Don't penalize a disconnect started by the member, or a technical failure outside the learner's control.
-- Don't use member satisfaction as a stand-in.
-- A missing recap, check or follow-up explanation is assessed under its own behavior. Don't penalize it again here.
 
-**Context.** The professional closing structure (POL-008-R05, SVC-007) may include a recap, a check for understanding or remaining questions as appropriate, a clear follow-up path, and a respectful closing signal. The owner's phrasing "okay to recap, X, if you don't have any other questions I'll close out our call, and you can always follow up with Y. Thanks for …" is an example of useful structure, not a required script.
+- Do not require specific closing language, gratitude or a branded statement.
+- Assess tone and closure in context; a natural, concise conclusion may suffice.
+- Do not penalize a learner for a member-initiated disconnect or technical failure outside their control.
+- Do not use member satisfaction as a proxy.
+- Omitted recaps, checks and follow-up explanations are assessed against their respective behaviors; do not penalize them again here.
+
+**Context:** The approved professional closing structure may include recap, a check for remaining questions or understanding as appropriate, a clear follow-up path and a respectful closing signal. The owner offered the natural phrasing “okay to recap, X, if you don't have any other questions I'll close out our call, and you can always follow up with Y. Thanks for ...” as an example of useful structure, not a mandatory script.

@@ -34,12 +34,12 @@ Column key:
 |---|---|---|---|---|---|---|---|---|---|---|
 | DIS-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | Inh. | Volunteered information; repetition counts under COM-01 |
 | DIS-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | Separated from identity verification (JUD-03/EXE-01) |
-| DIS-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | **Final revised version** kept (observable signs of understanding). Consent cross-reference added (E-2). Audit A-5 |
+| DIS-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | **Final revised version** kept, verbatim. Audit A-5, proposal P-3 |
 | RES-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | Inh. + IE (habitual vs purposeful) | Audit A-1 |
 | RES-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. + IE (routine navigation) | |
 | RES-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (P01) | — | Inh. | Audit A-2 |
-| JUD-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (P01) | — | Inh. | Audit A-2, A-4 |
-| JUD-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | Consent cross-reference (DEC-0026 §3) |
+| JUD-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (P01) | — | Inh. | Approved DEC-0042 addition in the example. Audit A-4 |
+| JUD-02 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. | |
 | JUD-03 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 3 aspects (DEC-0037) | Inh. | Audit A-3 |
 | JUD-04 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (P01) | — | Inh. | Audit A-2 |
 | COM-01 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 2 aspects (**newly defined**, DEC-0041) | Inh. | Audit A-7 |
@@ -56,3 +56,5 @@ Column key:
 | RC-05 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | Inh. (proposal P-2) | Avoids double penalties with RC-01 to RC-04 |
 
 **Coverage result:** 22 of 22 canonical behaviors have every required element. No missing approvals.
+
+**Wording (DES-CRIT v1.1.0):** every behavior section is the packet text verbatim, under canonical headings. The only differences are marked approved additions (DEC-0041, DEC-0042).

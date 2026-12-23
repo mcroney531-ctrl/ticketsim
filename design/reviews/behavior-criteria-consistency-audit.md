@@ -66,7 +66,7 @@ subject: design/behavior-criteria.md v1.0.0 (DES-CRIT)
 - The DIS-03 example has the representative "investigat[ing] smaller packages rather than immediately initiating cancellation".
 - SVC-006 says: "Never use alternatives to talk a member out of a decision they've made, or to delay a request they're entitled to make." DEC-0026 §3 requires consent before alternatives are presented.
 - Investigating options internally doesn't conflict with either. Delaying the requested action might.
-- *Owner confirmation needed:* the example assumes the member is open, and investigating must not delay or replace a request the member is entitled to make. (The criteria now cross-reference DEC-0026 §3. The example's wording is unchanged.)
+- *Owner confirmation needed:* the example assumes the member is open, and investigating must not delay or replace a request the member is entitled to make. The example's wording is the approved wording. See P-3.
 
 **A-6. RC-02's Partially and Missed overlap.**
 - *Partially demonstrated* is "attempts … but inadequately responds to observable signs of confusion". *Missed* is "leaves an observable, consequential misunderstanding unaddressed".
@@ -86,20 +86,29 @@ subject: design/behavior-criteria.md v1.0.0 (DES-CRIT)
 
 **A-9. The behavior count (erratum).** Recorded in DEC-0041 §3, with an erratum note on DEC-0038. *For acknowledgment.*
 
-## 3. Editorial changes made while documenting (meaning kept)
+## 3. Editorial changes: reverted after review
 
-| # | Change |
-|---|---|
-| E-1 | Canonical titles used throughout. RC-03's full canonical title replaces the packet's abbreviated heading, as the packet instructs. |
-| E-2 | Cross-references to existing approved decisions were added where the packet stated the principle without a source: DEC-0026 §3 (DIS-03, JUD-02), DEC-0036 (RES-01), DEC-0037 (COM-03), DEC-0039 (EXE-01), DEC-0021 (EXE-03), DEC-0026 §5 and POL-008-R01 (EXE-02), DEC-0033 §7 (RC-01). **DIS-03 now has one added sentence:** "Presenting an alternative requires the member's openness or consent (DEC-0026 §3)." It restates an approved rule. Please confirm or strike. |
-| E-3 | Examples taken from P01 are labeled *(P01 illustration)*. |
-| E-4 | The RES-01 and RES-02 considerations about evidence sufficiency are labeled "Insufficient evidence:". The wording is unchanged. |
-| E-5 | Formatting normalized. "Observable evidence may include" lists are kept as non-mandatory. The owner's approval notes for DIS-03 and RC-02 are kept as "Approval note" paragraphs. |
-| E-6 | The packet's §2 "working design recommendation" on OQ-070 and "full correction" was already decided in DEC-0040. It is consistent and was not re-recorded. |
-| E-8 | **Reverted after review.** The 61 paraphrased classification-criteria entries were restored to the packet's exact wording (all 66 now match). The purpose lines (20 of 22 differ from the packet), the considerations and the examples remain editorially consolidated. They can be restored verbatim if the owner wants. |
-| E-7 | Each JUD-01 and JUD-03 example now has a pointer to audit finding A-2 or A-3, so a reviewer sees the open attribution question next to it. These pointers can be removed once A-2 and A-3 are resolved. |
+On owner and GPT review, **DES-CRIT v1.1.0 restores the packet's exact wording throughout**: purposes, the 66 classification criteria, considerations, examples, approval notes and the §2 conventions. A script check confirms every behavior section matches the packet except where an approved addition is marked.
+
+| # | Original change | Status |
+|---|---|---|
+| E-1 | Canonical titles used for headings, including RC-03's full title | **Kept** (owner instruction) |
+| E-2 | Cross-references to decisions added inside behavior text, including the DIS-03 consent sentence | **Removed.** The DIS-03 consent sentence is now proposal P-3. |
+| E-3 | "(P01 illustration)" labels | **Removed.** The packet's own wording ("In P01, …") stands. |
+| E-4 | "Insufficient evidence:" labels on RES-01 and RES-02 | **Removed** |
+| E-5 | Formatting and condensing of considerations and approval notes | **Removed.** Verbatim. |
+| E-6 | OQ-070 and "full correction" recommendation not re-recorded | Packet text kept verbatim, with a note that DEC-0040 later decided it |
+| E-7 | Pointers to audit findings in the JUD-01 and JUD-03 examples | **Removed.** JUD-01 carries the approved DEC-0042 addition instead. |
+| E-8 | Classification criteria restored (v1.0.1) | Superseded by the full restoration in v1.1.0 |
+
+**Approved additions kept, each marked [Approved addition]:**
+- the DEC-0041 aspects and quality criteria
+- the DEC-0041 reasonably-available-information principle
+- the DEC-0042 attribution principle, in the conventions
+- the DEC-0042 sentence in the JUD-01 example
 
 ## 4. Proposed clarifications (not added)
 
 - **P-1 (RC-02):** *Insufficient evidence* applies where whether the member understood can't be determined from what the representative could observe.
+- **P-3 (DIS-03):** add "Presenting an alternative requires the member's openness or consent (DEC-0026 §3)." This restates an approved rule. It was removed from the criteria pending owner decision. Related to A-5.
 - **P-2 (RC-05):** when the member disconnects or a technical failure ends the interaction, classify RC-05 as *Not applicable* (no opportunity) or *Insufficient evidence* (an interrupted ending), rather than leaving it unstated.
