@@ -10,7 +10,7 @@
 | P01 README | at `57942ba` | Reviewed |
 | DES-COV-P01 | v0.1.0 at `432fd14` | Ten questions resolved (DEC-0033) |
 | DES-CRIT (behavior criteria) v1.0.0 | at `5786351` | Reviewed. Wording restored; findings resolved (DEC-0042, DEC-0043) |
-| DES-CRIT v1.2.0 | — | **Pending final independent review and owner acceptance** |
+| DES-CRIT v1.2.0 | at `fdbf3a9` | **Accepted** (DEC-0044) |
 | All other documents, versions after those listed, P01 files A–E | — | **Not yet reviewed** |
 
 This register lists every organizational document, both existing and planned. "Prototype" marks documents the March 4 bounced-notice paper prototype is expected to need (DEC-0008).

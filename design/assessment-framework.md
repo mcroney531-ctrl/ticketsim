@@ -1,7 +1,7 @@
 ---
 id: DES-ASMF
 title: Reusable assessment framework
-status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria documented in DES-CRIT (pending independent review and owner acceptance)
+status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria accepted (DEC-0044)
 version: 1.4.0
 date: 2026-12-19
 decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043]
@@ -35,7 +35,7 @@ This is the canonical description of how TicketSim turns evidence from an intera
 | Layer | What it holds | Status |
 |---|---|---|
 | 1. Universal classification standards | The five classifications and the rules in §3 to §8 of this document | **Approved** |
-| 2. Reusable behavior-specific criteria | What each classification looks like for each of the 22 behaviors. Documented in `design/behavior-criteria.md` (DES-CRIT). *Not applicable* and *Insufficient evidence* are inherited from layer 1 unless a behavior needs its own guidance. | **Criteria approved (DEC-0041). Documentation pending independent review and owner acceptance.** |
+| 2. Reusable behavior-specific criteria | What each classification looks like for each of the 22 behaviors. Documented in `design/behavior-criteria.md` (DES-CRIT). *Not applicable* and *Insufficient evidence* are inherited from layer 1 unless a behavior needs its own guidance. | **Approved and accepted (DEC-0044).** |
 | 3. Scenario-specific evidence | Each scenario's evidence inventory, such as P01 D2. It puts layer 2 into context; it doesn't rebuild it. | P01 D2 prospective draft |
 
 ## 2. Five assessment dimensions (DEC-0038 §10)

@@ -47,3 +47,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0041](DEC-0041-behavior-criteria-and-reasonably-available-information.md) | Behavior criteria approved (documentation pending review); reasonably-available-information principle; inventory is 22 | Accepted | 2026-12-23 |
 | [DEC-0042](DEC-0042-behavioral-attribution-principle.md) | Universal attribution principle: earliest shortfall supported by evidence | Accepted | 2026-12-23 |
 | [DEC-0043](DEC-0043-layer2-final-reconciliation.md) | Layer 2 final reconciliation (OQ-073 to OQ-077, P-1 to P-3, A-7 to A-9) | Accepted | 2026-12-23 |
+| [DEC-0044](DEC-0044-layer2-accepted.md) | Layer 2 accepted and closed; Layer 3 opens (milestone) | Accepted | 2026-12-25 |

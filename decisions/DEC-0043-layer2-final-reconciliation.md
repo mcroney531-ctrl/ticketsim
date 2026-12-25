@@ -1,7 +1,7 @@
 ---
 id: DEC-0043
 title: Layer 2 final reconciliation — undetermined origin, unauthorized promises, inaccurate information, DIS-03 consent, RC-02 boundary, RC-05 interruptions, confirmations
-status: accepted (decisions); DES-CRIT documentation pending final independent review and owner acceptance
+status: accepted (decisions); DES-CRIT documentation accepted (DEC-0044)
 date: 2026-12-23
 decided_by: Project owner (with GPT)
 category: assessment framework (layer 2 refinements; universal clarifications)

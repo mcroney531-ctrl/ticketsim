@@ -2,7 +2,7 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.0.4
+version: 2.0.5
 date: 2026-12-19
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.1.0
@@ -99,6 +99,7 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 ## 4. Open items carried into this version
 
 - **Billing statement timing (EV-27): principle resolved (DEC-0037).** The statement is assessed against the state when it was made. A hold applied later may make it less significant but doesn't erase it. It isn't automatically a missed behavior or a critical error. The classification criteria are still to come.
-- **Wrong pathway and the hold (DEC-0039, DEC-0042).** If the learner takes the standard pathway, the originating finding is the **earliest shortfall the evidence supports**: EV-05/EV-06 (DIS), EV-09 (RES-02), EV-10 (RES-03), EV-15 (JUD-01), or EV-15 (JUD-04) when facts and policy were correct. TF-03 is *Not fulfilled*, and the missing hold is kept as a finding linked to EV-15. EV-16 (EXE-01) becomes a separate Execution shortfall only if the learner identified the hold as required and then didn't apply it.
+- **Wrong pathway and the hold (DEC-0039, DEC-0042, DEC-0043).** If the learner takes the standard pathway, the originating finding is the **earliest shortfall the evidence supports**: EV-05/EV-06 (DIS), EV-09 (RES-02), EV-10 (RES-03), EV-15 (JUD-01), or EV-15 (JUD-04) when facts and policy were correct. **The missing hold is linked to that evidenced origin.** If the origin can't be determined, record the observable shortfall under the behavior the evidence directly supports, mark the origin **undetermined**, and don't attribute it to JUD-04 automatically. EV-16 (EXE-01) becomes a separate Execution shortfall only if the learner identified the hold as required and then didn't apply it.
+- **Task fulfillment follows the final outcome.** TF-03 is classified by the state at the end of the interaction. A learner who takes the wrong pathway and then recovers by applying the correct hold has TF-03 *Fulfilled*; the original shortfall and the recovery are recorded separately (DEC-0038 §5, DEC-0039). TF-03 is *Not fulfilled* only if the hold isn't in place at the end.
 - **Block messages and recovery (DEC-0039).** For EV-17 and EV-18, record the specificity of each system block message (SER-02, SER-05), and what the learner then did independently. A block can start a prompted recovery without that being dependence (OQ-070).
 - **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application. P01 is **not** changed to raise RES-01 coverage (DEC-0037). This is a P02 consideration (PC-1).

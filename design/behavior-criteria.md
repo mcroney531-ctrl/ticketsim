@@ -1,7 +1,7 @@
 ---
 id: DES-CRIT
 title: Reusable behavior-specific assessment criteria (assessment layer 2)
-status: documented; criteria approved by owner (DEC-0041, refined by DEC-0042, DEC-0043); documentation pending final independent review and owner acceptance
+status: approved (DEC-0041 to DEC-0043); documentation accepted by owner after independent review (DEC-0044)
 version: 1.2.0
 date: 2026-12-23
 prepared_by: Claude (documentation and reconciliation only)

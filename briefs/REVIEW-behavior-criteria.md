@@ -1,7 +1,7 @@
 ---
 id: BRIEF-REV-CRIT
 title: Independent review brief — reusable behavior-specific assessment criteria
-status: revised for FINAL independent review (GPT) and owner acceptance
+status: closed — ACCEPT on fdbf3a9 (DEC-0044)
 date: 2026-12-23
 prepared_by: Claude
 ---

@@ -1,7 +1,7 @@
 ---
 id: DEC-0041
 title: Reusable behavior-specific criteria approved; reasonably-available-information principle; behavior inventory reconciled at 22
-status: accepted (criteria and principle approved by owner with GPT); documentation (DES-CRIT) pending independent review and owner acceptance
+status: accepted (criteria and principle approved by owner with GPT); documentation accepted (DEC-0044)
 date: 2026-12-23
 decided_by: Project owner (with GPT), per the Behavior Criteria Working Session packet
 category: assessment framework (layer 2); universal assessment principle; erratum
