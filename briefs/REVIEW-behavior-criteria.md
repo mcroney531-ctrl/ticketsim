@@ -41,7 +41,7 @@ The historical P01 baseline (`D-evidence-inventory.md`) is **unchanged**.
 
 **None.** All audit findings (A-1 to A-9) and proposals (P-1 to P-3) are closed by DEC-0042 and DEC-0043. OQ-071 to OQ-077 are resolved. Verification and the dependency review are in the audit (§5 and §6).
 
-The milestone stays **pending final independent review and owner acceptance**.
+**Closed:** accepted after independent review of `fdbf3a9` (DEC-0044).
 
 ## Next phase (after acceptance; not started)
 P01-specific assessment criteria. A-2 bears on it directly.
