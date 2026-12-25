@@ -2,12 +2,12 @@
 id: POL-001
 title: Membership Agreements & Renewals
 status: proposed           # business rules approved (DEC-0002, refined by DEC-0009, DEC-0010); document text under review
-version: 0.3.1
+version: 0.4.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-002, ORG-003, POL-002, POL-003, POL-006, POL-007, POL-008]
-decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016, DEC-0020, DEC-0023]
+decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016, DEC-0020, DEC-0023, DEC-0047]
 ---
 
 <!--
@@ -30,6 +30,8 @@ It exists so that members can make informed renewal decisions and every renewal 
 ## 2. Scope
 
 This policy covers all Blaze Gold, Blaze Silver and Blaze Bronze memberships. It applies to all Ticketing & Member Services staff who answer renewal questions or handle renewal requests.
+
+A member asking to cancel may be referring to their current membership or an upcoming renewal. Clarify which commitment they wish to end. Requests to decline an upcoming automatic renewal follow the opt-out provisions of this policy. Requests to cancel an active current-season membership fall under POL-003.
 
 | Topic | See |
 |---|---|
@@ -258,6 +260,7 @@ Follow-up and review standards are set out in POL-008.
 | | | **R08** links to the POL-002 review pathway and billing treatment (P2-7, P2-8). | No (cross-reference) |
 | | | **R02, R11** refer to the POL-002 payment terms. | No |
 | | | **Section 7** updated for pathway investigation, holds and billing status. Still proposed. | — |
+| 0.4.0 | 2026-12-25 | Scope: a request to "cancel" is clarified as current membership or upcoming renewal (DEC-0047). | Yes (guidance added) |
 | 0.3.1 | 2026-12-15 | R12 clarifies that a portal copy alone is not delivery (DEC-0023) and that an email update does not retroactively change delivery status (DEC-0020). | No (clarification) |
 | 0.3.0 | 2026-12-15 | **R12** added: delivery channels and delivery statuses (DEC-0014). | Yes (rule added) |
 | | | **R07** adds handling at notice issuance and the automatic standing-related hold at renewal (DEC-0015). | Yes (specification added) |
