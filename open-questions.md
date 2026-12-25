@@ -72,6 +72,14 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
+## DS-12 — P01 Layer 3
+*`briefs/P01-layer3-framing.md` holds the detail*
+
+| ID | Type | Question | Blocks | Resolver |
+|---|---|---|---|---|
+| OQ-078 | Design | P01 Layer 3 judgment calls J-A to J-E and J-1 to J-20 | P01 criteria | Owner + GPT |
+| OQ-079 | Concern | P01 inconsistencies F-1 to F-7. F-1 (no current date shown) and F-2 (closing resources newer than the pinned knowledge base) first. | P01 criteria | Owner |
+
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*
