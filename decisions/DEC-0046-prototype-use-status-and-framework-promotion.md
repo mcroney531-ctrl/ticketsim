@@ -21,4 +21,4 @@ The draft and proposed wording pinned in **P01-KB-2** is accepted as the **opera
 Both principles of DEC-0045 are promoted to the reusable framework (`design/assessment-framework.md`). They aren't specific to P01.
 
 ## 3. Release tag
-An annotated git tag, `P01-KB-2`, points to the release commit `bcd86f0`. The checksum manifest is retained. A release is never altered; a change means a new release and tag.
+An annotated git tag, `P01-KB-2`, is to point to the release commit `bcd86f0`. **Not yet created:** the documentation session's tag push was refused (HTTP 403), so the owner creates it. Until then the release is pinned by commit `bcd86f0` and the manifest. The checksum manifest is retained. A release is never altered; a change means a new release and tag.

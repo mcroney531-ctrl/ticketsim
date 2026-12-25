@@ -16,7 +16,7 @@ The pinned employee-facing knowledge base for **future** P01 attempts. The learn
 - **The historical P01 baseline is unchanged** and reproducible from git (see `design/prototypes/P01-march-4-notice-failure/E-dependency-check.md`).
 - **Status: approved for P01 prototype use (DEC-0046). This is not approval as organizational policy.** The status column is each source document's status.
 - Unpublished guidance and missing references are not assessment expectations (D2, "Excluded because unpublished").
-- Pinned by git tag `P01-KB-2` at release commit `bcd86f0`.
+- Pinned by release commit `bcd86f0` and the checksums below. The git tag `P01-KB-2` for that commit is **pending** (DEC-0046 §3).
 
 | Document | Version | Source status | SHA-256 of release copy |
 |---|---|---|---|
