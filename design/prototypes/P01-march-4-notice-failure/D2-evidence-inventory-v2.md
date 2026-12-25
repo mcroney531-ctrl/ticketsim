@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.1.0
+version: 2.2.0
 date: 2026-12-25
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046]
 pinned_kb: P01-KB-2 (releases/P01-KB-2/)
 ---
 
@@ -77,6 +77,18 @@ pinned_kb: P01-KB-2 (releases/P01-KB-2/)
 - **J-B.** System state or enforcement alone (a shown role label, a validated hold reason, a verification status) doesn't show skill. Assess the learner's observable contribution. Don't require extra confirmation actions or narration.
 - **J-C.** Purposeful selection and access, shown by context and sequence, can show RES-02.
 - **J-E.** Natural variation stays. Assess the opportunities that actually arose, and say why when an expectation is *Not applicable*.
+
+## Excluded because unpublished (DEC-0046)
+P01-KB-2 is approved **for prototype use only**. None of the following is an assessment expectation in P01, including under any behavior's "implications" or "completeness":
+
+| Not published | Where it could otherwise arise |
+|---|---|
+| Bronze pricing, renewal window, how to switch, and who approves a switch | EV-30 (JUD-02, DIS-03): only published product attributes (ORG-002) and the consent rule apply |
+| Cancellation rules (POL-003) and exception rules (POL-006) | The supervisor's decision; anything about cancelling a membership |
+| How a hold is released, revised billing and any new decision window | EV-25, EV-26, EV-29: only what DEC-0016 and SVC-004 publish |
+| What may be read back or said aloud (POL-007 §4.4) | EV-02 to EV-04: only verify-before-disclose and authority rules |
+| The alternative process when verification fails | A failed code to the old email: the registered mobile still works |
+| Changes to registered verification methods | EV-21: only that an email update doesn't change them |
 
 ## 2. Task fulfillment (separate dimension)
 

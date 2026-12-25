@@ -3,7 +3,8 @@ id: REL-P01-KB-2
 title: P01 knowledge base release 2 (designer-facing manifest)
 date: 2026-12-25
 source_commit: 7f303db
-decisions: [DEC-0011, DEC-0045]
+decisions: [DEC-0011, DEC-0045, DEC-0046]
+status: approved for P01 prototype use; NOT approved organizational policy
 ---
 
 # P01-KB-2: manifest
@@ -13,8 +14,9 @@ The pinned employee-facing knowledge base for **future** P01 attempts. The learn
 - Generated from `kb/` at commit `7f303db`. **Don't edit these copies.** A change means a new release.
 - Removed from the working documents: drafting notes, revision histories, unresolved-item placeholders, question IDs, pointers to project files, and status/decision metadata (DEC-0008). Two unpublished cells in ORG-003's matrix and the empty POL-007 §4.4 read "Not yet published". No rule text was rewritten.
 - **The historical P01 baseline is unchanged** and reproducible from git (see `design/prototypes/P01-march-4-notice-failure/E-dependency-check.md`).
-- **Inclusion here pins wording for the prototype. It doesn't approve it.** The status column is each source document's status.
-- No git tag has been created (OQ-054).
+- **Status: approved for P01 prototype use (DEC-0046). This is not approval as organizational policy.** The status column is each source document's status.
+- Unpublished guidance and missing references are not assessment expectations (D2, "Excluded because unpublished").
+- Pinned by git tag `P01-KB-2` at release commit `bcd86f0`.
 
 | Document | Version | Source status | SHA-256 of release copy |
 |---|---|---|---|

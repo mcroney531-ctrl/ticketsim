@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.10.0
+version: 0.11.0
 ---
 
 # Assessment design principles
@@ -46,6 +46,9 @@ This file collects the approved assessment principles in one place. It is **not*
 | A37 | **Undetermined origin.** Record the shortfall under the behavior the evidence supports. No automatic JUD-04. Assess earlier behaviors independently. Don't invent a development need. | DEC-0043 |
 | A38 | **One statement, one finding unless independently supported.** Unauthorized promises go to COM-03 unless an authority shortfall is evidenced (then JUD-03). Inaccurate information goes to JUD-01, COM-03 or COM-04 by evidenced cause. If the cause is unclear, assess the communication shortfall. | DEC-0043 |
 | A39 | **Scope of reasonably available information:** behavioral assessment only. Task fulfillment records actual outcomes. Critical-error rules state knowledge, opportunity and control. | DEC-0043 |
+| A40 | **Downstream behaviors** that can't be assessed independently are *Insufficient evidence*, with the reason and originating shortfall. Task fulfillment is separate. | DEC-0045, DEC-0046 |
+| A41 | **System state or enforcement alone isn't skill.** No artificial confirmations or narration. | DEC-0045, DEC-0046 |
+| A42 | **No expectation rests on unpublished or missing guidance.** | DEC-0046 |
 | A35 | **Layer 2 criteria** for all 22 behaviors are in `design/behavior-criteria.md`. *Not applicable* and *Insufficient evidence* are inherited unless a behavior has its own guidance. | DEC-0041 |
 | A33 | **Accountability follows the required outcome; attribution to a behavior follows the evidence.** A wrong pathway produces an originating shortfall plus an unfulfilled task, with the missing action linked to it. It isn't automatically a second behavioral shortfall. | DEC-0039 |
 | A31 | **Critical errors** are a separate dimension, written as fully specified rules. They aren't offset or automatically erased by recovery. No pass/fail. | DEC-0038 §9 |

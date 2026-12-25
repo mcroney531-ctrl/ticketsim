@@ -39,4 +39,4 @@ Natural variation is kept. Assess the opportunities that actually arose, and exp
 J-1 to J-20, F-4 and F-5 stay open for the working sessions.
 
 ## Scope note
-J-A to J-C were decided for P01. J-C is also reflected in the universal wording it would otherwise contradict. **Whether J-A and J-B join the reusable framework is for the owner to confirm (OQ-080).**
+**Settled by DEC-0046: J-A and J-B are universal.** J-A to J-C were decided for P01. J-C is also reflected in the universal wording it would otherwise contradict. **Whether J-A and J-B join the reusable framework is for the owner to confirm (OQ-080).**

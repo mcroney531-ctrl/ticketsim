@@ -49,3 +49,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0043](DEC-0043-layer2-final-reconciliation.md) | Layer 2 final reconciliation (OQ-073 to OQ-077, P-1 to P-3, A-7 to A-9) | Accepted | 2026-12-23 |
 | [DEC-0044](DEC-0044-layer2-accepted.md) | Layer 2 accepted and closed; Layer 3 opens (milestone) | Accepted | 2026-12-25 |
 | [DEC-0045](DEC-0045-p01-layer3-foundations.md) | P01 Layer 3 foundations: CRM date, pinned release, J-A to J-E | Accepted | 2026-12-25 |
+| [DEC-0046](DEC-0046-prototype-use-status-and-framework-promotion.md) | P01-KB-2 approved for prototype use only; J-A and J-B universal; release tag | Accepted | 2026-12-25 |

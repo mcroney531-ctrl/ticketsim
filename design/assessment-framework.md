@@ -2,9 +2,9 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria accepted (DEC-0044)
-version: 1.4.1
+version: 1.5.0
 date: 2026-12-19
-decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043]
+decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043, DEC-0045, DEC-0046]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
 ---
 
@@ -84,7 +84,10 @@ Classifications describe **observed performance in one interaction**. They don't
   | Right action identified, but not carried out | Execution shortfall assessed **separately** | Required task: *Not fulfilled* | Execution finding |
 - **Attributing the primary shortfall (DEC-0042).** When several behaviors could explain the same incorrect outcome, the primary shortfall is the **earliest shortfall the evidence supports**, not an assumption about where the reasoning broke down. Different origins mean different development needs and different coaching. If the origin can't be reliably identified, keep the observable shortfall and don't invent a diagnosis. Shortfalls that are independently supported are assessed separately. This is not a fixed hierarchy of competencies.
 - **Undetermined origin (DEC-0043).** Keep an observable shortfall distinct from its cause. Record it under the behavior the evidence directly supports, even when the origin is undetermined. JUD-04 may capture an observed inappropriate decision where sufficient information and opportunity are established, but unsuccessful outcomes are **not** attributed to JUD-04 automatically. Assess earlier behaviors independently, using *Insufficient evidence* where warranted. Record task fulfillment separately. Coaching doesn't invent an underlying development need.
-- **Reasonably available information (DEC-0041).** Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
+- **Downstream behaviors (DEC-0045, universal by DEC-0046).** An applicable downstream behavior that can't be independently assessed because of an originating shortfall is *Insufficient evidence*, not automatically *Missed opportunity*. Actual task fulfillment is recorded separately. Every *Not applicable* and *Insufficient evidence* finding states its reason, naming the originating shortfall where known.
+- **System state and enforcement (DEC-0045, universal by DEC-0046).** Neither alone shows learner skill. Assess the learner's observable contribution, without requiring artificial confirmation actions or narration.
+- **Published expectations only (DEC-0046).** An assessment expectation never rests on unpublished guidance or a missing policy reference.
+- **Reasonably available information (DEC-0041). Representative performance is assessed against the information **reasonably available to the representative at that point** in the interaction. It is not assessed against privileged evaluator knowledge, designer-only scenario facts, or the member's undisclosed thoughts, beliefs or understanding.
   - Assess reasonable efforts (for example, to confirm understanding), not internal states nobody can observe.
   - Ordinary conversational confirmation is accepted when the circumstances make it appropriate. Further clarification is required when observable signs reasonably call for it.
   - A misunderstanding the representative couldn't reasonably detect is not a shortfall.

@@ -78,9 +78,8 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
 | OQ-078 | Design | P01 Layer 3 judgment calls J-1 to J-20 (J-A to J-E resolved by DEC-0045) | P01 criteria | Owner + GPT |
+| OQ-082 | Concern | **"Cancel" vs. opt-out.** Jordan asks to *cancel* next season. The published pathway is a late opt-out (POL-001-R08), but POL-001's scope table sends cancellations to the unwritten POL-003, so a learner could reasonably look there. Does P01 need one published clarifying line (a new release), or is this a fair part of JUD-01? | Next P01 attempt; JUD-01 criteria | Owner |
 | OQ-079 | Concern | P01 inconsistencies F-4 (preferred contact method) and F-5 (EV-20 and EXE-01). F-1, F-2, F-3, F-6 and F-7 resolved by DEC-0045. | P01 criteria | Owner |
-| OQ-080 | Design | Do J-A and J-B become universal rules in the reusable framework, or stay P01-specific? | Framework | Owner + GPT |
-| OQ-081 | Concern | P01-KB-2 pins document wording still marked draft or proposed, and cites unwritten POL-003 to POL-006. Accept for the prototype, or approve wording and remove those references first? | Next P01 attempt | Owner |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -153,3 +152,5 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-075 | DIS-03 example and consent | DEC-0043 §5 |
 | OQ-076 | RC-02 boundary | DEC-0043 §6 |
 | OQ-077 | Undetermined origin | DEC-0043 §2 |
+| OQ-080 | Are J-A and J-B universal? | DEC-0046: yes |
+| OQ-081 | Draft wording and unwritten references in P01-KB-2 | DEC-0046: prototype use only, with the safeguard |
