@@ -7,7 +7,7 @@ decided_by: Project owner (with GPT), from review of DES-COV-P01 at 432fd14
 category: assessment framework (with two business-standard elements: §7 closing structure and §10 knowledge-base authenticity)
 amends: [DEC-0001 (Discovery and Resourcefulness behaviors), DEC-0005 (adds task fulfillment beside the five classifications)]
 resolves: [DES-COV-P01 Q1–Q10]
-amended_by: [DEC-0035 (§6 task-fulfillment scheme, §8 COM-01 components)]
+amended_by: [DEC-0035 (§6 task-fulfillment scheme, §8 COM-01 components), DEC-0045 (§4: purposeful access and RES-02)]
 affects: [DES-COMP, DES-ASMT, DES-BMAP, DES-EVID, DES-COV-P01, POL-008, SVC-007]
 ---
 

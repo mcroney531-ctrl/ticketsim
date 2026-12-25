@@ -2,7 +2,7 @@
 id: DES-COMP
 title: Competency framework and core behaviors
 status: approved behaviors (DEC-0001 as amended by DEC-0033); identifiers per DEC-0034; component and mapping notes are proposed
-version: 1.3.0
+version: 1.3.1
 date: 2026-12-19
 decisions: [DEC-0001, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0041]
 ---
@@ -32,7 +32,7 @@ The wording of each behavior below is **approved**. "Notes" summarize the decisi
 | DIS-03 | Identifies underlying needs before recommending or taking action. | |
 
 ## Resourcefulness
-Resourcefulness is defined by the purpose of the investigation, not the tool used. Investigating the CRM, using the knowledge base and consulting a specialist all count. Routine navigation, carrying out a procedure, or just opening a resource does not count by itself (DEC-0033 §4).
+Resourcefulness is defined by the purpose of the investigation, not the tool used. Investigating the CRM, using the knowledge base and consulting a specialist all count. Routine navigation, carrying out a procedure, or just opening a resource does not count by itself (DEC-0033 §4). Purposeful selection and access, shown by context and sequence, can show RES-02 (DEC-0045).
 
 | ID | Behavior | Notes |
 |---|---|---|

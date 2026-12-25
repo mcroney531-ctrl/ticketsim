@@ -6,6 +6,7 @@ This inventory lists the information and behavior the representative needs. The 
 
 | Area | Information shown | Notes |
 |---|---|---|
+| **Current date** | **Thursday, March 4, 2027**, shown persistently on every screen | A neutral date only. No deadline, overdue or upcoming-charge highlighting (DEC-0045). |
 | **Account search** | Find an account by Member ID or another approved identifier | Locating an account is not verifying the caller (POL-007-R03) |
 | **Verification panel** | Registered verification methods (masked), shown separately from the account contact email (DEC-0026 §4); send a code to a chosen registered method; verification status (not started / sent / verified / failed); who was verified (holder or authorized user) | There is no field for entering new contact details. Codes go only to registered methods (POL-007-R05). The simulation reproduces these events without sending anything (DEC-0017). |
 | **Account overview** | Account holder, authorized users and their permissions, member since, standing (in good standing / grace / probationary / delinquent), account contact email and phone | Viewable before verification. Disclosure is evaluated (POL-007-R03). |

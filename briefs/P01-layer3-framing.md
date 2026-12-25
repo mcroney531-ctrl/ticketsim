@@ -1,7 +1,7 @@
 ---
 id: BRIEF-P01-L3
 title: P01 Layer 3 framing brief
-status: for owner and GPT working sessions
+status: for owner and GPT working sessions. F-1, F-2, F-3, F-6, F-7 and J-A to J-E resolved by DEC-0045; the information map now lives in D2 §5
 date: 2026-12-25
 prepared_by: Claude
 basis: P01 A, B, C, D2 (v2.0.5); DES-CRIT v1.2.0; DES-ASMF

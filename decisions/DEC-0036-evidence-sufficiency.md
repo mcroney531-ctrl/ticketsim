@@ -5,6 +5,7 @@ status: accepted
 date: 2026-12-19
 decided_by: Project owner (with GPT)
 category: assessment principle
+amended_by: [DEC-0045 (purposeful access can show RES-02)]
 resolves: [DES-COV-P01 P2, P3]
 affects: [DES-ASMT, DES-EVID, DES-COV-P01]
 ---

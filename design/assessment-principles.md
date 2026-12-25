@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.9.0
+version: 0.10.0
 ---
 
 # Assessment design principles
@@ -33,7 +33,7 @@ This file collects the approved assessment principles in one place. It is **not*
 | A18 | Resourcefulness is judged by the purpose of the investigation. Routine navigation, carrying out a procedure, or just opening a resource is not enough by itself. | DEC-0033 §4 |
 | A19 | Active listening (COM-01) is judged from what can be observed: **clarifying and responding**. Acknowledgment is assessed only under COM-02. Don't claim to know the learner's internal attention. Text mode must not disadvantage the learner. | DEC-0033 §8, DEC-0035 |
 | A20 | Closure is judged by whether each part does its job (recap, check, follow-up, close), not by wording or order. Next steps may be communicated before the close. The member doesn't have to be satisfied. | DEC-0033 §7, DEC-0035 |
-| A21 | **Evidence sufficiency.** Accessing a resource doesn't by itself show resourcefulness, but observable application of relevant information can. Learners don't narrate their reasoning for assessment. Don't infer intent when the observable evidence can't tell intents apart; use **Insufficient evidence**. Tell routine from transferable competence by varying scenario opportunities. | DEC-0036 |
+| A21 | **Evidence sufficiency.** Accessing a resource with no established purpose doesn't show resourcefulness. Purposeful selection and access can show RES-02, and observable application can show RES-03 (DEC-0045). Learners don't narrate their reasoning for assessment. Don't infer intent when the observable evidence can't tell intents apart; use **Insufficient evidence**. Tell routine from transferable competence by varying scenario opportunities. | DEC-0036 |
 | A22 | Explanations (COM-04) are judged on whether they're **sufficient for the context**. Give reasons where they aid understanding and are appropriate to disclose. Not every statement needs a reason. | DEC-0035 |
 | A24 | **Premature assurances.** A statement is assessed against the actual state when it's made. Plans are communicated as plans, confirmed outcomes as outcomes. Later success doesn't erase a premature assurance, but it may make it less significant. To judge significance, consider certainty, risk, recovery, later confirmation and what the member ended up understanding. A premature assurance is not automatically a critical error or a missed behavior. | DEC-0037 |
 | A26 | **Universal classification definitions**, meaningful shortfalls, sufficiency for *Missed opportunity*, and no multiplying of penalties. | DEC-0038 §1–3 |

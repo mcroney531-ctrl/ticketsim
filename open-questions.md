@@ -77,8 +77,10 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-078 | Design | P01 Layer 3 judgment calls J-A to J-E and J-1 to J-20 | P01 criteria | Owner + GPT |
-| OQ-079 | Concern | P01 inconsistencies F-1 to F-7. F-1 (no current date shown) and F-2 (closing resources newer than the pinned knowledge base) first. | P01 criteria | Owner |
+| OQ-078 | Design | P01 Layer 3 judgment calls J-1 to J-20 (J-A to J-E resolved by DEC-0045) | P01 criteria | Owner + GPT |
+| OQ-079 | Concern | P01 inconsistencies F-4 (preferred contact method) and F-5 (EV-20 and EXE-01). F-1, F-2, F-3, F-6 and F-7 resolved by DEC-0045. | P01 criteria | Owner |
+| OQ-080 | Design | Do J-A and J-B become universal rules in the reusable framework, or stay P01-specific? | Framework | Owner + GPT |
+| OQ-081 | Concern | P01-KB-2 pins document wording still marked draft or proposed, and cites unwritten POL-003 to POL-006. Accept for the prototype, or approve wording and remove those references first? | Next P01 attempt | Owner |
 
 ## DS-8 — Simulation and evaluation design
 

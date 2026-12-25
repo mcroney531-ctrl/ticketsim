@@ -2,7 +2,7 @@
 id: DES-EVID
 title: Evidence vocabulary
 status: draft
-version: 0.9.0
+version: 0.9.1
 ---
 
 # Evidence vocabulary
@@ -24,7 +24,7 @@ This document defines the kinds of evidence an evaluation can draw on. The codes
 6. **Applicability is set by the situation, not by what the learner chose** (DEC-0011). If the learner made a wrong decision, a behavior that was required still counts as required.
 7. **Everything goes on one timeline.** Because voice is the primary modality and conversation runs alongside system use (DEC-0007), every event needs a timestamp on a single session timeline. Questions about order depend on this, for example "did they verify before disclosing?".
 8. **Evidence of a task is not evidence of a skill** (DEC-0033 §6). The end state and the presence of required items show *task fulfillment*. Behavioral evidence shows *how* the task was done. For example, information the member volunteered meets an information requirement without showing questioning skill.
-9. **System use is Resourcefulness evidence only when it has a purpose** (DEC-0033 §4). An SYS-V or KB-A event counts toward RES behaviors only when its timing and what follows from it show it moved the investigation forward. Routine navigation or carrying out a procedure doesn't count.
+9. **System use is Resourcefulness evidence only when it has a purpose** (DEC-0033 §4). An SYS-V or KB-A event can count toward RES-02 when observable context and sequence show purposeful selection and access, whatever is later done with the result (DEC-0045). Counting toward RES-03 still needs application. Routine navigation or carrying out a procedure doesn't count.
 10. **Active listening is shown through response** (DEC-0033 §8, DEC-0035). For COM-01, the evidence is clarification, and the use of member-supplied information in later questions, actions and documentation. Re-asking something already answered is possible counter-evidence, depending on context. Acknowledgment is COM-02 evidence.
 11. **When evidence is insufficient** (DEC-0036). Use *Insufficient evidence* when observable evidence can't tell apart the intents or reasoning that would change the conclusion. Example: checking a record out of habit versus recognizing a gap, when nothing that follows applies the result. Never require narration to resolve the doubt.
 12. **Task-fulfillment record** (DEC-0035). Each scenario requirement is recorded as Fulfilled, Partially fulfilled, Not fulfilled or Not applicable, with any **external blocker** (a system failure or unavailable resource) noted separately. It is derived mainly from Obs evidence (the end state, actions, referral and note presence), and it never substitutes for behavioral evidence.

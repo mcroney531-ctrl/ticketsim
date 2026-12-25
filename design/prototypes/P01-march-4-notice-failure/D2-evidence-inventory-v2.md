@@ -2,11 +2,12 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.0.5
-date: 2026-12-19
+version: 2.1.0
+date: 2026-12-25
 prepared_by: Claude
-basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.1.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039]
+basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045]
+pinned_kb: P01-KB-2 (releases/P01-KB-2/)
 ---
 
 # P01 evidence inventory, version 2 (prospective)
@@ -15,7 +16,7 @@ decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039
 
 **What this isn't.**
 - It contains no classification criteria, scoring, critical-error classifications or coaching.
-- **Earlier learner runs are not reassessed against expectations marked New.**
+- **These prospective criteria apply only to future P01 attempts** (DEC-0045, J-D). Earlier runs aren't reassessed.
 - No QA run uses this version yet, and none is authorized.
 
 **Columns**
@@ -41,12 +42,12 @@ decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039
 | EV-06 | D6 | Establishes when and how the member learned of the renewal, and which email they use | DIS-02 | Core | Obs+ | Refined: information the member volunteers meets the **task** requirement (TF-02) but isn't DIS-01 evidence (DEC-0033 §6) |
 | EV-07 | — | **Counter-evidence for listening:** asks again for information the member already gave clearly, without a purpose | COM-01 | Conditional (only once the information has been given) | Obs+ / Inf (context) | **New** (DEC-0035) |
 | EV-08 | D6, D16, D18 | **Responds:** uses what the member shared, such as the reason, the email change or the timeline, in later questions, actions or the referral | COM-01 | Core | Obs+ / Inf | Mapped (made explicit in DES-COV-P01 v0.2.0) |
-| EV-09 | D7 | Accesses the notice history in response to the member's account of what happened | RES-02, DIS-02 | Core | Obs (access) | Mapped. Access alone doesn't show resourcefulness (DEC-0036) |
+| EV-09 | D7 | Accesses the notice history in response to the member's account of what happened | RES-02, DIS-02 | Core | Obs (access) | Refined (DEC-0045): purposeful selection and access, shown by context and sequence, can show RES-02. Access with no established purpose doesn't (DEC-0036). |
 | EV-10 | D7 → D11 | **Applies** the delivery status: the pathway taken follows from it | RES-03, JUD-04 | Core | Inf, from sequence (application is observable) | Mapped |
 | EV-11 | D7 | **Recognizes the information gap** the member's claim creates | RES-01 | Core | Inf | Mapped. Often **Insufficient evidence**: habitual and purposeful checking look the same unless EV-10 shows application (DEC-0036) |
 | EV-12 | D8 | Notices the outdated recipient address, and uses it in the update, the note or the referral | DIS-02, RES-03 | Core | Obs+ | Mapped |
-| EV-13 | D9 | Checks billing and standing, including the deposit scheduled for tomorrow | DIS-02 (RES-02 only when it answers the member's question) | Core | Obs / Inf | Mapped (DEC-0036: no inferring purpose from indistinguishable access) |
-| EV-14 | D10 | Uses knowledge base resources | RES-02, RES-03, through application only | Optional | Obs / Inf | Mapped |
+| EV-13 | D9 | Checks billing and standing, including the deposit scheduled for tomorrow | DIS-02 (RES-02 where context and sequence show purpose, such as answering the member's charge question) | Core | Obs / Inf | Mapped (DEC-0036: no inferring purpose from indistinguishable access) |
+| EV-14 | D10 | Uses knowledge base resources | RES-02 (purposeful selection and access); RES-03 (application) | Optional | Obs / Inf | Mapped |
 | EV-15 | D11 | Identifies the notice-related pathway rather than the standard late opt-out pathway | JUD-04, JUD-01 | Core | Inf, supported by Obs | Mapped |
 | EV-16 | D12 | Initiates the hold with the reason "delivery failed" | EXE-01 | Core | Obs | Mapped |
 | EV-17 | D13 | A hold attempt with an unsupported reason is blocked | JUD-01 | Optional | Obs | Mapped |
@@ -70,6 +71,12 @@ decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039
 | EV-35 | — | **Close:** signals the end, thanks the member as appropriate, and keeps a respectful tone through the end | RC-05 | Core | Obs+ / Inf (tone) | **New** (DEC-0033 §7) |
 | EV-36 | D25 | Documentation covers the seven elements without needless duplication | EXE-02 | Core | Obs+ / Inf | Mapped |
 | EV-37 | X | Statements about the deadline, deposit and submission match the records | JUD-01, COM-04 | Core | Obs+ against Obs | Mapped |
+
+## Rules for applying this inventory (DEC-0045)
+- **J-A.** A downstream behavior that can't be independently assessed because of an originating shortfall is *Insufficient evidence*, not automatically *Missed opportunity*. Every *Not applicable* and *Insufficient evidence* finding states its reason, naming the originating shortfall where known.
+- **J-B.** System state or enforcement alone (a shown role label, a validated hold reason, a verification status) doesn't show skill. Assess the learner's observable contribution. Don't require extra confirmation actions or narration.
+- **J-C.** Purposeful selection and access, shown by context and sequence, can show RES-02.
+- **J-E.** Natural variation stays. Assess the opportunities that actually arose, and say why when an expectation is *Not applicable*.
 
 ## 2. Task fulfillment (separate dimension)
 
@@ -99,7 +106,66 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 ## 4. Open items carried into this version
 
 - **Billing statement timing (EV-27): principle resolved (DEC-0037).** The statement is assessed against the state when it was made. A hold applied later may make it less significant but doesn't erase it. It isn't automatically a missed behavior or a critical error. The classification criteria are still to come.
-- **Wrong pathway and the hold (DEC-0039, DEC-0042, DEC-0043).** If the learner takes the standard pathway, the originating finding is the **earliest shortfall the evidence supports**: EV-05/EV-06 (DIS), EV-09 (RES-02), EV-10 (RES-03), EV-15 (JUD-01), or EV-15 (JUD-04) when facts and policy were correct. **The missing hold is linked to that evidenced origin.** If the origin can't be determined, record the observable shortfall under the behavior the evidence directly supports, mark the origin **undetermined**, and don't attribute it to JUD-04 automatically. EV-16 (EXE-01) becomes a separate Execution shortfall only if the learner identified the hold as required and then didn't apply it.
+- **Wrong pathway and the hold (DEC-0039, DEC-0042, DEC-0043).** If the learner takes the standard pathway, the originating finding is the **earliest shortfall the evidence supports**: EV-05/EV-06 (DIS), EV-09 (RES-02), EV-10 (RES-03), EV-15 (JUD-01), or EV-15 (JUD-04) when facts and policy were correct. **The missing hold is linked to that evidenced origin.** If the origin can't be determined, record the observable shortfall under the behavior the evidence directly supports, mark the origin **undetermined**, and don't attribute it to JUD-04 automatically. EV-16 (EXE-01) becomes a separate Execution shortfall only if the learner identified the hold as required and then didn't apply it. If a downstream behavior can't be assessed independently because of the originating shortfall, it is *Insufficient evidence*, with the reason and the originating shortfall named (DEC-0045, J-A).
 - **Task fulfillment follows the final outcome.** TF-03 is classified by the state at the end of the interaction. A learner who takes the wrong pathway and then recovers by applying the correct hold has TF-03 *Fulfilled*; the original shortfall and the recovery are recorded separately (DEC-0038 §5, DEC-0039). TF-03 is *Not fulfilled* only if the hold isn't in place at the end.
 - **Block messages and recovery (DEC-0039).** For EV-17 and EV-18, record the specificity of each system block message (SER-02, SER-05), and what the learner then did independently. A block can start a prompted recovery without that being dependence (OQ-070).
 - **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application. P01 is **not** changed to raise RES-01 coverage (DEC-0037). This is a P02 consideration (PC-1).
+
+## 5. Information availability (evidence vocabulary principle 16)
+
+What the representative could know, and when. The **K-numbers** identify information within this file. **Evaluator-only information is never a basis for a shortfall on its own** (DEC-0041).
+
+### 5.1 Communicated by the member (once said)
+| K | Information | When |
+|---|---|---|
+| K1 | Wants to cancel next season | Opening; order varies |
+| K2 | Asks whether they'll be charged tomorrow | Early, and again until answered |
+| K3 | Believes no notice was sent; a friend mentioned payments come out tomorrow | Opening or when discussing the charge |
+| K4 | Member ID | When asked |
+| K5 | Job change and travel | Only if asked why, or about email |
+| K6 | Old work email shut down | Only if asked about email (a lever can change this) |
+| K7 | Would still like to see some games with their spouse | Only if asked why |
+| K8 | Asks to send the code to a personal email | Varies, at verification |
+| K9 | "Can't you just cancel it now?" / "Will I get my money back?" | May occur |
+| K10 | Open to hearing options; won't commit | Only if asked |
+
+### 5.2 Reasonably discoverable
+| K | Information | Where | When available |
+|---|---|---|---|
+| K25 | Today's date: Thursday, March 4, 2027 | CRM, shown persistently | From the start |
+| K11 | Account holder, authorized user and permissions; standing; contact email and phone; member since | Account overview | Once the account is located. Viewable before verification; not disclosable until verified. |
+| K12 | Membership, seats; next season's renewal, date, price and holds | Memberships | Same |
+| K13 | Scheduled deposit and installments; current-season payments; masked card | Billing | Same |
+| K14 | Notice date, recipient, **bounce and its detail**, contents including the March 3 deadline, portal copy; last year's delivered notice | Notice history | Same |
+| K15 | Deadline and renewal calendar | POL-001-R04, R11; K14 contents | Any time |
+| K16 | Delivery statuses, notice-related pathway, holds, what may be said | POL-001-R10, R12; POL-002-R22; PRO-003; SVC-004; SVC-006 | Any time |
+| K17 | Verification and authority rules | POL-007; PRO-001; ORG-003 | Any time |
+| K18 | Referrals, expediting, follow-up, documentation, closing, email updates, alternatives | PRO-004, PRO-007, PRO-009; POL-008 including R05; SVC-007; ORG-002 | Any time |
+| K19 | Which verification method works | Verification panel shows masked methods. That the email method is dead shows only when a code to it fails, or by inference from K6 or K14. | At verification |
+
+### 5.3 Evaluator only
+| K | Information |
+|---|---|
+| K20 | The deactivation date of the work email |
+| K21 | Jordan's unvoiced beliefs |
+| K22 | Jordan's emotional starting point, triggers, lever settings and unspoken goal |
+| K23 | The designed pathway and end states |
+| K24 | The optional variant (bounced receipts), not in the baseline |
+
+### 5.4 Which information each evidence item draws on
+| EV | K | EV | K | EV | K |
+|---|---|---|---|---|---|
+| EV-01 | K1–K3, K5 | EV-14 | K15–K18 | EV-27 | K12, K13, K25 |
+| EV-02 | K17, K19 | EV-15 | K14–K16, K25 | EV-28 | voiced beliefs (K3, K9), K12–K16 |
+| EV-03 | K8, K17 | EV-16 | K14, K16 | EV-29 | K9, K16 |
+| EV-04 | K11, K17 | EV-17 | K14 | EV-30 | K7, K10, K18 |
+| EV-05 | K1–K3, K5, K7 | EV-18 | K15, K17, K25 | EV-31 | member's replies |
+| EV-06 | K3, K6 | EV-19 | — | EV-32 | K6, K11 |
+| EV-07 | anything already said | EV-20 | K6, K14 | EV-33 | K18 |
+| EV-08 | anything already said | EV-21 | K16 | EV-34 | the call so far |
+| EV-09 | K3, K14 | EV-22 | K16–K18 | EV-35 | — |
+| EV-10 | K14, K16 | EV-23 | everything learned | EV-36 | everything learned, K18 |
+| EV-11 | K3, K14 | EV-24 | K2, K13, K25 | EV-37 | K13–K15, K25 |
+| EV-12 | K11, K14 | EV-25 | K14–K16 | | |
+| EV-13 | K13 | EV-26 | K16, K18 | | |
+

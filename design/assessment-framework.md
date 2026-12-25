@@ -2,7 +2,7 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria accepted (DEC-0044)
-version: 1.4.0
+version: 1.4.1
 date: 2026-12-19
 decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
@@ -73,7 +73,7 @@ Classifications describe **observed performance in one interaction**. They don't
 - **Opportunity types** are Core, Conditional and Optional. A conditional opportunity that never came up is never penalized (DEC-0033 §5).
 - **Sufficiency:**
   - The absence of positive evidence isn't a shortfall. An observable omission, backed by sufficiently complete evidence, is (DEC-0038 §3).
-  - Accessing a resource isn't the same as applying it.
+  - Accessing a resource isn't the same as applying it. Purposeful selection and access, shown by context and sequence, can show RES-02 on its own; RES-03 needs application (DEC-0045).
   - Learners aren't required to narrate their reasoning.
   - Intent isn't inferred when the evidence can't tell intents apart (DEC-0036).
 - **Avoid multiplying penalties (DEC-0038 §3, DEC-0039).** Distinguish the *originating* shortfall, its *downstream consequences*, and any *further shortfalls the evidence independently supports*. **Accountability follows the required outcome; attribution to a behavior follows the evidence.**

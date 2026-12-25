@@ -6,7 +6,7 @@ date: 2026-12-15
 prepared_by: Claude
 owners: Project owner, GPT (scenario, learner experience, assessment, coaching)
 decisions: [DEC-0004, DEC-0011, DEC-0018, DEC-0026, DEC-0027, DEC-0028, DEC-0029, DEC-0030, DEC-0031]
-pinned_kb: see E-dependency-check.md, "Walkthrough baseline" (no KB release tag exists yet, OQ-054)
+pinned_kb: historical runs, see E-dependency-check.md "Walkthrough baseline"; future attempts, P01-KB-2 (releases/P01-KB-2/, DEC-0045)
 ---
 
 # P01 — Preparation package
@@ -42,6 +42,7 @@ This package is for designers only. It is **not** an approved production scenari
 - PRO-009
 - SVC-004
 - SVC-006
+- SVC-007
 - the relevant POL and ORG documents
 
 None of them contains scenario-specific answers.

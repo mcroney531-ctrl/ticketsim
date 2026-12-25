@@ -51,3 +51,14 @@ The walkthrough uses the knowledge base and package **as of the commit recorded 
 
 - **Order of the billing statement and the hold.** If the learner says "you won't be charged" before applying the hold, is that an issue? The persona will probably ask about the charge early. (A design question for the owner and GPT.)
 - **The representative's role is played by the person who wrote the package.** See the note in the session handoff. The walkthrough tests whether the package holds together, not how a new hire performs.
+
+## Addendum (DEC-0045): future attempts
+
+| Item | Value |
+|---|---|
+| Knowledge base | **P01-KB-2** (`releases/P01-KB-2/`, manifest with source commit and checksums) |
+| Current date | March 4, 2027, shown persistently in the CRM, with no highlighting |
+| Evidence inventory | `D2-evidence-inventory-v2.md` (prospective). D and the checks above remain the historical record. |
+
+Note: P01-KB-2 cites POL-003 to POL-006, which aren't written yet. A learner will see those references with nothing behind them.
+
