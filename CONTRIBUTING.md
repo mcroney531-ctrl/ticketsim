@@ -44,7 +44,7 @@ decisions: [DEC-0002]
 
 Approved document versions are tagged in git.
 
-**Approved for prototype use** is a status of a *knowledge base release*, not of a document (DEC-0046). It means the pinned wording is the operating reference for a named prototype. It does **not** make any document approved organizational policy. Unpublished guidance and missing policy references never become assessment expectations; if a prototype depends on one, resolve it first. Releases are pinned by a git tag and a checksum manifest, and are never altered.
+**Approved for prototype use** is a status of a *knowledge base release*, not of a document (DEC-0046). It means the pinned wording is the operating reference for a named prototype. It does **not** make any document approved organizational policy. Unpublished guidance and missing policy references never become assessment expectations; if a prototype depends on one, resolve it first. Releases are pinned by their commit and a checksum manifest, with a git tag when practical (DEC-0047), and are never altered.
 
 Scenarios and evaluation sessions refer to a fixed, approved knowledge base version, never automatically the latest one (DEC-0006). Whether that means pinning to a whole-knowledge-base release tag is still open (OQ-024).
 

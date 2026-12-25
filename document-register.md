@@ -29,7 +29,7 @@ This register lists every organizational document, both existing and planned. "P
 
 | ID | Title | Status | Prototype |
 |---|---|---|---|
-| POL-001 | Membership Agreements & Renewals | proposed v0.3.1 (rules approved) | ✓ |
+| POL-001 | Membership Agreements & Renewals | proposed v0.4.0 (rules approved) | ✓ |
 | POL-002 | Payments & Financial Commitments | proposed v0.2.0 (rules approved) | ✓ |
 | POL-003 | Membership Modifications & Cancellations | planned | |
 | POL-004 | Ticket Exchanges & Transfers | planned | |

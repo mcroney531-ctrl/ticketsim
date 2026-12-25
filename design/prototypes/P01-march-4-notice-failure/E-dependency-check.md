@@ -62,3 +62,4 @@ The walkthrough uses the knowledge base and package **as of the commit recorded 
 
 Note: P01-KB-2 cites POL-003 to POL-006, which aren't written yet. A learner will see those references with nothing behind them.
 
+**Update (DEC-0047):** future attempts use **P01-KB-3** (`releases/P01-KB-3/`). It differs from P01-KB-2 only in POL-001, which now clarifies requests to "cancel".

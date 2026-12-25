@@ -4,6 +4,7 @@ title: P01-KB-2 approved for prototype use (not organizational policy); J-A and 
 status: accepted
 date: 2026-12-25
 decided_by: Project owner
+amended_by: [DEC-0047 (tag deferred; P01-KB-3 replaces P01-KB-2 for future attempts)]
 category: release status; assessment framework; versioning
 resolves: [OQ-080, OQ-081]
 amends: [DEC-0045 (scope note)]

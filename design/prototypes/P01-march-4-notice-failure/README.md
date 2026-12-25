@@ -6,7 +6,7 @@ date: 2026-12-15
 prepared_by: Claude
 owners: Project owner, GPT (scenario, learner experience, assessment, coaching)
 decisions: [DEC-0004, DEC-0011, DEC-0018, DEC-0026, DEC-0027, DEC-0028, DEC-0029, DEC-0030, DEC-0031]
-pinned_kb: historical runs, see E-dependency-check.md "Walkthrough baseline"; future attempts, P01-KB-2 (releases/P01-KB-2/, DEC-0045)
+pinned_kb: historical runs, see E-dependency-check.md "Walkthrough baseline"; future attempts, P01-KB-3 (releases/P01-KB-3/, DEC-0047)
 ---
 
 # P01 — Preparation package

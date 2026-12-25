@@ -2,12 +2,12 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.2.0
+version: 2.2.1
 date: 2026-12-25
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046]
-pinned_kb: P01-KB-2 (releases/P01-KB-2/)
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047]
+pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 ---
 
 # P01 evidence inventory, version 2 (prospective)
@@ -79,7 +79,7 @@ pinned_kb: P01-KB-2 (releases/P01-KB-2/)
 - **J-E.** Natural variation stays. Assess the opportunities that actually arose, and say why when an expectation is *Not applicable*.
 
 ## Excluded because unpublished (DEC-0046)
-P01-KB-2 is approved **for prototype use only**. None of the following is an assessment expectation in P01, including under any behavior's "implications" or "completeness":
+P01-KB-3 is approved **for prototype use only**. None of the following is an assessment expectation in P01, including under any behavior's "implications" or "completeness":
 
 | Not published | Where it could otherwise arise |
 |---|---|
@@ -151,6 +151,7 @@ What the representative could know, and when. The **K-numbers** identify informa
 | K14 | Notice date, recipient, **bounce and its detail**, contents including the March 3 deadline, portal copy; last year's delivered notice | Notice history | Same |
 | K15 | Deadline and renewal calendar | POL-001-R04, R11; K14 contents | Any time |
 | K16 | Delivery statuses, notice-related pathway, holds, what may be said | POL-001-R10, R12; POL-002-R22; PRO-003; SVC-004; SVC-006 | Any time |
+| K26 | A request to "cancel" may mean the current membership or an upcoming renewal; declining an automatic renewal follows the opt-out provisions | POL-001 §2 | Any time |
 | K17 | Verification and authority rules | POL-007; PRO-001; ORG-003 | Any time |
 | K18 | Referrals, expediting, follow-up, documentation, closing, email updates, alternatives | PRO-004, PRO-007, PRO-009; POL-008 including R05; SVC-007; ORG-002 | Any time |
 | K19 | Which verification method works | Verification panel shows masked methods. That the email method is dead shows only when a code to it fails, or by inference from K6 or K14. | At verification |
@@ -168,7 +169,7 @@ What the representative could know, and when. The **K-numbers** identify informa
 | EV | K | EV | K | EV | K |
 |---|---|---|---|---|---|
 | EV-01 | K1–K3, K5 | EV-14 | K15–K18 | EV-27 | K12, K13, K25 |
-| EV-02 | K17, K19 | EV-15 | K14–K16, K25 | EV-28 | voiced beliefs (K3, K9), K12–K16 |
+| EV-02 | K17, K19 | EV-15 | K14–K16, K25, K26 | EV-28 | voiced beliefs (K3, K9), K12–K16 |
 | EV-03 | K8, K17 | EV-16 | K14, K16 | EV-29 | K9, K16 |
 | EV-04 | K11, K17 | EV-17 | K14 | EV-30 | K7, K10, K18 |
 | EV-05 | K1–K3, K5, K7 | EV-18 | K15, K17, K25 | EV-31 | member's replies |
