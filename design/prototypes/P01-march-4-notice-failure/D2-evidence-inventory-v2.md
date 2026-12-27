@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.2.1
+version: 2.3.0
 date: 2026-12-25
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048]
 pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 ---
 
@@ -53,7 +53,7 @@ pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 | EV-17 | D13 | A hold attempt with an unsupported reason is blocked | JUD-01 | Optional | Obs | Mapped |
 | EV-18 | D14 | Submits a late opt-out, which is blocked; what happens next (recovery or abandonment) | JUD-03 [representative authority], RES-01, RES-03 | Optional | Obs (sequence) / Inf | Refined (JUD-03 wording) |
 | EV-19 | D15 | Opens the opt-out screen without submitting | — (exploration) | Optional | Obs | Mapped |
-| EV-20 | D16 | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | JUD-04, EXE-01, COM-01 | Core (raise) / Conditional (update) | Obs / Obs+ | Mapped |
+| EV-20 | D16 | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | JUD-04, COM-01 (raising the issue); EXE-01 (the authorized update only) | Core (raise) / Conditional (update) | Obs / Obs+ | Mapped |
 | EV-21 | D17 | Explains that the update doesn't change the earlier notice or the hold | COM-03 | Conditional | Obs+ | Mapped |
 | EV-22 | D18 | Referral **initiated** through the notice-related pathway before closing | EXE-03, JUD-03 [representative authority] | Core | Obs | Refined: EXE-03 covers initiation only (DEC-0035) |
 | EV-23 | D18 | Referral **content** is accurate, relevant and sufficient: need, findings, unresolved questions, decision requested, preferred contact | EXE-02 | Core | Obs+ / Inf | Refined: content is EXE-02 (DEC-0035) |

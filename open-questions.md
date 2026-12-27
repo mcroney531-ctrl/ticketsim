@@ -73,12 +73,12 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-12 — P01 Layer 3
-*`briefs/P01-layer3-framing.md` holds the detail*
+*`design/reviews/P01-layer3-consistency-review.md` §4 holds the detail*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-078 | Design | P01 Layer 3 judgment calls J-1 to J-20 (J-A to J-E resolved by DEC-0045) | P01 criteria | Owner + GPT |
-| OQ-079 | Concern | P01 inconsistencies F-4 (preferred contact method) and F-5 (EV-20 and EXE-01). F-1, F-2, F-3, F-6 and F-7 resolved by DEC-0045. | P01 criteria | Owner |
+| OQ-083 | Concern | P01 Layer 3 classification gaps and overlaps: I-1 (COM-02 delay), I-2 (DIS-03), I-3 (RC-01 wording), I-5 (which commitment), I-6 (EXE-02 two records), I-7 (caller authorization) | Layer 3 acceptance | Owner + GPT |
+| OQ-084 | Design | P01 Layer 3 evidence and traceability: I-4 (hold confirmation), I-8 (D2 mapping), I-9 (supervisor-review reason), I-10 (recovery wording) | Layer 3 acceptance | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -154,3 +154,5 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-080 | Are J-A and J-B universal? | DEC-0046: yes |
 | OQ-081 | Draft wording and unwritten references in P01-KB-2 | DEC-0046: prototype use only, with the safeguard |
 | OQ-082 | "Cancel" vs. opt-out | DEC-0047: clarification added to POL-001 §2; released in P01-KB-3 |
+| OQ-078 | P01 judgment calls J-1 to J-20 | DEC-0048 (J-8 residual is in OQ-083) |
+| OQ-079 | P01 inconsistencies F-4, F-5 | DEC-0048 |

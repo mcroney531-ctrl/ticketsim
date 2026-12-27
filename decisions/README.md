@@ -51,3 +51,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0045](DEC-0045-p01-layer3-foundations.md) | P01 Layer 3 foundations: CRM date, pinned release, J-A to J-E | Accepted | 2026-12-25 |
 | [DEC-0046](DEC-0046-prototype-use-status-and-framework-promotion.md) | P01-KB-2 approved for prototype use only; J-A and J-B universal; release tag | Accepted | 2026-12-25 |
 | [DEC-0047](DEC-0047-cancel-vs-opt-out-clarification.md) | "Cancel" clarification in POL-001; release P01-KB-3 | Accepted | 2026-12-25 |
+| [DEC-0048](DEC-0048-p01-layer3-criteria.md) | P01 Layer 3 behavior criteria approved (documentation pending review) | Accepted | 2026-12-27 |
