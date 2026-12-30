@@ -4,7 +4,7 @@ title: P01 Layer 3 — consistency and reconciliation review
 status: for independent review
 date: 2026-12-27
 prepared_by: Claude
-subject: design/prototypes/P01-march-4-notice-failure/L3-assessment-criteria.md v1.0.0
+subject: design/prototypes/P01-march-4-notice-failure/L3-assessment-criteria.md v1.1.0 (§1–§4 record the review of v1.0.0)
 ---
 
 # P01 Layer 3 consistency review
@@ -61,9 +61,7 @@ The guidance check was by topic, not a sentence-by-sentence audit of every expec
 | EXE-01 and RC-03 boundaries | **No overlap found.** EXE-01 is making the hold active; RC-03 is telling Jordan what happens next. A related evidence question is I-4. |
 | JUD-02 without consent | **Consistent** with DEC-0026 §3 and DEC-0043 §5. If alternatives never arise, or Jordan declines, it is *Not applicable*, even if Jordan mentioned wanting to see some games. |
 
-## 4. Flagged for owner and GPT (not resolved)
-
-No wording was changed for any of these.
+## 4. Findings on v1.0.0 (all resolved by DEC-0049)
 
 | # | Finding | Why it matters | Possible direction (for decision) |
 |---|---|---|---|
@@ -77,3 +75,44 @@ No wording was changed for any of these.
 | **I-8** | **D2 mapping differs from the approved wording.** DIS-01 covers "when and how learned" and the email (EV-06), and DIS-02 covers facts from the conversation (EV-05). D2 doesn't list DIS-01 on EV-06 or DIS-02 on EV-05. | Traceability | Add them to D2. |
 | **I-9** | **COM-04's supervisor-review reason** is "falls after the opt-out deadline". On the notice-related pathway, the review is also about the failed notice. A representative giving only the deadline reason could suggest the standard pathway. | Accuracy of the explanation | Read the supervisor-review row together with the notice-delivery and hold rows. |
 | **I-10** | **Some D2 items have no specific Layer 3 wording:** EV-17 (blocked hold attempt), EV-18's recovery, and EV-28 (correcting beliefs). They rest on D2 and the universal rules. | Recovery has no P01-specific guidance. | Confirm that's intended. |
+
+## 5. Final reconciliation (v1.1.0, DEC-0049)
+
+### Resolution of I-1 to I-10
+| Finding | How it was applied |
+|---|---|
+| I-1 | Addition to COM-02 |
+| I-2 | DIS-03's three criteria **replaced**; addition on volunteered information |
+| I-3 | RC-01 *Missed opportunity* **replaced**; addition on the recap distinction |
+| I-4 | Addition to EXE-01; note on D2 EV-16 |
+| I-5 | Additions to DIS-01, DIS-02, COM-01 |
+| I-6 | Addition to EXE-02; note on D2 EV-23 |
+| I-7 | Addition to JUD-03; portfolio consideration PC-6 |
+| I-8 | D2: DIS-02 added to EV-05, DIS-01 (only where asked) to EV-06 |
+| I-9 | Addition to COM-04; POL-001-R08 added to its guidance |
+| I-10 | New "Recovery in P01" section; D2 recovery note |
+
+### Verification
+| Check | Result |
+|---|---|
+| Behaviors | 22 of 22 under canonical titles |
+| Sections against the archived packet, outside marked changes | 20 identical; DIS-03 and RC-01 differ only in 4 lines marked **[Approved replacement]** |
+| Classification entries | 66: 62 unchanged and 4 approved replacements |
+| Additions | 10 behaviors, each marked, plus the recovery section |
+| D2 mapping against traceability | No mismatches across 37 items |
+| Published guidance for the new wording | Deadline review (POL-001-R08), notice pathway and no automatic enforcement (POL-001 §3, R10), current season unaffected (SVC-004): published in P01-KB-3 |
+| Layers 1 and 2, historical D, releases, archived packet | Unchanged |
+
+### Applicability conditions
+The universal rules apply. Conditions stated in the wording are unchanged (JUD-02's *Not applicable*, COM-01 *Clarifies*, RC-05 interruptions). DEC-0049 adds one: referral documentation that is unavailable because of an originating shortfall is *Insufficient evidence* (EXE-02).
+
+## 6. Remaining findings for owner and GPT (not resolved)
+
+| # | Finding |
+|---|---|
+| **N-1** | EXE-01: "proceeding as though a failed action succeeded is a meaningful shortfall" doesn't name the classification (*Partial* or *Missed*), or whether the statement to Jordan is also a COM-03 finding. |
+| **N-2** | EXE-01: when execution is established but recognition isn't, "retain the positive evidence and record the limitation" doesn't name the classification. Layer 2's *Demonstrated* includes confirming success where appropriate. |
+| **N-3** | EXE-02 combinations not covered: both records usable but each with consequential deficiencies; a sufficient note with a referral missing **despite opportunity** (*Partial* or *Missed*); and the consolidated result when the note is sufficient and the referral is *Insufficient evidence*. |
+| **N-4** | DIS-03: circumstances established but **not incorporated**. *Demonstrated* requires incorporation; *Partial* speaks of circumstances being *overlooked*. |
+| **N-5** | RC-01: the approved illustrative recap doesn't include the current-season distinction now described. The distinction also assumes an active hold; where there is none, the recap has to state the actual status (universal accuracy rule). |
+

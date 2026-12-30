@@ -26,3 +26,4 @@ This file collects the portfolio-level considerations the owner has approved, so
 | PC-3 | What sets P02 apart should come from complexity, ambiguity and the level of instructional support (guided, independent, transfer). It must **never** come from hiding or obscuring knowledge base content. | DEC-0033 §10 |
 | PC-4 | Hold off on expanding further policy until P02's instructional purpose is defined. | DEC-0032 |
 | PC-5 | P01 is not changed to improve coverage. | DEC-0037 |
+| PC-6 | Give stronger **caller-authorization** opportunities (JUD-03), for example a caller who isn't the account holder. P01 covers this aspect only weakly. | DEC-0049 |

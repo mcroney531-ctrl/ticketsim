@@ -1,13 +1,13 @@
 ---
 id: P01-L3
 title: P01 scenario-specific assessment criteria (assessment layer 3)
-status: documented; contextualizations approved by owner in the working session (DEC-0048); documentation pending independent review and owner acceptance
-version: 1.0.0
-date: 2026-12-27
+status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049; documentation pending independent review and owner acceptance
+version: 1.1.0
+date: 2026-12-30
 prepared_by: Claude (documentation and reconciliation only)
 pinned_kb: P01-KB-3 (releases/P01-KB-3/), approved for prototype use only (DEC-0046, DEC-0047)
 source: design/reviews/sources/TicketSim-P01-Layer-3-Working-Session.md
-decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048]
+decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049]
 ---
 
 # P01 assessment criteria (Layer 3)
@@ -17,10 +17,25 @@ decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048]
 These criteria put the approved classifications (`design/assessment-framework.md`) and behavior criteria (`design/behavior-criteria.md`) into context for P01. They don't change either. They apply only to **future** P01 attempts.
 
 **How to read each behavior**
-- The text under each heading is the **approved working-session wording, unchanged**. "I'd" and "we" are the owner and GPT speaking. Example utterances and suggested questions are not scripts.
+- The text under each heading is the **approved working-session wording**, except where marked **[Approved replacement, DEC-0049]**. Paragraphs marked **[Approved addition, DEC-0049]** were approved after the session. The archived packet keeps the original wording.
+- In the working-session text, "I'd" and "we" are the owner and GPT speaking. Example utterances and suggested questions are not scripts.
 - The block marked **Traceability** is Claude's designer annotation, not approved wording. **EV** and **K** numbers come from `D2-evidence-inventory-v2.md` (§1 and §5). Guidance references are to P01-KB-3. Evidence codes are in `design/evidence-vocabulary.md`.
 
 **Universal rules that apply throughout** (not restated per behavior): the five classifications; *Not applicable* and *Insufficient evidence* with a stated reason and, where known, the originating shortfall; attribution to the earliest shortfall the evidence supports; no multiplied penalties; reasonably available information only; system state alone is not skill; task fulfillment recorded separately (TF-01 to TF-07 in D2); errors and recovery; no expectation on unpublished guidance. **Critical errors, scoring and coaching are not part of this document.**
+
+---
+
+## Recovery in P01
+
+**[Approved addition, DEC-0049]** The universal recovery framework applies (`design/assessment-framework.md` §7). For each case, retain the original error where established, the assistance or feedback (source, specificity, what the learner did independently afterwards), the corrective behavior and the resulting outcome.
+
+| Case | D2 | Behaviors it may inform |
+|---|---|---|
+| An unsupported hold reason is blocked | EV-17 | JUD-01 |
+| A late opt-out transaction is blocked | EV-18 | JUD-03, RES-01, RES-03 |
+| An observable member misunderstanding needs clarification | EV-28 | COM-01, COM-04; RC-02 near the close |
+
+A member's misunderstanding does not by itself establish a prior representative error.
 
 ---
 
@@ -48,6 +63,8 @@ For P01:
 We should not require the representative to question Jordan about facts already established reliably through the CRM.
 
 The skill is recognizing what still needs to be learned and asking accordingly.
+
+**[Approved addition, DEC-0049]** Failing to establish which commitment the member means is a DIS-01 finding. A single omission does not automatically produce findings elsewhere as well.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
@@ -79,6 +96,8 @@ Opening a CRM record alone doesn't establish factual understanding. Subsequent e
 
 Formal identity verification remains assessed separately under Judgment and Execution.
 
+**[Approved addition, DEC-0049]** Failing to reconcile the member's account with the notice records is a DIS-02 finding. A single omission does not automatically produce findings elsewhere as well.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-05, EV-06, EV-09, EV-12, EV-13
@@ -101,13 +120,15 @@ There are three relevant layers:
 
 The underlying circumstances matter because they inform the supervisor's review and help the representative respond appropriately.
 
-- **Demonstrated:** Establishes the relevant underlying need and incorporates it into the response.
-- **Partially demonstrated:** Recognizes the immediate concern but overlooks consequential underlying circumstances.
-- **Missed opportunity:** Proceeds without establishing the relevant underlying need despite a meaningful opportunity.
+- **Demonstrated:** Establishes the underlying circumstances and incorporates them into the response. **[Approved replacement, DEC-0049]**
+- **Partially demonstrated:** Establishes the immediate concern and requested outcome but overlooks consequential underlying circumstances. **[Approved replacement, DEC-0049]**
+- **Missed opportunity:** Fails to establish what the member is actually trying to accomplish despite a meaningful opportunity. **[Approved replacement, DEC-0049]**
 
 The representative does not need to uncover every personal detail or explore alternative membership products.
 
 And they shouldn't delay an appropriate protective action, such as applying the hold, merely to finish Discovery. The goal is informed handling, not rigid sequencing.
+
+**[Approved addition, DEC-0049]** Volunteered information can demonstrate DIS-03 when appropriately recognized and applied. Additional questioning is not mandatory. Jordan's underlying reason for opting out is distinct from the email circumstances explaining the failed notice; both may emerge through the same question or volunteered information.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
@@ -277,6 +298,8 @@ And promising that a supervisor will approve the request belongs under COM-03 un
 
 Preserve findings for each aspect rather than allowing successful verification to conceal a separate authority issue.
 
+**[Approved addition, DEC-0049]** For caller authorization, observable evidence may include purposeful review of account-holder status, explanation of authorization requirements, or applying account-role information to the requested action. Do not require artificial confirmation actions or narration. Automatic system permission alone is insufficient evidence of Judgment. Coverage of this aspect in P01 is accepted as limited.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-02, EV-03, EV-04, EV-18, EV-22, EV-29
@@ -338,6 +361,8 @@ We should assess the purpose of the question, not count repetitions or acknowled
 
 If no meaningful ambiguity arises, the Clarifies aspect may be Not applicable while Responds remains assessable.
 
+**[Approved addition, DEC-0049]** Disregarding a clearly stated commitment is a COM-01 finding. Failing to establish which commitment the member means is DIS-01; failing to reconcile the member's account with the notice records is DIS-02. Shared evidence may support distinct behaviors, but a single omission does not automatically produce several negative findings.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core (Responds); Conditional (Clarifies)
 > - **D2 evidence:** EV-07, EV-08, EV-20, EV-28
@@ -363,6 +388,8 @@ For example:
 That's sufficient. We don't need elaborate empathy statements or repeated apologies.
 
 The representative doesn't need to agree that the organization made an error before investigating. Acknowledging someone's concern and accepting their account as established fact are different things.
+
+**[Approved addition, DEC-0049]** Acknowledgment before substantive investigation is the expected workplace behavior. A brief, immaterial delay does not preclude Demonstrated. Meaningful delays or inadequate acknowledgment warrant Partially demonstrated; ignoring, dismissing or minimizing the concern warrants Missed opportunity. No explicit negative reaction from the member is needed to establish meaningful friction.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
@@ -422,11 +449,13 @@ If Jordan asks why the representative cannot cancel the membership immediately, 
 
 We're evaluating **whether the explanation is useful and sufficient for the context**, not how much information the representative provides.
 
+**[Approved addition, DEC-0049]** The explanation distinguishes why supervisor approval is required after the deadline from why failed notice delivery qualifies the request for notice-related review and a billing hold. Assess sufficiency in context, not adherence to a script. Statements about the hold must reflect its actual status.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-03, EV-25, EV-28, EV-37
 > - **Information:** K14–K16
-> - **Published guidance:** SVC-004; POL-001-R10; POL-007-R05
+> - **Published guidance:** SVC-004; POL-001-R08, R10; POL-007-R05
 > - **Evidence sources:** T
 > - **Limit on conclusions:** Judged from what was said, not from what Jordan understood.
 
@@ -453,6 +482,8 @@ I'd consider confirming that the hold took effect important because Jordan faces
 Also, resolve F-5: **raising the outdated email is not Execution.** The actual authorized update is.
 
 Submitting the supervisor referral belongs under EXE-03, and its content belongs under EXE-02. We shouldn't assess the same transaction three times.
+
+**[Approved addition, DEC-0049]** Completing an action is distinct from recognizing its successful outcome. Accurate subsequent communication, documentation or action can establish recognition; no separate confirmation click, refresh or verbal announcement is required. If execution is established but recognition of the confirmation cannot be, retain the positive execution evidence and record the limitation. Proceeding as though a failed action succeeded is a meaningful shortfall.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
@@ -484,6 +515,14 @@ The interaction note should cover the seven published documentation elements, bu
 I'd use the test from PRO-007: **Could another representative pick up the account tomorrow without Jordan having to explain everything again?**
 
 Documentation quality matters more than length, formatting or duplicating information. Sensitive verification or payment information must never be recorded.
+
+**[Approved addition, DEC-0049]** Assess the supervisor referral and the interaction note individually, then consolidate into one EXE-02 finding:
+- Both records sufficient: Demonstrated.
+- One effective record with consequential deficiencies in the other: Partially demonstrated.
+- Required documentation entirely absent or materially unreliable despite opportunity: Missed opportunity.
+- Referral documentation unavailable because of an originating shortfall: assess the interaction note independently and record insufficient evidence for the affected referral documentation.
+
+Preserve record-specific findings for coaching. Do not automatically duplicate missing-referral penalties across EXE-02 and EXE-03.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
@@ -540,7 +579,7 @@ The representative should establish:
 |---|---|
 | Demonstrated | Accurately establishes what has been accomplished and what remains unresolved. |
 | Partially demonstrated | Provides a generally accurate summary but omits a consequential outcome or unresolved matter. |
-| Missed opportunity | Leaves Jordan without a clear understanding of the current status or materially misrepresents it. |
+| Missed opportunity | Fails to clearly communicate the current status or materially misrepresents it. **[Approved replacement, DEC-0049]** |
 
 For example:
 
@@ -550,11 +589,13 @@ If the representative already communicated all of that clearly, we don't require
 
 RC-01 establishes **where things stand**. RC-03 establishes **what happens next**.
 
+**[Approved addition, DEC-0049]** The recap distinguishes the current-season membership and payments, which remain unaffected, from the upcoming renewal payment, which is temporarily held. It also establishes the referral status and that the opt-out decision remains pending. Previously communicated information need not be repeated mechanically.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-34
-> - **Information:** The call so far
-> - **Published guidance:** POL-008-R05; SVC-007
+> - **Information:** The call so far; K12, K13
+> - **Published guidance:** POL-008-R05; SVC-007; SVC-004
 > - **Evidence sources:** T
 > - **Limit on conclusions:** An earlier clear explanation can satisfy it.
 

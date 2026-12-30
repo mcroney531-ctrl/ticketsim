@@ -73,12 +73,11 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-12 — P01 Layer 3
-*`design/reviews/P01-layer3-consistency-review.md` §4 holds the detail*
+*`design/reviews/P01-layer3-consistency-review.md` §6*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-083 | Concern | P01 Layer 3 classification gaps and overlaps: I-1 (COM-02 delay), I-2 (DIS-03), I-3 (RC-01 wording), I-5 (which commitment), I-6 (EXE-02 two records), I-7 (caller authorization) | Layer 3 acceptance | Owner + GPT |
-| OQ-084 | Design | P01 Layer 3 evidence and traceability: I-4 (hold confirmation), I-8 (D2 mapping), I-9 (supervisor-review reason), I-10 (recovery wording) | Layer 3 acceptance | Owner + GPT |
+| OQ-085 | Concern | Remaining Layer 3 findings N-1 to N-5: EXE-01 classifications, EXE-02 record combinations, DIS-03 not incorporated, RC-01 example | Layer 3 acceptance | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -156,3 +155,5 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-082 | "Cancel" vs. opt-out | DEC-0047: clarification added to POL-001 §2; released in P01-KB-3 |
 | OQ-078 | P01 judgment calls J-1 to J-20 | DEC-0048 (J-8 residual is in OQ-083) |
 | OQ-079 | P01 inconsistencies F-4, F-5 | DEC-0048 |
+| OQ-083 | Layer 3 classification findings | DEC-0049 |
+| OQ-084 | Layer 3 evidence and traceability findings | DEC-0049 |

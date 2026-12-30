@@ -6,6 +6,7 @@ date: 2026-12-27
 decided_by: Project owner (with GPT), per the P01 Layer 3 working-session record
 category: assessment criteria (scenario layer)
 resolves: [J-1 to J-20, F-4, F-5]
+amended_by: [DEC-0049 (DIS-03 criteria, RC-01 Missed wording, I-1 to I-10)]
 affects: [P01-L3, P01-D2]
 ---
 
