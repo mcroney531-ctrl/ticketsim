@@ -1,7 +1,7 @@
 ---
 id: BRIEF-REV-P01-L3
 title: Independent review brief — P01 Layer 3 criteria
-status: clarified (DEC-0050); for final independent review (GPT) and owner approval
+status: closed — Layer 3 accepted (DEC-0051)
 date: 2026-12-31
 prepared_by: Claude
 ---
@@ -20,11 +20,5 @@ prepared_by: Claude
 | `decisions/DEC-0050-p01-layer3-final-clarifications.md` | **New** |
 | `design/scenario-portfolio.md` | PC-6 (caller authorization) |
 
-## Proposed acceptance criteria
-1. Outside the marked replacements and additions, each behavior section matches the archived packet.
-2. The marked changes match DEC-0049 and DEC-0050.
-3. No expectation relies on unpublished guidance, hidden knowledge or artificial actions.
-4. M-1 and M-2 are each resolved, deferred or accepted.
-
-## Open
-M-1 and M-2 (OQ-086). Critical errors, scoring and coaching have not been started.
+## Outcome
+GPT verified `c8dcba3`. The owner resolved M-1 and M-2 and accepted Layer 3 (DEC-0051). Nothing is open for Layer 3.

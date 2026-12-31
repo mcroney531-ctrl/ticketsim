@@ -1,7 +1,7 @@
 ---
 id: DEC-0049
 title: P01 Layer 3 final reconciliation (I-1 to I-10)
-status: accepted (resolutions); documentation pending GPT review and owner approval
+status: accepted (resolutions); documentation accepted (DEC-0051)
 date: 2026-12-30
 decided_by: Project owner (with GPT), reviewing 31ade6b
 category: assessment criteria (scenario layer)

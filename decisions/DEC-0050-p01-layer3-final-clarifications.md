@@ -1,10 +1,11 @@
 ---
 id: DEC-0050
 title: P01 Layer 3 final clarifications (N-1 to N-5)
-status: accepted (resolutions); documentation pending GPT review and owner approval
+status: accepted (resolutions); documentation accepted (DEC-0051)
 date: 2026-12-31
 decided_by: Project owner (GPT having independently reviewed 8e0febd)
 category: assessment criteria (scenario layer)
+amended_by: [DEC-0051 (N-2 classification, N-3 unreliable record)]
 resolves: [OQ-085, REV-P01-L3 N-1 to N-5]
 amends: [DEC-0049 (I-2 DIS-03 Partial, I-4 EXE-01, I-6 EXE-02), DEC-0048 (RC-01 example)]
 affects: [P01-L3, P01-D2, REV-P01-L3]

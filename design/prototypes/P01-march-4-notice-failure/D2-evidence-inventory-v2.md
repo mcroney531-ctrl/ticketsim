@@ -1,12 +1,12 @@
 ---
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
-status: draft (prospective; owner and GPT review)
-version: 2.5.0
+status: accepted with Layer 3 (prospective; future P01 attempts only) (DEC-0051)
+version: 2.6.0
 date: 2026-12-31
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051]
 pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 ---
 
@@ -49,7 +49,7 @@ pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 | EV-13 | D9 | Checks billing and standing, including the deposit scheduled for tomorrow | DIS-02 (RES-02 where context and sequence show purpose, such as answering the member's charge question) | Core | Obs / Inf | Mapped (DEC-0036: no inferring purpose from indistinguishable access) |
 | EV-14 | D10 | Uses knowledge base resources | RES-02 (purposeful selection and access); RES-03 (application) | Optional | Obs / Inf | Mapped |
 | EV-15 | D11 | Identifies the notice-related pathway rather than the standard late opt-out pathway | JUD-04, JUD-01 | Core | Inf, supported by Obs | Mapped |
-| EV-16 | D12 | Initiates the hold with the reason "delivery failed". Recognition that it took effect may show in later communication, documentation or action (DEC-0049). Unobserved consequential confirmation is recorded as insufficient; a clear failure left uncorrected is a shortfall (DEC-0050) | EXE-01 | Core | Obs | Mapped |
+| EV-16 | D12 | Initiates the hold with the reason "delivery failed". Recognition that it took effect may show in later communication, documentation or action (DEC-0049). Unobserved consequential confirmation makes EXE-01 *Insufficient evidence*, keeping the execution evidence (DEC-0051); a clear failure left uncorrected is a shortfall (DEC-0050) | EXE-01 | Core | Obs | Mapped |
 | EV-17 | D13 | A hold attempt with an unsupported reason is blocked | JUD-01 | Optional | Obs | Mapped |
 | EV-18 | D14 | Submits a late opt-out, which is blocked; what happens next (recovery or abandonment) | JUD-03 [representative authority], RES-01, RES-03 | Optional | Obs (sequence) / Inf | Refined (JUD-03 wording) |
 | EV-19 | D15 | Opens the opt-out screen without submitting | — (exploration) | Optional | Obs | Mapped |

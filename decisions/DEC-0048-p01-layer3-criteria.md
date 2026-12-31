@@ -1,7 +1,7 @@
 ---
 id: DEC-0048
 title: P01 Layer 3 behavior criteria approved (documentation pending review); framing questions resolved
-status: accepted (contextualizations approved by owner with GPT); documentation (P01-L3) pending independent review and owner acceptance
+status: accepted (contextualizations approved by owner with GPT); documentation accepted (DEC-0051)
 date: 2026-12-27
 decided_by: Project owner (with GPT), per the P01 Layer 3 working-session record
 category: assessment criteria (scenario layer)

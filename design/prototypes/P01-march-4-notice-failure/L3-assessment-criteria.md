@@ -1,13 +1,13 @@
 ---
 id: P01-L3
 title: P01 scenario-specific assessment criteria (assessment layer 3)
-status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049 and DEC-0050; documentation pending independent review and owner acceptance
-version: 1.2.0
+status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049 to DEC-0051; accepted by owner after independent review (DEC-0051)
+version: 1.3.0
 date: 2026-12-31
 prepared_by: Claude (documentation and reconciliation only)
 pinned_kb: P01-KB-3 (releases/P01-KB-3/), approved for prototype use only (DEC-0046, DEC-0047)
 source: design/reviews/sources/TicketSim-P01-Layer-3-Working-Session.md
-decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050]
+decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051]
 ---
 
 # P01 assessment criteria (Layer 3)
@@ -494,14 +494,14 @@ Submitting the supervisor referral belongs under EXE-03, and its content belongs
 
 Assess a separate COM-03 shortfall only where evidence independently supports a failure to manage expectations. Otherwise, retain the misleading assurance as a consequence of the originating error.
 
-**[Approved addition, DEC-0050]** For unobserved confirmation: successful execution and recognition of success are distinct. Retain the positive execution evidence. Record Insufficient evidence for confirmation, and do not assign an unqualified Demonstrated classification where consequential confirmation remains unobservable. An observed misinterpretation is assessed as an actual shortfall, not an evidence limitation.
+**[Approved addition, DEC-0050, amended by DEC-0051]** For unobserved confirmation: successful execution and recognition of success are distinct. When consequential confirmation cannot be established, classify EXE-01 as Insufficient evidence while retaining the positive execution evidence. Do not introduce a qualified Demonstrated classification. An observed misinterpretation is assessed as an actual shortfall, not an evidence limitation.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-02, EV-16, EV-20
 > - **Information:** K6, K14, K17
 > - **Published guidance:** PRO-001; PRO-003; PRO-009
-> - **Evidence sources:** SYS-C, SYS-A, END
+> - **Evidence sources:** SYS-C, SYS-A, END; T and DOC as potential evidence that success was recognized
 > - **Limit on conclusions:** An unsupported hold reason is blocked, so a completed hold has a reason the system accepted.
 
 ### EXE-02 — Documents relevant information.
@@ -527,15 +527,17 @@ I'd use the test from PRO-007: **Could another representative pick up the accoun
 
 Documentation quality matters more than length, formatting or duplicating information. Sensitive verification or payment information must never be recorded.
 
-**[Approved addition, DEC-0049, amended by DEC-0050]** Assess the supervisor referral and the interaction note individually, then consolidate into one EXE-02 finding:
+**[Approved addition, DEC-0049, amended by DEC-0050 and DEC-0051]** Assess the supervisor referral and the interaction note individually, then consolidate into one EXE-02 finding:
 - Both records sufficient: Demonstrated.
 - Both usable but consequentially deficient: Partially demonstrated.
 - One effective record with consequential deficiencies in the other: Partially demonstrated.
-- One sufficient and the other missing despite opportunity: Partially demonstrated, or Missed opportunity if the omission materially undermines operational usefulness.
+- One sufficient and the other missing or materially unreliable despite opportunity: Partially demonstrated, or Missed opportunity if that materially undermines operational usefulness.
 - Sufficient note with referral documentation unavailable because of an originating shortfall: Demonstrated for the note; Insufficient evidence for complete EXE-02 performance.
 - Both required records absent or materially unreliable despite opportunity: Missed opportunity.
 
 Consolidate on operational usefulness and significance, not mechanical averaging or the weakest individual result. Preserve record-specific findings for coaching. Do not automatically duplicate missing-referral penalties across EXE-02 and EXE-03.
+
+**[Approved addition, DEC-0051]** Assess independently observable shortfalls even when another component has insufficient evidence. If the missing evidence prevents reliable consolidation, classify the overall behavior as Insufficient evidence while retaining the individual findings.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core

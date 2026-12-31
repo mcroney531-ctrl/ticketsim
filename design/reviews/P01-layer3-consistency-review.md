@@ -1,10 +1,10 @@
 ---
 id: REV-P01-L3
 title: P01 Layer 3 — consistency and reconciliation review
-status: for independent review
+status: closed (DEC-0051)
 date: 2026-12-27
 prepared_by: Claude
-subject: design/prototypes/P01-march-4-notice-failure/L3-assessment-criteria.md v1.2.0 (§1–§4 record v1.0.0, §5–§6 v1.1.0, §7 v1.2.0)
+subject: design/prototypes/P01-march-4-notice-failure/L3-assessment-criteria.md v1.3.0 (§1–§4 record v1.0.0, §5–§6 v1.1.0, §7 v1.2.0, §9 v1.3.0)
 ---
 
 # P01 Layer 3 consistency review
@@ -137,10 +137,21 @@ Only the five changes were reviewed. Earlier criteria weren't reopened.
 | D2 mapping against traceability | No mismatches, 37 items |
 | Layers 1 and 2, archived packet, historical D, P01-KB-3 | Unchanged |
 
-## 8. Open observations (not resolved)
+## 8. Observations on v1.2.0 (both resolved by DEC-0051)
 
 | # | Observation |
 |---|---|
 | **M-1** | N-2 says not to assign an "**unqualified** *Demonstrated*" when consequential confirmation is unobservable, but doesn't name the classification to record instead. Layer 1 has five classifications and no "qualified *Demonstrated*". Options: *Insufficient evidence* for EXE-01 with the execution evidence retained, or *Demonstrated* with a recorded evidence limitation. |
 | **M-2** | N-3 doesn't cover a **deficient note with an unavailable referral**. Also, a record that is *missing* can produce *Missed opportunity*, but one that is present and materially unreliable, beside a sufficient one, can only produce *Partial* (DEC-0049's case). |
+
+## 9. Closing check (v1.3.0, DEC-0051)
+
+| Change | Consistency with the framework |
+|---|---|
+| M-1: EXE-01 *Insufficient evidence* when consequential confirmation can't be established | Fits the Layer 1 definition (evidence can't reliably show whether the expectation was met) and Layer 2 EXE-01, whose *Demonstrated* includes confirming success where appropriate. No new classification. |
+| M-2: independent shortfalls retained; overall *Insufficient evidence* if consolidation isn't reliable | Fits DEC-0038 §8 (affected findings don't invalidate unrelated ones) and DEC-0045 (*Insufficient evidence* with a stated reason) |
+| M-2: materially unreliable record treated like a missing one | Extends DEC-0050 N-3; consolidation still rests on operational usefulness |
+| EXE-01 evidence sources include T and DOC | Matches DEC-0049 I-4 |
+
+No contradiction found. Further edge cases are deferred to evaluator testing.
 
