@@ -53,3 +53,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0047](DEC-0047-cancel-vs-opt-out-clarification.md) | "Cancel" clarification in POL-001; release P01-KB-3 | Accepted | 2026-12-25 |
 | [DEC-0048](DEC-0048-p01-layer3-criteria.md) | P01 Layer 3 behavior criteria approved (documentation pending review) | Accepted | 2026-12-27 |
 | [DEC-0049](DEC-0049-p01-layer3-reconciliation.md) | P01 Layer 3 final reconciliation (I-1 to I-10) | Accepted | 2026-12-30 |
+| [DEC-0050](DEC-0050-p01-layer3-final-clarifications.md) | P01 Layer 3 final clarifications (N-1 to N-5) | Accepted | 2026-12-31 |

@@ -4,7 +4,7 @@ title: P01 Layer 3 — consistency and reconciliation review
 status: for independent review
 date: 2026-12-27
 prepared_by: Claude
-subject: design/prototypes/P01-march-4-notice-failure/L3-assessment-criteria.md v1.1.0 (§1–§4 record the review of v1.0.0)
+subject: design/prototypes/P01-march-4-notice-failure/L3-assessment-criteria.md v1.2.0 (§1–§4 record v1.0.0, §5–§6 v1.1.0, §7 v1.2.0)
 ---
 
 # P01 Layer 3 consistency review
@@ -106,7 +106,7 @@ The guidance check was by topic, not a sentence-by-sentence audit of every expec
 ### Applicability conditions
 The universal rules apply. Conditions stated in the wording are unchanged (JUD-02's *Not applicable*, COM-01 *Clarifies*, RC-05 interruptions). DEC-0049 adds one: referral documentation that is unavailable because of an originating shortfall is *Insufficient evidence* (EXE-02).
 
-## 6. Remaining findings for owner and GPT (not resolved)
+## 6. Findings on v1.1.0 (all resolved by DEC-0050)
 
 | # | Finding |
 |---|---|
@@ -115,4 +115,32 @@ The universal rules apply. Conditions stated in the wording are unchanged (JUD-0
 | **N-3** | EXE-02 combinations not covered: both records usable but each with consequential deficiencies; a sufficient note with a referral missing **despite opportunity** (*Partial* or *Missed*); and the consolidated result when the note is sufficient and the referral is *Insufficient evidence*. |
 | **N-4** | DIS-03: circumstances established but **not incorporated**. *Demonstrated* requires incorporation; *Partial* speaks of circumstances being *overlooked*. |
 | **N-5** | RC-01: the approved illustrative recap doesn't include the current-season distinction now described. The distinction also assumes an active hold; where there is none, the recap has to state the actual status (universal accuracy rule). |
+
+## 7. Targeted reconciliation (v1.2.0, DEC-0050)
+
+Only the five changes were reviewed. Earlier criteria weren't reopened.
+
+| Finding | Applied as | Check against earlier decisions |
+|---|---|---|
+| N-1 | Addition to EXE-01 | Consistent with Layer 2 EXE-01 and with DEC-0039 (downstream consequences). The COM-03 premature-assurance wording still covers assurances given *before* an action. |
+| N-2 | Addition to EXE-01 | See **M-1** |
+| N-3 | EXE-02 list amended (DEC-0049's "one effective record" case retained) | Consistent with DEC-0037 and DEC-0045. See **M-2** |
+| N-4 | DIS-03 *Partial* extended; addition on referral application; D2 EV-23 now also lists DIS-03 | Consistent with DEC-0043 §5. One event informing two behaviors is allowed (DEC-0033 §2). |
+| N-5 | RC-01 example replaced | Matches the published SVC-004 statement that current-season membership and payments are unaffected |
+
+### Verification
+| Check | Result |
+|---|---|
+| Behaviors | 22 of 22 |
+| Sections against the archived packet, outside marked changes | 20 identical; 5 lines marked replaced (DIS-03: 3; RC-01: 2) |
+| Classification entries | 66 |
+| D2 mapping against traceability | No mismatches, 37 items |
+| Layers 1 and 2, archived packet, historical D, P01-KB-3 | Unchanged |
+
+## 8. Open observations (not resolved)
+
+| # | Observation |
+|---|---|
+| **M-1** | N-2 says not to assign an "**unqualified** *Demonstrated*" when consequential confirmation is unobservable, but doesn't name the classification to record instead. Layer 1 has five classifications and no "qualified *Demonstrated*". Options: *Insufficient evidence* for EXE-01 with the execution evidence retained, or *Demonstrated* with a recorded evidence limitation. |
+| **M-2** | N-3 doesn't cover a **deficient note with an unavailable referral**. Also, a record that is *missing* can produce *Missed opportunity*, but one that is present and materially unreliable, beside a sufficient one, can only produce *Partial* (DEC-0049's case). |
 

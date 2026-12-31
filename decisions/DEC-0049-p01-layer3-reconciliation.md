@@ -6,6 +6,7 @@ date: 2026-12-30
 decided_by: Project owner (with GPT), reviewing 31ade6b
 category: assessment criteria (scenario layer)
 resolves: [OQ-083, OQ-084, REV-P01-L3 I-1 to I-10]
+amended_by: [DEC-0050 (DIS-03 Partial, EXE-01, EXE-02)]
 amends: [DEC-0048 (DIS-03 criteria, RC-01 Missed wording)]
 affects: [P01-L3, P01-D2, REV-P01-L3, DES-PORT]
 ---

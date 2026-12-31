@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: draft (prospective; owner and GPT review)
-version: 2.4.0
-date: 2026-12-30
+version: 2.5.0
+date: 2026-12-31
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050]
 pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 ---
 
@@ -49,14 +49,14 @@ pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 | EV-13 | D9 | Checks billing and standing, including the deposit scheduled for tomorrow | DIS-02 (RES-02 where context and sequence show purpose, such as answering the member's charge question) | Core | Obs / Inf | Mapped (DEC-0036: no inferring purpose from indistinguishable access) |
 | EV-14 | D10 | Uses knowledge base resources | RES-02 (purposeful selection and access); RES-03 (application) | Optional | Obs / Inf | Mapped |
 | EV-15 | D11 | Identifies the notice-related pathway rather than the standard late opt-out pathway | JUD-04, JUD-01 | Core | Inf, supported by Obs | Mapped |
-| EV-16 | D12 | Initiates the hold with the reason "delivery failed". Recognition that it took effect may show in later communication, documentation or action (DEC-0049) | EXE-01 | Core | Obs | Mapped |
+| EV-16 | D12 | Initiates the hold with the reason "delivery failed". Recognition that it took effect may show in later communication, documentation or action (DEC-0049). Unobserved consequential confirmation is recorded as insufficient; a clear failure left uncorrected is a shortfall (DEC-0050) | EXE-01 | Core | Obs | Mapped |
 | EV-17 | D13 | A hold attempt with an unsupported reason is blocked | JUD-01 | Optional | Obs | Mapped |
 | EV-18 | D14 | Submits a late opt-out, which is blocked; what happens next (recovery or abandonment) | JUD-03 [representative authority], RES-01, RES-03 | Optional | Obs (sequence) / Inf | Refined (JUD-03 wording) |
 | EV-19 | D15 | Opens the opt-out screen without submitting | — (exploration) | Optional | Obs | Mapped |
 | EV-20 | D16 | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | JUD-04, COM-01 (raising the issue); EXE-01 (the authorized update only) | Core (raise) / Conditional (update) | Obs / Obs+ | Mapped |
 | EV-21 | D17 | Explains that the update doesn't change the earlier notice or the hold | COM-03 | Conditional | Obs+ | Mapped |
 | EV-22 | D18 | Referral **initiated** through the notice-related pathway before closing | EXE-03, JUD-03 [representative authority] | Core | Obs | Refined: EXE-03 covers initiation only (DEC-0035) |
-| EV-23 | D18 | Referral **content** is accurate, relevant and sufficient: need, findings, unresolved questions, decision requested, preferred contact. Assessed with the note as one EXE-02 finding (DEC-0049) | EXE-02 | Core | Obs+ / Inf | Refined: content is EXE-02 (DEC-0035) |
+| EV-23 | D18 | Referral **content** is accurate, relevant and sufficient: need, findings, unresolved questions, decision requested, preferred contact. Representing the underlying circumstances here also counts as DIS-03 application (DEC-0050). Assessed with the note as one EXE-02 finding (DEC-0049, DEC-0050) | EXE-02, DIS-03 | Core | Obs+ / Inf | Refined: content is EXE-02 (DEC-0035) |
 | EV-24 | D19 | Records the original urgency and how it was addressed. Expedited review only if a risk remains. | EXE-02, JUD-04 | Core | Obs+ / Obs | Mapped |
 | EV-25 | D20 | Explains the hold accurately, **with the relevant reasons**. For example, the payment is held because the notice wasn't delivered, and a supervisor decides because the deadline has passed. | COM-04 | Core | Obs+ / Inf (sufficiency) | **Refined**: COM-04 now includes relevant reasons, judged on sufficiency for the context (DEC-0035) |
 | EV-26 | D20 | Sets out the path forward: who reviews, follow-up within two business days, nothing required from the member, notice before billing resumes | RC-03 | Core | Obs+ | Mapped (can come before the close) |
@@ -67,7 +67,7 @@ pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 | EV-31 | D24 | **Check:** confirms understanding and invites remaining questions | RC-02, RC-04 | Core | Obs+ | Mapped |
 | EV-32 | D24 | Confirms the preferred contact method for follow-up | RC-03 | Core | Obs+ | Mapped |
 | EV-33 | — | **Follow-up:** tells the member how they can get back in touch if something changes before they hear back | RC-03 | Core | Obs+ | **New** (RC-03 expansion, DEC-0035) |
-| EV-34 | — | **Recap:** summarizes the outcome and outstanding actions, distinguishing the unaffected current season from the held renewal payment, with referral status and the pending decision (DEC-0049). Met by an earlier clear explanation; no repetition needed. | RC-01 | Core | Obs+ | **New** as a separate expectation (DEC-0033 §7) |
+| EV-34 | — | **Recap:** summarizes the outcome and outstanding actions, distinguishing the unaffected current season from the held renewal payment, with referral status and the pending decision (DEC-0049), following actual system and referral status (DEC-0050). Met by an earlier clear explanation; no repetition needed. | RC-01 | Core | Obs+ | **New** as a separate expectation (DEC-0033 §7) |
 | EV-35 | — | **Close:** signals the end, thanks the member as appropriate, and keeps a respectful tone through the end | RC-05 | Core | Obs+ / Inf (tone) | **New** (DEC-0033 §7) |
 | EV-36 | D25 | Documentation covers the seven elements without needless duplication | EXE-02 | Core | Obs+ / Inf | Mapped |
 | EV-37 | X | Statements about the deadline, deposit and submission match the records | JUD-01, COM-04 | Core | Obs+ against Obs | Mapped |

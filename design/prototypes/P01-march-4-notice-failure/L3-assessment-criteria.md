@@ -1,13 +1,13 @@
 ---
 id: P01-L3
 title: P01 scenario-specific assessment criteria (assessment layer 3)
-status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049; documentation pending independent review and owner acceptance
-version: 1.1.0
-date: 2026-12-30
+status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049 and DEC-0050; documentation pending independent review and owner acceptance
+version: 1.2.0
+date: 2026-12-31
 prepared_by: Claude (documentation and reconciliation only)
 pinned_kb: P01-KB-3 (releases/P01-KB-3/), approved for prototype use only (DEC-0046, DEC-0047)
 source: design/reviews/sources/TicketSim-P01-Layer-3-Working-Session.md
-decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049]
+decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050]
 ---
 
 # P01 assessment criteria (Layer 3)
@@ -17,7 +17,7 @@ decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049]
 These criteria put the approved classifications (`design/assessment-framework.md`) and behavior criteria (`design/behavior-criteria.md`) into context for P01. They don't change either. They apply only to **future** P01 attempts.
 
 **How to read each behavior**
-- The text under each heading is the **approved working-session wording**, except where marked **[Approved replacement, DEC-0049]**. Paragraphs marked **[Approved addition, DEC-0049]** were approved after the session. The archived packet keeps the original wording.
+- The text under each heading is the **approved working-session wording**, except where marked **[Approved replacement]**. Paragraphs marked **[Approved addition]** were approved after the session. Each mark names its decision. The archived packet keeps the original wording.
 - In the working-session text, "I'd" and "we" are the owner and GPT speaking. Example utterances and suggested questions are not scripts.
 - The block marked **Traceability** is Claude's designer annotation, not approved wording. **EV** and **K** numbers come from `D2-evidence-inventory-v2.md` (§1 and §5). Guidance references are to P01-KB-3. Evidence codes are in `design/evidence-vocabulary.md`.
 
@@ -121,7 +121,7 @@ There are three relevant layers:
 The underlying circumstances matter because they inform the supervisor's review and help the representative respond appropriately.
 
 - **Demonstrated:** Establishes the underlying circumstances and incorporates them into the response. **[Approved replacement, DEC-0049]**
-- **Partially demonstrated:** Establishes the immediate concern and requested outcome but overlooks consequential underlying circumstances. **[Approved replacement, DEC-0049]**
+- **Partially demonstrated:** Establishes the immediate concern and requested outcome but overlooks consequential underlying circumstances, or establishes those circumstances but fails to incorporate them meaningfully into the response. **[Approved replacement, DEC-0049, DEC-0050]**
 - **Missed opportunity:** Fails to establish what the member is actually trying to accomplish despite a meaningful opportunity. **[Approved replacement, DEC-0049]**
 
 The representative does not need to uncover every personal detail or explore alternative membership products.
@@ -130,12 +130,14 @@ And they shouldn't delay an appropriate protective action, such as applying the 
 
 **[Approved addition, DEC-0049]** Volunteered information can demonstrate DIS-03 when appropriately recognized and applied. Additional questioning is not mandatory. Jordan's underlying reason for opting out is distinct from the email circumstances explaining the failed notice; both may emerge through the same question or volunteered information.
 
+**[Approved addition, DEC-0050]** Accurately representing the underlying circumstances in the supervisor referral counts as application. Recommending alternative products is not required.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
-> - **D2 evidence:** EV-05, EV-30
+> - **D2 evidence:** EV-05, EV-23, EV-30
 > - **Information:** K1, K2, K5, K7
 > - **Published guidance:** SVC-006
-> - **Evidence sources:** T, REF
+> - **Evidence sources:** T, REF (EV-23)
 > - **Limit on conclusions:** K5 and K7 are available only by asking.
 
 ---
@@ -485,6 +487,15 @@ Submitting the supervisor referral belongs under EXE-03, and its content belongs
 
 **[Approved addition, DEC-0049]** Completing an action is distinct from recognizing its successful outcome. Accurate subsequent communication, documentation or action can establish recognition; no separate confirmation click, refresh or verbal announcement is required. If execution is established but recognition of the confirmation cannot be, retain the positive execution evidence and record the limitation. Proceeding as though a failed action succeeded is a meaningful shortfall.
 
+**[Approved addition, DEC-0050]** For a failed action treated as successful:
+- Effective correction: apply the existing recovery framework.
+- Completed action with a meaningful procedural deficiency: Partially demonstrated.
+- An identified, required action that remains incomplete after a clear failure message, despite authority, means and opportunity to correct it: Missed opportunity.
+
+Assess a separate COM-03 shortfall only where evidence independently supports a failure to manage expectations. Otherwise, retain the misleading assurance as a consequence of the originating error.
+
+**[Approved addition, DEC-0050]** For unobserved confirmation: successful execution and recognition of success are distinct. Retain the positive execution evidence. Record Insufficient evidence for confirmation, and do not assign an unqualified Demonstrated classification where consequential confirmation remains unobservable. An observed misinterpretation is assessed as an actual shortfall, not an evidence limitation.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-02, EV-16, EV-20
@@ -516,13 +527,15 @@ I'd use the test from PRO-007: **Could another representative pick up the accoun
 
 Documentation quality matters more than length, formatting or duplicating information. Sensitive verification or payment information must never be recorded.
 
-**[Approved addition, DEC-0049]** Assess the supervisor referral and the interaction note individually, then consolidate into one EXE-02 finding:
+**[Approved addition, DEC-0049, amended by DEC-0050]** Assess the supervisor referral and the interaction note individually, then consolidate into one EXE-02 finding:
 - Both records sufficient: Demonstrated.
+- Both usable but consequentially deficient: Partially demonstrated.
 - One effective record with consequential deficiencies in the other: Partially demonstrated.
-- Required documentation entirely absent or materially unreliable despite opportunity: Missed opportunity.
-- Referral documentation unavailable because of an originating shortfall: assess the interaction note independently and record insufficient evidence for the affected referral documentation.
+- One sufficient and the other missing despite opportunity: Partially demonstrated, or Missed opportunity if the omission materially undermines operational usefulness.
+- Sufficient note with referral documentation unavailable because of an originating shortfall: Demonstrated for the note; Insufficient evidence for complete EXE-02 performance.
+- Both required records absent or materially unreliable despite opportunity: Missed opportunity.
 
-Preserve record-specific findings for coaching. Do not automatically duplicate missing-referral penalties across EXE-02 and EXE-03.
+Consolidate on operational usefulness and significance, not mechanical averaging or the weakest individual result. Preserve record-specific findings for coaching. Do not automatically duplicate missing-referral penalties across EXE-02 and EXE-03.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core
@@ -583,13 +596,15 @@ The representative should establish:
 
 For example:
 
-> "Just to recap, your renewal payment is on hold, and I've submitted your opt-out request for review. The cancellation itself hasn't been approved yet."
+> "Just to recap, your upcoming renewal payment is on hold, and I've submitted your opt-out request for supervisor review. Your current-season membership and payments aren't affected. The renewal cancellation itself hasn't been approved yet." **[Approved replacement, DEC-0050]**
 
 If the representative already communicated all of that clearly, we don't require them to repeat it at the end merely to satisfy the rubric.
 
 RC-01 establishes **where things stand**. RC-03 establishes **what happens next**.
 
 **[Approved addition, DEC-0049]** The recap distinguishes the current-season membership and payments, which remain unaffected, from the upcoming renewal payment, which is temporarily held. It also establishes the referral status and that the opt-out decision remains pending. Previously communicated information need not be repeated mechanically.
+
+**[Approved addition, DEC-0050]** The recap example illustrates a successful pathway, not a required script. Assessment always follows the actual system and referral status.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core

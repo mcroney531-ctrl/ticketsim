@@ -73,11 +73,11 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-12 — P01 Layer 3
-*`design/reviews/P01-layer3-consistency-review.md` §6*
+*`design/reviews/P01-layer3-consistency-review.md` §8*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-085 | Concern | Remaining Layer 3 findings N-1 to N-5: EXE-01 classifications, EXE-02 record combinations, DIS-03 not incorporated, RC-01 example | Layer 3 acceptance | Owner + GPT |
+| OQ-086 | Concern | M-1 (classification when confirmation is unobservable) and M-2 (EXE-02 combinations) | Layer 3 acceptance | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -157,3 +157,4 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-079 | P01 inconsistencies F-4, F-5 | DEC-0048 |
 | OQ-083 | Layer 3 classification findings | DEC-0049 |
 | OQ-084 | Layer 3 evidence and traceability findings | DEC-0049 |
+| OQ-085 | Layer 3 findings N-1 to N-5 | DEC-0050 |
