@@ -2,7 +2,7 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria accepted (DEC-0044)
-version: 1.5.2
+version: 1.5.3
 date: 2026-12-19
 decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043, DEC-0045, DEC-0046]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
@@ -172,7 +172,9 @@ Feedback that points out a problem is different from guidance that replaces the 
 
 A **separate dimension**, not a sixth classification. It is defined by unacceptable material risk, significant harm, or a breach of a non-negotiable requirement.
 
-**Candidate categories:** privacy and security · financial integrity · authority violations · material misinformation · record integrity.
+**Categories (DEC-0053):** Privacy and Information Security · Financial Integrity · Authority Violations · Material Misinformation · Record Integrity · Service Continuity and Follow-Through.
+
+**Evaluation outcomes (DEC-0053):** *Established*, *Not established* or *Indeterminate*. These aren't behavior classifications. An indeterminate outcome is recorded with the evidence limitations; it isn't a violation and doesn't lead to coaching that assumes wrongdoing. A separate review flag may be added.
 
 **Required content of every critical-error rule.** The approved rules CE-01 to CE-10 are in `design/critical-error-framework.md` (DEC-0052):
 

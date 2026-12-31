@@ -15,7 +15,8 @@
 | P01-L3 v1.1.0 | at `8e0febd` | Reviewed by GPT; N-1 to N-5 resolved (DEC-0050) |
 | P01-L3 v1.2.0 | at `c8dcba3` | Verified by GPT; M-1, M-2 resolved (DEC-0051) |
 | P01-L3 v1.3.0 and D2 v2.6.0 | — | **Accepted** (DEC-0051) |
-| DES-CRITERR and P01-CE v1.0.0 | — | **Pending independent review** (BRIEF-REV-CE) |
+| DES-CRITERR and P01-CE v1.0.0 | at `5f4a92f` | Reviewed; C-1 to C-15 resolved (DEC-0053) |
+| DES-CRITERR and P01-CE v1.1.0 | — | **Pending independent review and owner acceptance** |
 | All other documents, versions after those listed, P01 files A–E | — | **Not yet reviewed** |
 
 This register lists every organizational document, both existing and planned. "Prototype" marks documents the March 4 bounced-notice paper prototype is expected to need (DEC-0008).
@@ -35,7 +36,7 @@ This register lists every organizational document, both existing and planned. "P
 | ID | Title | Status | Prototype |
 |---|---|---|---|
 | POL-001 | Membership Agreements & Renewals | proposed v0.4.0 (rules approved) | ✓ |
-| POL-002 | Payments & Financial Commitments | proposed v0.2.0 (rules approved) | ✓ |
+| POL-002 | Payments & Financial Commitments | proposed v0.3.0 (rules approved) | ✓ |
 | POL-003 | Membership Modifications & Cancellations | planned | |
 | POL-004 | Ticket Exchanges & Transfers | planned | |
 | POL-005 | Seating & Accessibility Accommodations | planned | |

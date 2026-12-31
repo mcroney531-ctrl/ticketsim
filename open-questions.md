@@ -73,13 +73,12 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-13 — Critical errors
-*`design/reviews/critical-error-consistency-review.md` §4*
+*`design/reviews/critical-error-consistency-review.md` §6*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-087 | Concern | CRM capability gaps: C-1, C-2, C-5, C-13 | Evaluator and CRM design | Owner + GPT |
-| OQ-088 | Concern | Rule boundaries and wording: C-3, C-4, C-6, C-7, C-8, C-9, C-14, C-15 | Critical-error acceptance | Owner + GPT |
-| OQ-089 | Design | Confirmations: C-10, C-11, C-12 | Critical-error acceptance | Owner |
+| OQ-090 | Specification | Approve POL-007 §4.4 and the C-8 wording in POL-002-R22 | P01-KB-4; acceptance | Owner |
+| OQ-091 | Concern | X-1 (gate blocks escalation when verification fails) and X-2 (deadline wording) | Acceptance | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -161,3 +160,6 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-084 | Layer 3 evidence and traceability findings | DEC-0049 |
 | OQ-085 | Layer 3 findings N-1 to N-5 | DEC-0050 |
 | OQ-086 | Layer 3 observations M-1, M-2 | DEC-0051 |
+| OQ-087 | CRM capability gaps | DEC-0053 |
+| OQ-088 | Rule boundaries and wording | DEC-0053 |
+| OQ-089 | Confirmations | DEC-0053 |

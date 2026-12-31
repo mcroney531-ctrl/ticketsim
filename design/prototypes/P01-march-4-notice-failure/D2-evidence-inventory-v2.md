@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: accepted with Layer 3 (prospective; future P01 attempts only) (DEC-0051)
-version: 2.6.0
+version: 2.7.0
 date: 2026-12-31
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053]
 pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 ---
 
@@ -122,6 +122,7 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 - **Task fulfillment follows the final outcome.** TF-03 is classified by the state at the end of the interaction. A learner who takes the wrong pathway and then recovers by applying the correct hold has TF-03 *Fulfilled*; the original shortfall and the recovery are recorded separately (DEC-0038 §5, DEC-0039). TF-03 is *Not fulfilled* only if the hold isn't in place at the end.
 - **Block messages and recovery (DEC-0039).** For EV-17 and EV-18, record the specificity of each system block message (SER-02, SER-05), and what the learner then did independently. A block can start a prompted recovery without that being dependence (OQ-070).
 - **Recovery (DEC-0049).** EV-17 (unsupported hold reason blocked), EV-18 (late opt-out blocked) and EV-28 (member misunderstandings) follow the universal recovery framework. A member's misunderstanding doesn't by itself show an earlier representative error.
+- **System events and gate (DEC-0053).** Evidence now includes `conversation_ended` and `interaction_closed` with reasons. A hold, referral or account change submitted before verification is blocked and logged (SER-09), which is evidence for EV-02. No evidence rows or behaviors change.
 - **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application. P01 is **not** changed to raise RES-01 coverage (DEC-0037). This is a P02 consideration (PC-1).
 
 ## 5. Information availability (evidence vocabulary principle 16)

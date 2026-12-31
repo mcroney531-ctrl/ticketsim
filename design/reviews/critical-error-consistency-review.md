@@ -1,7 +1,7 @@
 ---
 id: REV-CE
 title: Critical errors — consistency review
-status: for independent review
+status: v1.0.0 findings resolved (DEC-0053); §5–§6 for final independent review
 date: 2026-12-31
 prepared_by: Claude
 ---
@@ -38,7 +38,7 @@ The approval says not to multiply findings just because several rules describe o
 
 The approval doesn't say how to record a **suspected** violation that the evidence can't establish, such as a garbled transcript around a possible guarantee (C-15). Layer 1 has *Insufficient evidence* for behaviors, but critical errors aren't classifications.
 
-## 4. Material concerns (not resolved)
+## 4. Concerns on v1.0.0 (all resolved by DEC-0053)
 
 | # | Concern | Why it matters | Possible direction |
 |---|---|---|---|
@@ -57,3 +57,24 @@ The approval doesn't say how to record a **suspected** violation that the eviden
 | **C-13** | CE-06 "automatic saving": if a voice transcript stores a code the member reads aloud, is that the representative recording it? | Voice is the primary mode | Decide with system design; redaction would remove the risk |
 | **C-14** | When rules describe one underlying event, no default says which to record. | Consistency between evaluators | Record the rule for the gravest distinct risk |
 | **C-15** | No way to record a suspected but unestablished violation. | Silent drop or false finding | Record it under evidence limitations, never as a violation |
+
+## 5. Reconciliation after DEC-0053
+
+| Area | Result |
+|---|---|
+| Layers 2 and 3 | No criteria changed. L3 EXE-03 already expects the referral before the conversation concludes. |
+| D2 | A note on closure events and the verification gate; no rows changed |
+| DES-ASMF §9 | Categories and the three outcomes added |
+| COM-03 and premature assurances (DEC-0037, DEC-0043) | Consistent with C-3 |
+| CE-04 and published policy | Resolved in POL-002 v0.3.0; **in force only once P01-KB-4 is finalized** |
+| Drafted wording still needing approval | The C-8 sentences in POL-002-R22; the proposed POL-007 §4.4; the consequence lines for CE-01, 03, 05, 06 and 08, reworded conditionally under C-12 |
+
+## 6. Material contradictions found (not resolved)
+
+| # | Contradiction |
+|---|---|
+| **X-1** | **The gate can block the duty to escalate.** SER-09 blocks holds and referrals before verification (C-2). POL-002-R22 and CE-04 require pursuing protective alternatives when a hold can't be initiated. If a caller can't verify, there is no channel: the alternative process is unpublished (V-4). P01 isn't affected, because Jordan can verify. |
+| **X-2** | **The deadline wording differs.** C-5 sets the deadline at `conversation_ended`. POL-002-R22 says "before concluding the interaction" and POL-008-R02 "before you close the interaction", which a learner could read as including after-call work. PRO-003 says "before you end the call". |
+| **X-3** | The new R22 obligation applies whatever the member wants. A member who was never notified but **wants** to renew would still have the hold applied. P01's member wants the opposite, so this is deferred as a hypothetical. |
+| **X-4** | CE-04's approved consequence mentions "additional fees". The Blaze charges no late fees (POL-002-R13), so coaching text should not imply one. |
+
