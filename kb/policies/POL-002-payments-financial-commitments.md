@@ -2,12 +2,12 @@
 id: POL-002
 title: Payments & Financial Commitments
 status: proposed           # business rules approved (DEC-0009); document text under review
-version: 0.2.0
+version: 0.3.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-002, ORG-003, POL-001, POL-003, POL-006, POL-007, POL-008]
-decisions: [DEC-0009, DEC-0010, DEC-0012, DEC-0013, DEC-0015]
+decisions: [DEC-0009, DEC-0010, DEC-0012, DEC-0013, DEC-0015, DEC-0053]
 ---
 
 <!--
@@ -229,7 +229,10 @@ This pathway applies when successful delivery of the renewal notice is verified 
 **POL-002-R22 — Notice-related renewal hold.**
 This pathway applies when delivery of the renewal notice failed or cannot be verified.
 
-- The renewal and its billing are placed on hold pending review. The representative may initiate this hold as a standard authorized action. To initiate the hold, the representative selects the applicable reason: *delivery failed* or *successful delivery cannot be verified*. The system checks the reason against the notice history. If the history does not support the reason, the system blocks the action and explains why.
+- When renewal notice delivery has failed or successful delivery cannot be verified, the representative must initiate a notice-related renewal hold before concluding the interaction, provided verification and authorization requirements have been satisfied. If the hold cannot be initiated, the representative must pursue available protective alternatives, communicate the remaining financial exposure and document the unsuccessful attempt and subsequent actions.
+- The renewal and its billing are placed on hold pending review. Initiating the hold is a standard authorized action.
+- A separate consent for this hold is not needed when a verified account holder has asked to cancel and to be protected from the renewal charge, and the hold's eligibility is established. Explain the protective action to the member. Updating contact information still requires the member's explicit authorization (POL-007-R09).
+- To initiate the hold, the representative selects the applicable reason: *delivery failed* or *successful delivery cannot be verified*. The system checks the reason against the notice history. If the history does not support the reason, the system blocks the action and explains why.
 - The request is referred for supervisor review.
 - Initiating the hold does not authorize cancellation, release from the commitment or a refund.
 
@@ -278,4 +281,5 @@ Representatives have **no** authority to make discretionary financial adjustment
 |---|---|---|
 | 0.0.1 | 2026-12-12 | Skeleton from the framing brief. |
 | 0.1.0 | 2026-12-15 | Full draft from approved business rules (DEC-0009). |
+| 0.3.0 | 2026-12-31 | R22: initiating a notice-related hold is mandatory, with duties when it cannot be initiated; no separate consent needed for the protective hold (DEC-0053). | **Yes** |
 | 0.2.0 | 2026-12-15 | R02: offseason break applies to scheduled installments only. R07: may discuss requesting a nonstandard arrangement. R10: the grace period does not override other standing conditions (DEC-0012). R20: policy-defined refunds excluded from the discretionary limit (DEC-0013). R21: supervisor-authorized temporary holds; billing continues until a hold is applied. R22: reason selection and system validation (DEC-0015). |

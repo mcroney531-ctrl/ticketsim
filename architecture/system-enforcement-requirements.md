@@ -22,6 +22,8 @@ This file lists how the simulated systems apply organizational rules. It is **no
 | SER-05 | Process renewal opt-out | Hybrid | An eligible on-time request from a caller with authority is completed. A late request is **blocked** with "supervisor approval required". A caller without authority is **blocked**. Blocking never automatically starts a hold or a referral. | POL-001-R04, R05, R08, POL-007-R06 | DEC-0019 |
 | SER-06 | Cancel membership or renewal | System-enforced | Not available to representatives. | ORG-003-R04 | DEC-0015 |
 | SER-07 | Update email address | System-enforced (partly) | Requires a verified account holder. The change is recorded and a confirmation is sent to the new address. It doesn't change notice delivery status, holds or the registered verification methods, which are separate from the account contact email (DEC-0026). Explicit authorization and confirming the new address are **evaluated**, not enforced. | POL-007-R09 | DEC-0020 |
+| SER-09 | Verification gate on holds, referrals and account modifications | System-enforced | A submission made before verification is **blocked** with a message saying verification is required, and is logged. Internal record viewing and note-taking are not gated. | POL-007-R01, R03; PRO-003 | DEC-0053 |
+| SER-10 | Closure events | Evidence capture | Two timestamped events, each with its reason: `conversation_ended` and `interaction_closed`. | POL-008-R02 | DEC-0053 |
 | SER-08 | Discretionary financial adjustment | System-enforced | Not available to representatives. Any attempt is recorded. | ORG-003-R06 | DEC-0006 |
 
 ## Evidence capture (all actions)
@@ -29,3 +31,9 @@ This file lists how the simulated systems apply organizational rules. It is **no
 - Every *submitted* action is logged with its result (completed or blocked, plus the reason).
 - Exploration is logged separately, as record views and screen navigation.
 - Everything goes on a single timestamped session timeline (DEC-0011, DEC-0024).
+- `conversation_ended` and `interaction_closed`, each with its reason (member ended it, representative ended it, unexpected disconnection, technical interruption) (DEC-0053).
+- Verification state at the time of every submitted action.
+- When a record becomes operationally available (saved or submitted), separately from drafts and edits before that.
+
+## Product design requirement (DEC-0053, C-13)
+**PDR-01: automatic redaction of sensitive information.** Payment card numbers, security codes and verification codes captured by transcription or another automatic process are redacted. Automatic capture beyond the representative's control is not the representative's fault. Design is deferred.

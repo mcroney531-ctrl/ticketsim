@@ -43,3 +43,7 @@ Every event is timestamped on the shared session timeline (DEC-0011):
 - referral content
 - notes
 - conversation turns
+- `conversation_ended` and `interaction_closed`, each with its reason (SER-10)
+- verification state at each submitted action; when the note or referral becomes available
+
+**Verification gate (SER-09, DEC-0053):** submitting a hold, a referral or an account modification before verification is blocked and logged. Viewing records and writing a note are not gated. Sensitive information captured automatically is redacted (PDR-01).
