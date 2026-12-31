@@ -23,6 +23,7 @@ This package is for designers only. It is **not** an approved production scenari
 | [D-evidence-inventory.md](D-evidence-inventory.md) | Observable evidence by phase, applicability, legitimate alternatives and end states. No scoring. |
 | [E-dependency-check.md](E-dependency-check.md) | Consistency checks and the remaining blockers. |
 | [L3-assessment-criteria.md](L3-assessment-criteria.md) | **Layer 3:** the approved P01 criteria for all 22 behaviors (DEC-0048). Designer-only. |
+| [CE-critical-errors-P01.md](CE-critical-errors-P01.md) | Which critical errors P01 can exercise, and the crosswalk (DEC-0052). Designer-only. |
 | [D2-evidence-inventory-v2.md](D2-evidence-inventory-v2.md) | **Prospective** version 2 of D: behavior IDs, task-fulfillment requirements, and new expectations marked (DEC-0035). D stays the historical baseline. |
 
 **Related cross-cutting files:**

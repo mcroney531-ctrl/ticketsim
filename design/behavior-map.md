@@ -13,6 +13,7 @@ This map links organizational rules to observable behaviors and the evidence tha
 - Applicability comes from the scenario's circumstances and its legitimate pathways, not only from what the learner chose to do (DEC-0011).
 - A required behavior is never removed from evaluation because the learner chose a different route (DEC-0011).
 - Not opening a resource is not a deficiency in itself (DEC-0005).
+- **The critical-error rules are CE-01 to CE-10** (`design/critical-error-framework.md`, DEC-0052). The candidate column below predates them and isn't the rule catalog.
 - **Critical-error candidates are only candidates.** They become rules only through the specification in `design/assessment-framework.md` §9 (DEC-0038). Critical errors are a separate dimension, not a classification.
 - **Critical-error candidates are limited to material problems** (DEC-0012): a misrepresentation or action that could change the member's decision, financial position, privacy or obligations. A minor inaccuracy, such as an approximate date the member doesn't rely on or imprecise wording that's corrected, belongs under the relevant competency rating, not as a critical error. Final classification belongs to the owner and GPT.
 - **Recovering from an error is evidence** (DEC-0024). A blocked attempt that the learner then corrects is read differently from repeated failures. See `design/assessment-principles.md`.

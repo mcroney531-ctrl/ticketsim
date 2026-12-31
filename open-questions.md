@@ -72,6 +72,15 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
+## DS-13 — Critical errors
+*`design/reviews/critical-error-consistency-review.md` §4*
+
+| ID | Type | Question | Blocks | Resolver |
+|---|---|---|---|---|
+| OQ-087 | Concern | CRM capability gaps: C-1, C-2, C-5, C-13 | Evaluator and CRM design | Owner + GPT |
+| OQ-088 | Concern | Rule boundaries and wording: C-3, C-4, C-6, C-7, C-8, C-9, C-14, C-15 | Critical-error acceptance | Owner + GPT |
+| OQ-089 | Design | Confirmations: C-10, C-11, C-12 | Critical-error acceptance | Owner |
+
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*

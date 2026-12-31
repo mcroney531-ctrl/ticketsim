@@ -15,6 +15,7 @@
 | P01-L3 v1.1.0 | at `8e0febd` | Reviewed by GPT; N-1 to N-5 resolved (DEC-0050) |
 | P01-L3 v1.2.0 | at `c8dcba3` | Verified by GPT; M-1, M-2 resolved (DEC-0051) |
 | P01-L3 v1.3.0 and D2 v2.6.0 | — | **Accepted** (DEC-0051) |
+| DES-CRITERR and P01-CE v1.0.0 | — | **Pending independent review** (BRIEF-REV-CE) |
 | All other documents, versions after those listed, P01 files A–E | — | **Not yet reviewed** |
 
 This register lists every organizational document, both existing and planned. "Prototype" marks documents the March 4 bounced-notice paper prototype is expected to need (DEC-0008).
