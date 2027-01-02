@@ -5,6 +5,7 @@ status: accepted
 date: 2026-12-18
 decided_by: Project owner (with GPT)
 category: roadmap and roles
+amended_by: [DEC-0057 §16 (worked coaching examples are newly constructed)]
 related: [DEC-0018, DEC-0031]
 ---
 

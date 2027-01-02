@@ -72,13 +72,14 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
-## DS-14 — Coaching design
-*`briefs/coaching-framing.md` holds the detail*
+## DS-14 — Coaching
+*`design/reviews/coaching-consistency-review.md` §2*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-095 | Design | Coaching design questions 1 to 18 | Coaching framework | Owner + GPT |
-| OQ-096 | Concern | T-1 (nowhere to apply) and T-2 (worked examples vs. no reassessment of existing runs) | Worked coaching examples | Owner + GPT |
+| OQ-097 | Design | K-1 to K-5: recap revealing findings; a learner who won't engage; reflection as evidence of need; insufficient and indeterminate outcomes; revealing undiscovered facts | Worked examples | Owner + GPT |
+| OQ-098 | Design | K-6 and K-7: coached retry as independent evidence; practice modes vs. practice opportunities | P02 planning | Owner + GPT |
+| OQ-099 | Concern | K-8: source of the SEDA framework | Traceability | Owner |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -168,3 +169,5 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-092 | Task fulfillment for after-call completion | DEC-0055 |
 | OQ-093 | Failure to intervene on volunteered information | DEC-0055 (CE-06 extended) |
 | OQ-094 | Repeating sensitive information aloud | DEC-0056 (CE-06) |
+| OQ-095 | Coaching design questions 1 to 18 | DEC-0057 (remaining parts in OQ-097) |
+| OQ-096 | T-1 and T-2 | DEC-0057 §16 resolves T-2; T-1 waits for P02 |

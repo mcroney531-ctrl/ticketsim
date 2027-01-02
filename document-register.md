@@ -20,6 +20,7 @@
 | DES-CRITERR and P01-CE v1.2.0; P01-KB-4 | at `723c5c1` | Y-1, Y-2 resolved; connecting wording approved (DEC-0055) |
 | DES-CRITERR and P01-CE v1.3.0; DES-ASMF v1.6.0 | at `eccf302` | Reviewed by GPT |
 | DES-CRITERR and P01-CE v1.4.0; D2 v2.10.0; P01-KB-4 | — | **Accepted** (DEC-0056) |
+| DES-COACH, DES-COACHX, DES-COACHMAP v1.0.0 | — | **Pending independent review and owner acceptance** (REV-COACH) |
 | All other documents, versions after those listed, P01 files A–E | — | **Not yet reviewed** |
 
 This register lists every organizational document, both existing and planned. "Prototype" marks documents the March 4 bounced-notice paper prototype is expected to need (DEC-0008).

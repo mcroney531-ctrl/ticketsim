@@ -9,7 +9,7 @@ The Baltimore Blaze is a fictional professional basketball organization. All org
 | Path | Purpose | Audience |
 |---|---|---|
 | `kb/` | Organizational knowledge base: policies (POL), procedures (PRO), service guidance (SVC), organizational documents (ORG). Written as authentic employee resources, as if the training experience did not exist. | Learners (in-world employees) |
-| `design/` | Instructional design blueprint: performance outcome, competency framework, behavior map, scenarios, assessment, coaching. | Designers |
+| `design/` | Instructional design blueprint: performance outcome, competency framework, behavior map, scenarios, assessment, coaching (`coaching-framework.md`, `coaching-experience.md`). | Designers |
 | `architecture/` | Technical explorations and principles. Notes, not code. | Designers / technical collaborators |
 | `briefs/` | Framing briefs and working packages that come before drafting a document. | Collaborators |
 | `decisions/` | Decision log. One record per significant decision. | Everyone |

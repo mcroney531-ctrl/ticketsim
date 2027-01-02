@@ -29,3 +29,4 @@ This file collects the portfolio-level considerations the owner has approved, so
 | PC-6 | Give stronger **caller-authorization** opportunities (JUD-03), for example a caller who isn't the account holder. P01 covers this aspect only weakly. | DEC-0049 |
 | PC-7 | Critical errors P01 exercises weakly or not at all: CE-02 (verification circumvention), CE-06 (sensitive information), CE-01 and CE-03 beyond caller permissions, CE-10 adjustments. | DEC-0052, P01-CE |
 | PC-8 | **Failure to intervene** when a member volunteers sensitive information (CE-06, POL-007-R10). Needs a scenario where disclosure arises naturally. | DEC-0055 |
+| PC-9 | P02 deliberately offers opportunities to transfer capabilities developed in P01 while introducing additional challenges. P02 development is not started. | DEC-0057 §15 |

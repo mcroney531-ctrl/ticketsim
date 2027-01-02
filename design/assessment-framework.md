@@ -2,7 +2,7 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria accepted (DEC-0044)
-version: 1.6.0
+version: 1.6.1
 date: 2026-12-19
 decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043, DEC-0045, DEC-0046, DEC-0053, DEC-0055]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
@@ -71,6 +71,8 @@ These are recorded separately and **never collapsed into an overall rating**.
 > Do not automatically classify permissible ACW as delayed execution.
 >
 > Recognize after-call recovery independently. Preserve any established critical finding, actual outcome and prevented consequences.
+
+**Coaching** is defined in `design/coaching-framework.md` (DEC-0057); `design/coaching-crosswalk.md` maps these dimensions to it.
 
 The full internal assessment is kept. Learner-facing coaching is selective and prioritized, and findings that aren't shown are still retained (DEC-0038 §10).
 

@@ -1,7 +1,7 @@
 ---
 id: BRIEF-COACH
 title: Coaching design framing brief
-status: proposed; for owner and GPT working sessions
+status: closed — decisions recorded in DEC-0057; remaining items in REV-COACH
 date: 2027-01-02
 prepared_by: Claude
 basis: DES-ASMF v1.6.0; DES-CRIT; P01-L3 v1.5.0; P01-D2 v2.10.0; DES-CRITERR v1.4.0; P01-KB-4
