@@ -5,6 +5,7 @@ status: accepted
 date: 2026-12-25
 decided_by: Project owner, following GPT independent review of fdbf3a9 (verdict: ACCEPT)
 category: milestone
+amended_by: [DEC-0055 (TF-03 and TF-04 timing)]
 related: [DEC-0032, DEC-0041, DEC-0042, DEC-0043]
 ---
 

@@ -21,6 +21,14 @@ prepared_by: Claude
 | `design/prototypes/.../L3-assessment-criteria.md` (v1.4.0), `D2-…` (v2.8.0) | Deadline note, new pin |
 | `design/reviews/critical-error-consistency-review.md` §7 | Verification, Y-1, Y-2, wording Claude wrote |
 
+## Added since 723c5c1 (DEC-0055)
+| File | What to check |
+|---|---|
+| `decisions/DEC-0055-after-call-work-and-sensitive-disclosure.md` | Decisions as received |
+| `design/assessment-framework.md` (v1.6.0) §2 | During-call requirements and after-call work |
+| `design/critical-error-framework.md` (v1.3.0) | CE-06 extension |
+| `D2-…` (v2.9.0), `L3-…` (v1.5.0), `CE-critical-errors-P01.md` (v1.3.0) | TF-03 and TF-04, referral supplements, crosswalk |
+| `design/reviews/critical-error-consistency-review.md` §8 | Final dependency review, Z-1 |
+
 ## Needed for acceptance
-1. Decide Y-1 and Y-2, or defer them.
-2. Accept or change the listed connecting wording. A change to P01-KB-4 means a new release.
+Independent review and owner acceptance. Z-1 is outside P01 and can be settled or deferred.

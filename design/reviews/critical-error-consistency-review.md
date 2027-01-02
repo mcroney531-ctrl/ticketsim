@@ -1,7 +1,7 @@
 ---
 id: REV-CE
 title: Critical errors — consistency review
-status: X-1 to X-4 resolved (DEC-0054); §7 for final independent review
+status: Y-1 and Y-2 resolved (DEC-0055); §8 for final independent review
 date: 2026-12-31
 prepared_by: Claude
 ---
@@ -90,13 +90,13 @@ The approval doesn't say how to record a **suspected** violation that the eviden
 | Layer 3 | 22 behaviors and 66 entries unchanged. One marked addition (EXE-03 deadline), and the new knowledge base pin. |
 | Layer 2, archived packets, historical D, P01-KB-2, P01-KB-3 | Unchanged |
 
-### Open for the owner
+### Questions raised (resolved by DEC-0055)
 | # | Item |
 |---|---|
 | **Y-1** | **Task fulfillment for after-call recovery.** Deadlines are now explicit, but if a hold or referral is completed after the call, is TF-03 or TF-04 *Fulfilled*, *Partially fulfilled* or *Not fulfilled*? D2 classifies TF-03 by the state "at the end of the interaction", while TF-04 includes the deadline. |
 | **Y-2** | **Failure to intervene when a member volunteers sensitive information.** DEC-0053 held back making it independently critical until §4.4 was approved. §4.4 is now approved, but no decision says it is critical. CE-06 is unchanged: it triggers on submission. P01 doesn't exercise it. |
 
-### Wording in P01-KB-4 that Claude wrote
+### Wording in P01-KB-4 that Claude wrote (approved, DEC-0055)
 Connecting text, not approved sentence by sentence:
 - POL-008-R06: "The conversation ends when you and the member stop talking. The interaction closes when your work on it is finished."
 - POL-002-R22: "If verification cannot be completed, follow POL-007-R08."
@@ -106,3 +106,18 @@ Connecting text, not approved sentence by sentence:
 
 ### Noted, outside P01
 POL-002-R22 states the hold as a "must", then lists the member who explicitly wishes to renew as following the renewal procedure. Read together they work. The detailed procedure is deferred (DEC-0054).
+
+## 8. Final dependency review (DEC-0055)
+
+| Dependency | Result |
+|---|---|
+| Deadline definition and POL-008-R06 | Consistent with after-call work: documentation is due before the interaction closes; holds and referrals before the conversation ends |
+| P01-KB-4 | **No change needed.** The expectations behind both decisions are already published: deadlines (POL-008-R06), stopping a volunteered disclosure (POL-007-R10), never asking for card details (POL-002-R14). |
+| DEC-0044 and D2 (TF-03 judged by final state) | Amended. Recovery during the call is still *Fulfilled*; after the call it is *Partially fulfilled*. |
+| CE-04 and CE-09 | Consistent. After-call completion can give *Partially fulfilled*, a retained critical finding and a prevented consequence together (DEC-0053 C-10). |
+| L3 EXE-03 | Consistent: a late referral already falls under *Partially demonstrated* (timing). One marked addition on supplements. |
+| CE-06 and evidence rules | "Knowingly" must be shown by observable evidence, which fits DEC-0036 |
+| P01 feasibility | Unchanged: 7 in full, 2 only as blocked attempts, 1 technical only |
+
+### Material contradictions
+**One, outside P01 (Z-1).** DEC-0055 says *repeating* prohibited sensitive information "remains critical under applicable rules". No rule's trigger covers repeating it aloud: CE-06 triggers on submission, or on permitting or encouraging disclosure. Recording (CE-06) and using it in place of verification (CE-02) are covered. P01 doesn't exercise it.

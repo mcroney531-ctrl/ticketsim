@@ -5,6 +5,7 @@ status: accepted
 date: 2026-12-19
 decided_by: Project owner (with GPT)
 category: assessment framework
+amended_by: [DEC-0055 (after-call work and task-fulfillment timing)]
 amends: [DEC-0033 §8 (COM-01 components), DEC-0033 §6 (task-fulfillment scheme now decided)]
 resolves: [OQ-056, OQ-057, OQ-058, OQ-059, OQ-060, OQ-061, OQ-062]
 affects: [DES-COMP, DES-ASMT, DES-EVID, DES-BMAP, DES-COV-P01, P01-D, P01-D2, SVC-004]

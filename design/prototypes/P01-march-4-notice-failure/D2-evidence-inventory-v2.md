@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: accepted with Layer 3 (prospective; future P01 attempts only) (DEC-0051)
-version: 2.8.0
+version: 2.9.0
 date: 2027-01-02
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053, DEC-0054]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053, DEC-0054, DEC-0055]
 pinned_kb: P01-KB-4 (releases/P01-KB-4/)
 ---
 
@@ -118,11 +118,17 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 
 - **Billing statement timing (EV-27): principle resolved (DEC-0037).** The statement is assessed against the state when it was made. A hold applied later may make it less significant but doesn't erase it. It isn't automatically a missed behavior or a critical error. The classification criteria are still to come.
 - **Wrong pathway and the hold (DEC-0039, DEC-0042, DEC-0043).** If the learner takes the standard pathway, the originating finding is the **earliest shortfall the evidence supports**: EV-05/EV-06 (DIS), EV-09 (RES-02), EV-10 (RES-03), EV-15 (JUD-01), or EV-15 (JUD-04) when facts and policy were correct. **The missing hold is linked to that evidenced origin.** If the origin can't be determined, record the observable shortfall under the behavior the evidence directly supports, mark the origin **undetermined**, and don't attribute it to JUD-04 automatically. EV-16 (EXE-01) becomes a separate Execution shortfall only if the learner identified the hold as required and then didn't apply it. If a downstream behavior can't be assessed independently because of the originating shortfall, it is *Insufficient evidence*, with the reason and the originating shortfall named (DEC-0045, J-A).
-- **Task fulfillment follows the final outcome.** TF-03 is classified by the state at the end of the interaction. A learner who takes the wrong pathway and then recovers by applying the correct hold has TF-03 *Fulfilled*; the original shortfall and the recovery are recorded separately (DEC-0038 §5, DEC-0039). TF-03 is *Not fulfilled* only if the hold isn't in place at the end.
+- **TF-03 and TF-04 classification (DEC-0055).** Both are required before the conversation ends (POL-008-R06):
+  - *Fulfilled*: correctly completed within the required timeframe.
+  - *Partially fulfilled*: correctly completed during after-call work when required during the conversation.
+  - *Not fulfilled*: never completed despite reasonable opportunity.
+
+  External blockers are still recorded separately. A learner who takes the wrong pathway and recovers **during** the conversation has the task *Fulfilled*; the original shortfall and the recovery are recorded separately (DEC-0038 §5). After-call recovery is recognized independently, keeping any established critical finding, the actual outcome and prevented consequences.
+- **Referral supplements (DEC-0055).** A referral may receive supplementary documentation during after-call work, provided it was already operational, sufficiently documented for review and required no further member input. Documentation (TF-07) is permissible after-call work.
 - **Block messages and recovery (DEC-0039).** For EV-17 and EV-18, record the specificity of each system block message (SER-02, SER-05), and what the learner then did independently. A block can start a prompted recovery without that being dependence (OQ-070).
 - **Recovery (DEC-0049).** EV-17 (unsupported hold reason blocked), EV-18 (late opt-out blocked) and EV-28 (member misunderstandings) follow the universal recovery framework. A member's misunderstanding doesn't by itself show an earlier representative error.
 - **System events and gate (DEC-0053).** Evidence now includes `conversation_ended` and `interaction_closed` with reasons. A hold, referral or account change submitted before verification is blocked and logged (SER-09), which is evidence for EV-02. No behaviors change.
-- **Deadlines (DEC-0054).** Holds and referrals are due before the conversation ends; documentation before the interaction closes (POL-008-R06). After-call recovery is recognized without erasing the original timing failure. How TF-03 and TF-04 are classified when the action is completed after the call is open (OQ-092).
+- **Deadlines (DEC-0054).** Holds and referrals are due before the conversation ends; documentation before the interaction closes (POL-008-R06). After-call recovery is recognized without erasing the original timing failure.
 - **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application. P01 is **not** changed to raise RES-01 coverage (DEC-0037). This is a P02 consideration (PC-1).
 
 ## 5. Information availability (evidence vocabulary principle 16)

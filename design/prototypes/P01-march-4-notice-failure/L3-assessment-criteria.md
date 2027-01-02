@@ -2,12 +2,12 @@
 id: P01-L3
 title: P01 scenario-specific assessment criteria (assessment layer 3)
 status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049 to DEC-0051; accepted by owner after independent review (DEC-0051)
-version: 1.4.0
+version: 1.5.0
 date: 2027-01-02
 prepared_by: Claude (documentation and reconciliation only)
 pinned_kb: P01-KB-4 (releases/P01-KB-4/), approved for prototype use only (DEC-0054)
 source: design/reviews/sources/TicketSim-P01-Layer-3-Working-Session.md
-decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0054]
+decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0054, DEC-0055]
 ---
 
 # P01 assessment criteria (Layer 3)
@@ -569,6 +569,8 @@ And we retain our attribution rules:
 Each assesses a distinct contribution to the same operational outcome.
 
 **[Approved addition, DEC-0054]** The referral is due before the conversation ends; documentation is completed before the interaction closes (POL-008-R06). After-call recovery is recognized without erasing the original timing failure. Unexpected disconnections must account for reasonable opportunity, authority and control.
+
+**[Approved addition, DEC-0055]** A referral may receive supplementary documentation during ACW, provided it was already operational, sufficiently documented for review and required no further member input. Do not automatically classify permissible ACW as delayed execution.
 
 > **Traceability** (annotation)
 > - **Opportunity:** Core

@@ -1,18 +1,18 @@
 ---
 id: DES-CRITERR
 title: Critical-error framework and rule catalog
-status: rules and reconciliation approved by owner (DEC-0052 to DEC-0054); documentation pending independent review and owner acceptance
-version: 1.2.0
+status: rules and reconciliation approved by owner (DEC-0052 to DEC-0055); documentation pending independent review and owner acceptance
+version: 1.3.0
 date: 2027-01-02
 prepared_by: Claude (documentation)
-decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054]
+decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054, DEC-0055]
 ---
 
 # Critical-error framework and rule catalog
 
 **Designer-facing. Never part of a learner release.** This is the critical-error dimension of `design/assessment-framework.md` §9.
 
-**How to read it.** Each rule quotes the text approved in DEC-0052, then the DEC-0053 and DEC-0054 amendments that apply to it. **Where they differ, the latest amendment governs.** The six-field tables consolidate both. Requirement IDs refer to the P01 knowledge base releases.
+**How to read it.** Each rule quotes the text approved in DEC-0052, then the DEC-0053, DEC-0054 and DEC-0055 amendments that apply to it. **Where they differ, the latest amendment governs.** The six-field tables consolidate both. Requirement IDs refer to the P01 knowledge base releases.
 
 ## Governing principles
 
@@ -107,7 +107,7 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054]
 >
 > After-call recovery should be recognized without erasing the original timing failure. Unexpected disconnections must account for reasonable opportunity, authority and control.
 
-**Applicable deadline** for CE-04 and CE-09: **`conversation_ended`**. This replaces "interaction closure" as the threshold in the DEC-0052 text of CE-04 and CE-09.
+**Applicable deadline** for CE-04 and CE-09: **`conversation_ended`**. Completing the action during after-call work makes the task *Partially fulfilled* and is recognized as recovery; an established critical finding stays (DEC-0055). This replaces "interaction closure" as the threshold in the DEC-0052 text of CE-04 and CE-09.
 
 ## Rules
 
@@ -323,11 +323,31 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054]
 >
 > Update the corresponding CRM requirements.
 
+**Amendment (DEC-0055, Y-2):**
+
+> Extend CE-06 under Security.
+>
+> Failure to intervene may constitute a critical error when the representative knowingly permits avoidable continued exposure of sensitive information despite a reasonable opportunity and responsibility to intervene.
+>
+> This requires observable supporting evidence.
+>
+> - Unexpected unsolicited disclosure alone is not critical.
+> - Appropriate interruption and redirection is not critical.
+> - Failure to intervene despite reasonable opportunity is potentially critical, subject to the threshold above.
+> - Encouraging continued prohibited disclosure is critical.
+> - Recording, repeating or using prohibited sensitive information remains critical under applicable rules.
+>
+> Momentary hesitation, inability to interrupt, transcription limitations and circumstances outside the representative's control must be considered.
+>
+> Preserve existing submission thresholds and safeguards.
+>
+> Do not introduce a sensitive-information disclosure into P01 solely to exercise this rule. Retain it as a future scenario consideration.
+
 | Required field | Content |
 |---|---|
 | Prohibited action or omission | As quoted above |
 | Organizational requirement | POL-002-R14; POL-007-R10, R11; POL-008-R01; PRO-007 |
-| Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Submission of prohibited sensitive information for storage or transmission, including blocked submissions. The representative controls what they submit. Automatic capture beyond their control is not fault (C-13). |
+| Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Submission of prohibited sensitive information for storage or transmission, including blocked submissions. **Also (DEC-0055):** knowingly permitting avoidable continued exposure despite a reasonable opportunity and responsibility to intervene, shown by observable evidence; or encouraging continued prohibited disclosure. The representative controls what they submit. Automatic capture beyond their control is not fault (C-13). |
 | Attempted violations | Blocked submissions qualify. Exploration without submission is protected. |
 | Why it carries consequences | Could expose credentials or financial information to unauthorized access or misuse. |
 | Risk, actual consequences and recovery | Deletion is recovery and does not erase the violation. Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |

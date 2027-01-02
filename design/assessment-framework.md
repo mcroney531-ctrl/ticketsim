@@ -2,9 +2,9 @@
 id: DES-ASMF
 title: Reusable assessment framework
 status: approved framework (DEC-0005, DEC-0011, DEC-0024, DEC-0033 to DEC-0041); layer 2 criteria accepted (DEC-0044)
-version: 1.5.3
+version: 1.6.0
 date: 2026-12-19
-decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043, DEC-0045, DEC-0046]
+decisions: [DEC-0005, DEC-0011, DEC-0015, DEC-0024, DEC-0033, DEC-0035, DEC-0036, DEC-0037, DEC-0038, DEC-0039, DEC-0040, DEC-0041, DEC-0042, DEC-0043, DEC-0045, DEC-0046, DEC-0053, DEC-0055]
 related: [design/competency-framework.md, design/assessment-principles.md, design/evidence-vocabulary.md]
 ---
 
@@ -49,6 +49,28 @@ These are recorded separately and **never collapsed into an overall rating**.
 | **Critical errors** | Material violations, each with separate findings for the violation, the consequence and the recovery | One finding per rule (§9). Not a classification. | DEC-0038 §9 |
 | **Assistance and recovery** | The context in which performance happened: what help was given, and what errors were made and corrected | Descriptive. Categories in §6 and §7. | DEC-0038 §5–6 |
 | **Evidence limitations** | What couldn't be observed or reliably concluded: transcript gaps, unresolved contradictions, modality limits | Descriptive. It explains any *Insufficient evidence* findings. | DEC-0036, DEC-0038 §8 |
+
+**During-call requirements and after-call work (DEC-0055).** Approved wording:
+
+> Establish a reusable assessment principle distinguishing during-call requirements from permissible after-call work (ACW).
+>
+> During-call requirements include actions that:
+> - Materially affect the member's outcome or protection.
+> - Require member participation, clarification or authorization.
+> - Enable accurate communication of the resolution or next steps.
+> - Are explicitly required by policy before the conversation ends.
+>
+> After-call work may include administrative activities that document, supplement or finalize an established course of action without materially changing the member's outcome or communicated expectations.
+>
+> A guiding question for scenario design:
+>
+> "If the representative never completed this action after hanging up, would the member's situation, protection or communicated expectations materially change?"
+>
+> Individual policies may establish specific exceptions.
+>
+> Do not automatically classify permissible ACW as delayed execution.
+>
+> Recognize after-call recovery independently. Preserve any established critical finding, actual outcome and prevented consequences.
 
 The full internal assessment is kept. Learner-facing coaching is selective and prioritized, and findings that aren't shown are still retained (DEC-0038 §10).
 

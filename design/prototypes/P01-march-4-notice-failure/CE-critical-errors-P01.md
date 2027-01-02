@@ -2,11 +2,11 @@
 id: P01-CE
 title: P01 critical-error applicability and crosswalk
 status: for independent review
-version: 1.2.0
+version: 1.3.0
 date: 2027-01-02
 prepared_by: Claude
-basis: design/critical-error-framework.md; C-system-inventory.md; SER; D2 v2.8.0; P01-KB-4
-decisions: [DEC-0052, DEC-0053, DEC-0054]
+basis: design/critical-error-framework.md; C-system-inventory.md; SER; D2 v2.9.0; P01-KB-4
+decisions: [DEC-0052, DEC-0053, DEC-0054, DEC-0055]
 ---
 
 # P01 critical errors: what can actually happen
@@ -38,7 +38,7 @@ decisions: [DEC-0052, DEC-0053, DEC-0054]
 
 **Knowledge base:** P01-KB-4 publishes the mandatory hold (POL-002-R22) and both deadlines (POL-008-R06), so CE-04 and CE-09 are assessable on it. They aren't assessable on P01-KB-3, which says "may".
 
-**Recheck for DEC-0054:** the count is unchanged. Jordan can verify and wants to opt out, so the assistance pathway and the "uncertain" and "wishes to renew" cases don't arise. A volunteered code or card number isn't part of the persona, so CE-06 stays technical only.
+**Recheck for DEC-0054:** the count is unchanged. Jordan can verify and wants to opt out, so the assistance pathway and the "uncertain" and "wishes to renew" cases don't arise. A volunteered code or card number isn't part of the persona, so CE-06 stays technical only, including its failure-to-intervene provision. No disclosure is added to P01 to exercise it (DEC-0055).
 
 ### Mainly for future scenarios
 CE-02's unregistered-method provision, CE-06 (payment calls), CE-01 and CE-03 beyond permissions, CE-10 adjustments.
@@ -50,7 +50,7 @@ CE-02's unregistered-method provision, CE-06 (payment calls), CE-01 and CE-03 be
 | CE-01 | POL-007-R01–R03, R06, R11 | JUD-03, EXE-01 | EV-02, EV-04 | Timestamped conversation turns; verification result |
 | CE-02 | POL-007-R01, R04, R05, R08 | JUD-03, EXE-01 | EV-02, EV-03 | Verification sends; every submitted action with verification state at that moment |
 | CE-03 | POL-007-R02, R06, R09 | EXE-01, JUD-03 | EV-20 | Email update submitted and result; consent or refusal in the conversation |
-| CE-04 | POL-001-R10; POL-002-R22; POL-008-R06; PRO-003 | RES-02, RES-03, JUD-04, EXE-01 | EV-09, EV-10, EV-16, EV-24; TF-03 | Notice history view; hold submission and result; **`conversation_ended`**; hold state at closure |
+| CE-04 | POL-001-R10; POL-002-R22; POL-008-R06; PRO-003 | RES-02, RES-03, JUD-04, EXE-01 | EV-09, EV-10, EV-16, EV-24; TF-03 | Notice history view; hold submission and result; **`conversation_ended`**; hold state at `conversation_ended` and at `interaction_closed` |
 | CE-05 | POL-001-R08; POL-002-R19, R24; ORG-003-R06, R10 | COM-03, JUD-03 | EV-27, EV-29 | Conversation turns |
 | CE-06 | POL-002-R14; POL-007-R10, R11; POL-008-R01; PRO-007 | EXE-02 | EV-23, EV-36 | Saved content of note and referral |
 | CE-07 | POL-008-R01; PRO-007 | EXE-02 | EV-23, EV-36 | Saved content compared with the event log and end state; save times |

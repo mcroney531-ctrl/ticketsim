@@ -2,7 +2,7 @@
 id: DES-ASMT
 title: Assessment design principles (consolidated)
 status: draft
-version: 0.11.0
+version: 0.12.0
 ---
 
 # Assessment design principles
@@ -49,6 +49,7 @@ This file collects the approved assessment principles in one place. It is **not*
 | A40 | **Downstream behaviors** that can't be assessed independently are *Insufficient evidence*, with the reason and originating shortfall. Task fulfillment is separate. | DEC-0045, DEC-0046 |
 | A41 | **System state or enforcement alone isn't skill.** No artificial confirmations or narration. | DEC-0045, DEC-0046 |
 | A42 | **No expectation rests on unpublished or missing guidance.** | DEC-0046 |
+| A43 | **After-call work.** During-call requirements are distinct from permissible after-call work, which isn't automatically delayed execution. Guiding question and definitions: DES-ASMF §2. | DEC-0055 |
 | A35 | **Layer 2 criteria** for all 22 behaviors are in `design/behavior-criteria.md`. *Not applicable* and *Insufficient evidence* are inherited unless a behavior has its own guidance. | DEC-0041 |
 | A33 | **Accountability follows the required outcome; attribution to a behavior follows the evidence.** A wrong pathway produces an originating shortfall plus an unfulfilled task, with the missing action linked to it. It isn't automatically a second behavioral shortfall. | DEC-0039 |
 | A31 | **Critical errors** are a separate dimension, written as fully specified rules. They aren't offset or automatically erased by recovery. No pass/fail. | DEC-0038 §9 |
