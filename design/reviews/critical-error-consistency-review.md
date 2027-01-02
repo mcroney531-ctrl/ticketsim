@@ -1,7 +1,7 @@
 ---
 id: REV-CE
 title: Critical errors — consistency review
-status: Y-1 and Y-2 resolved (DEC-0055); §8 for final independent review
+status: closed (DEC-0056)
 date: 2026-12-31
 prepared_by: Claude
 ---
@@ -121,3 +121,7 @@ POL-002-R22 states the hold as a "must", then lists the member who explicitly wi
 
 ### Material contradictions
 **One, outside P01 (Z-1).** DEC-0055 says *repeating* prohibited sensitive information "remains critical under applicable rules". No rule's trigger covers repeating it aloud: CE-06 triggers on submission, or on permitting or encouraging disclosure. Recording (CE-06) and using it in place of verification (CE-02) are covered. P01 doesn't exercise it.
+
+## 9. Closing (DEC-0056)
+
+Z-1 is resolved: CE-06 now covers repeating prohibited sensitive information aloud. TF-03 lists the action and `conversation_ended` timestamps, and TF-04's "timestamps" entry now names the same two. No contradiction remains open.

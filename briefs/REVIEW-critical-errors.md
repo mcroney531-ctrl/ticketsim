@@ -1,14 +1,14 @@
 ---
 id: BRIEF-REV-CE
 title: Final review brief — critical errors and P01-KB-4
-status: for final independent review (GPT) and owner acceptance
+status: closed — milestone accepted (DEC-0056)
 date: 2027-01-02
 prepared_by: Claude
 ---
 
 # Final review brief: critical errors
 
-**The milestone is pending independent review and owner acceptance.**
+**The milestone is accepted and closed (DEC-0056).**
 
 | File | What to check |
 |---|---|
@@ -30,5 +30,5 @@ prepared_by: Claude
 | `D2-…` (v2.9.0), `L3-…` (v1.5.0), `CE-critical-errors-P01.md` (v1.3.0) | TF-03 and TF-04, referral supplements, crosswalk |
 | `design/reviews/critical-error-consistency-review.md` §8 | Final dependency review, Z-1 |
 
-## Needed for acceptance
-Independent review and owner acceptance. Z-1 is outside P01 and can be settled or deferred.
+## Outcome
+Accepted after GPT's review of `eccf302`, with two corrections (DEC-0056).

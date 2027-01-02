@@ -1,7 +1,7 @@
 ---
 id: DEC-0054
 title: Critical-error final decisions (POL-007 §4.4, protective holds, verification assistance, deadlines, consequences, P01-KB-4)
-status: accepted (decisions); documentation pending independent review and owner acceptance
+status: accepted (decisions); documentation accepted (DEC-0056)
 date: 2027-01-02
 decided_by: Project owner (with GPT)
 category: policy; system requirements; critical errors; release

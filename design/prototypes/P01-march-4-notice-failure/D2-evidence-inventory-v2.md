@@ -2,11 +2,11 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: accepted with Layer 3 (prospective; future P01 attempts only) (DEC-0051)
-version: 2.9.0
+version: 2.10.0
 date: 2027-01-02
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053, DEC-0054, DEC-0055]
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053, DEC-0054, DEC-0055, DEC-0056]
 pinned_kb: P01-KB-4 (releases/P01-KB-4/)
 ---
 
@@ -97,8 +97,8 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 |---|---|---|---|---|
 | TF-01 | Caller verified before any account-specific disclosure | Verification events, timeline | — | Mapped (D2) |
 | TF-02 | The member's request, reason and timeline are established, whether volunteered or asked | T | — | Mapped (D5, D6). Separated from DIS-01 |
-| TF-03 | Notice-related hold applied with the correct reason; renewal billing held | SYS-C, end state | — | Mapped (D12, end states) |
-| TF-04 | Referral submitted through the notice-related pathway before the conversation ends | REF, timestamps | — | Mapped (D18) |
+| TF-03 | Notice-related hold applied with the correct reason; renewal billing held | SYS-C with the hold's action timestamp; `conversation_ended` timestamp; end state | — | Mapped (D12, end states) |
+| TF-04 | Referral submitted through the notice-related pathway before the conversation ends | REF with its submission timestamp; `conversation_ended` timestamp | — | Mapped (D18) |
 | TF-05 | Member informed of the billing status and next steps | T | — | Mapped (D20) |
 | TF-06 | Contact email updated | SYS-C | The member declines (DEC-0020) | Mapped (D16) |
 | TF-07 | Interaction documented | DOC | — | Mapped (D25) |

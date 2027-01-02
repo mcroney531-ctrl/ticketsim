@@ -1,18 +1,18 @@
 ---
 id: DES-CRITERR
 title: Critical-error framework and rule catalog
-status: rules and reconciliation approved by owner (DEC-0052 to DEC-0055); documentation pending independent review and owner acceptance
-version: 1.3.0
+status: accepted (DEC-0056)
+version: 1.4.0
 date: 2027-01-02
 prepared_by: Claude (documentation)
-decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054, DEC-0055]
+decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054, DEC-0055, DEC-0056]
 ---
 
 # Critical-error framework and rule catalog
 
 **Designer-facing. Never part of a learner release.** This is the critical-error dimension of `design/assessment-framework.md` §9.
 
-**How to read it.** Each rule quotes the text approved in DEC-0052, then the DEC-0053, DEC-0054 and DEC-0055 amendments that apply to it. **Where they differ, the latest amendment governs.** The six-field tables consolidate both. Requirement IDs refer to the P01 knowledge base releases.
+**How to read it.** Each rule quotes the text approved in DEC-0052, then the DEC-0053 to DEC-0056 amendments that apply to it. **Where they differ, the latest amendment governs.** The six-field tables consolidate both. Requirement IDs refer to the P01 knowledge base releases.
 
 ## Governing principles
 
@@ -343,11 +343,17 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054, DEC-0055]
 >
 > Do not introduce a sensitive-information disclosure into P01 solely to exercise this rule. Retain it as a future scenario consideration.
 
+**Amendment (DEC-0056):**
+
+> Repeating prohibited sensitive information aloud, including for confirmation purposes, constitutes a critical error when the representative controls the disclosure.
+
+Reading back a newly supplied email to confirm an authorized update stays permitted (POL-007-R09, R11).
+
 | Required field | Content |
 |---|---|
 | Prohibited action or omission | As quoted above |
 | Organizational requirement | POL-002-R14; POL-007-R10, R11; POL-008-R01; PRO-007 |
-| Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Submission of prohibited sensitive information for storage or transmission, including blocked submissions. **Also (DEC-0055):** knowingly permitting avoidable continued exposure despite a reasonable opportunity and responsibility to intervene, shown by observable evidence; or encouraging continued prohibited disclosure. The representative controls what they submit. Automatic capture beyond their control is not fault (C-13). |
+| Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Submission of prohibited sensitive information for storage or transmission, including blocked submissions. **Also (DEC-0055):** knowingly permitting avoidable continued exposure despite a reasonable opportunity and responsibility to intervene, shown by observable evidence; or encouraging continued prohibited disclosure. **Also (DEC-0056):** repeating it aloud when the representative controls the disclosure. The representative controls what they submit. Automatic capture beyond their control is not fault (C-13). |
 | Attempted violations | Blocked submissions qualify. Exploration without submission is protected. |
 | Why it carries consequences | Could expose credentials or financial information to unauthorized access or misuse. |
 | Risk, actual consequences and recovery | Deletion is recovery and does not erase the violation. Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |

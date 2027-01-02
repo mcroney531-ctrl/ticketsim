@@ -1,7 +1,7 @@
 ---
 id: DEC-0055
 title: After-call work and task fulfillment; failure to intervene during sensitive disclosure; connecting wording approved
-status: accepted (decisions); critical-error milestone pending final independent review and owner acceptance
+status: accepted (decisions); critical-error milestone accepted (DEC-0056)
 date: 2027-01-02
 decided_by: Project owner (with GPT)
 category: assessment framework (task fulfillment); critical errors

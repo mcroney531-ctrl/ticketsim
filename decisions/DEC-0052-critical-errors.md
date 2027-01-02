@@ -1,10 +1,11 @@
 ---
 id: DEC-0052
 title: Critical-error framework and rules CE-01 to CE-10
-status: accepted (rules and principles); documentation pending independent review
+status: accepted (rules and principles); documentation accepted (DEC-0056)
 date: 2026-12-31
 decided_by: Project owner (with GPT), critical-error design working session
 category: assessment framework (critical-error dimension)
+amended_by: [DEC-0053, DEC-0054, DEC-0055, DEC-0056]
 affects: [DES-CRITERR, DES-ASMF, P01-CE, DES-BMAP]
 ---
 

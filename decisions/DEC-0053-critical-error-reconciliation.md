@@ -1,7 +1,7 @@
 ---
 id: DEC-0053
 title: Critical-error reconciliation (C-1 to C-15)
-status: accepted (resolutions); documentation pending independent review and owner acceptance
+status: accepted (resolutions); documentation accepted (DEC-0056)
 date: 2026-12-31
 decided_by: Project owner (with GPT), following independent review of 5f4a92f
 category: critical errors; system requirements; policy

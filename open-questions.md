@@ -72,13 +72,6 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-044 | Specification | **Bronze selection vs. exchange.** What are the rules for selecting games? How does selecting a game differ from exchanging one? | ORG-002, POL-004 | Owner + GPT |
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
-## DS-13 — Critical errors
-*`design/reviews/critical-error-consistency-review.md` §8*
-
-| ID | Type | Question | Blocks | Resolver |
-|---|---|---|---|---|
-| OQ-094 | Concern | Z-1: no rule's trigger covers repeating prohibited sensitive information aloud, though DEC-0055 calls it critical | Future scenarios (not P01) | Owner + GPT |
-
 ## DS-8 — Simulation and evaluation design
 
 *design/, architecture/*
@@ -166,3 +159,4 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-091 | Escalation when unverified; deadline wording | DEC-0054 |
 | OQ-092 | Task fulfillment for after-call completion | DEC-0055 |
 | OQ-093 | Failure to intervene on volunteered information | DEC-0055 (CE-06 extended) |
+| OQ-094 | Repeating sensitive information aloud | DEC-0056 (CE-06) |

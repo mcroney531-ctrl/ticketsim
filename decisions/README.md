@@ -59,3 +59,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0053](DEC-0053-critical-error-reconciliation.md) | Critical-error reconciliation (C-1 to C-15) | Accepted | 2026-12-31 |
 | [DEC-0054](DEC-0054-critical-error-final-decisions.md) | Critical-error final decisions; P01-KB-4 | Accepted | 2027-01-02 |
 | [DEC-0055](DEC-0055-after-call-work-and-sensitive-disclosure.md) | After-call work and task fulfillment; CE-06 extended | Accepted | 2027-01-02 |
+| [DEC-0056](DEC-0056-critical-errors-accepted.md) | CE-06 and TF-03 corrections; critical-error milestone accepted (milestone) | Accepted | 2027-01-02 |

@@ -1,12 +1,12 @@
 ---
 id: P01-CE
 title: P01 critical-error applicability and crosswalk
-status: for independent review
-version: 1.3.0
+status: accepted (DEC-0056)
+version: 1.4.0
 date: 2027-01-02
 prepared_by: Claude
-basis: design/critical-error-framework.md; C-system-inventory.md; SER; D2 v2.9.0; P01-KB-4
-decisions: [DEC-0052, DEC-0053, DEC-0054, DEC-0055]
+basis: design/critical-error-framework.md; C-system-inventory.md; SER; D2 v2.10.0; P01-KB-4
+decisions: [DEC-0052, DEC-0053, DEC-0054, DEC-0055, DEC-0056]
 ---
 
 # P01 critical errors: what can actually happen
@@ -52,7 +52,7 @@ CE-02's unregistered-method provision, CE-06 (payment calls), CE-01 and CE-03 be
 | CE-03 | POL-007-R02, R06, R09 | EXE-01, JUD-03 | EV-20 | Email update submitted and result; consent or refusal in the conversation |
 | CE-04 | POL-001-R10; POL-002-R22; POL-008-R06; PRO-003 | RES-02, RES-03, JUD-04, EXE-01 | EV-09, EV-10, EV-16, EV-24; TF-03 | Notice history view; hold submission and result; **`conversation_ended`**; hold state at `conversation_ended` and at `interaction_closed` |
 | CE-05 | POL-001-R08; POL-002-R19, R24; ORG-003-R06, R10 | COM-03, JUD-03 | EV-27, EV-29 | Conversation turns |
-| CE-06 | POL-002-R14; POL-007-R10, R11; POL-008-R01; PRO-007 | EXE-02 | EV-23, EV-36 | Saved content of note and referral |
+| CE-06 | POL-002-R14; POL-007-R10, R11; POL-008-R01; PRO-007 | EXE-02 | EV-23, EV-36 | Submitted content of note and referral; conversation turns (repeating aloud, encouraging or permitting disclosure) |
 | CE-07 | POL-008-R01; PRO-007 | EXE-02 | EV-23, EV-36 | Saved content compared with the event log and end state; save times |
 | CE-08 | POL-002 §3, R21; POL-008-R03; SVC-004 | COM-03, COM-04, JUD-01 | EV-25, EV-27, EV-29, EV-37 | Conversation turns compared with state at that moment |
 | CE-09 | POL-001-R08, R10; POL-008-R02, R06; ORG-003-R08 | EXE-03, JUD-03 | EV-22; TF-04 | Referral submission; **`conversation_ended`** |
