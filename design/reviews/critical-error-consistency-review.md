@@ -1,7 +1,7 @@
 ---
 id: REV-CE
 title: Critical errors — consistency review
-status: v1.0.0 findings resolved (DEC-0053); §5–§6 for final independent review
+status: X-1 to X-4 resolved (DEC-0054); §7 for final independent review
 date: 2026-12-31
 prepared_by: Claude
 ---
@@ -69,7 +69,7 @@ The approval doesn't say how to record a **suspected** violation that the eviden
 | CE-04 and published policy | Resolved in POL-002 v0.3.0; **in force only once P01-KB-4 is finalized** |
 | Drafted wording still needing approval | The C-8 sentences in POL-002-R22; the proposed POL-007 §4.4; the consequence lines for CE-01, 03, 05, 06 and 08, reworded conditionally under C-12 |
 
-## 6. Material contradictions found (not resolved)
+## 6. Contradictions found on v1.1.0 (all resolved by DEC-0054)
 
 | # | Contradiction |
 |---|---|
@@ -78,3 +78,31 @@ The approval doesn't say how to record a **suspected** violation that the eviden
 | **X-3** | The new R22 obligation applies whatever the member wants. A member who was never notified but **wants** to renew would still have the hold applied. P01's member wants the opposite, so this is deferred as a hypothetical. |
 | **X-4** | CE-04's approved consequence mentions "additional fees". The Blaze charges no late fees (POL-002-R13), so coaching text should not imply one. |
 
+## 7. Final reconciliation (DEC-0054)
+
+| Check | Result |
+|---|---|
+| Ten rules, seven table rows each | Complete. All consequence lines are approved wording (DEC-0053, DEC-0054). |
+| Quoted text | Matches the decision records |
+| Requirement IDs | All defined in P01-KB-4 |
+| Published support | Each critical-error requirement, and 13 main Layer 3 expectations, found in P01-KB-4. Checked by topic, not sentence by sentence. |
+| P01 feasibility | Unchanged: 7 in full, 2 only as blocked attempts, 1 technical only |
+| Layer 3 | 22 behaviors and 66 entries unchanged. One marked addition (EXE-03 deadline), and the new knowledge base pin. |
+| Layer 2, archived packets, historical D, P01-KB-2, P01-KB-3 | Unchanged |
+
+### Open for the owner
+| # | Item |
+|---|---|
+| **Y-1** | **Task fulfillment for after-call recovery.** Deadlines are now explicit, but if a hold or referral is completed after the call, is TF-03 or TF-04 *Fulfilled*, *Partially fulfilled* or *Not fulfilled*? D2 classifies TF-03 by the state "at the end of the interaction", while TF-04 includes the deadline. |
+| **Y-2** | **Failure to intervene when a member volunteers sensitive information.** DEC-0053 held back making it independently critical until §4.4 was approved. §4.4 is now approved, but no decision says it is critical. CE-06 is unchanged: it triggers on submission. P01 doesn't exercise it. |
+
+### Wording in P01-KB-4 that Claude wrote
+Connecting text, not approved sentence by sentence:
+- POL-008-R06: "The conversation ends when you and the member stop talking. The interaction closes when your work on it is finished."
+- POL-002-R22: "If verification cannot be completed, follow POL-007-R08."
+- POL-007-R08: the lead-in "Use the restricted verification assistance pathway:".
+- PRO-001: "If they do, invalidate that code…", adapted from the approved R10 addition.
+- Cross-references to POL-008-R06 in POL-001, PRO-003, PRO-004 and PRO-007.
+
+### Noted, outside P01
+POL-002-R22 states the hold as a "must", then lists the member who explicitly wishes to renew as following the renewal procedure. Read together they work. The detailed procedure is deferred (DEC-0054).

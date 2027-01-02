@@ -1,7 +1,7 @@
 ---
 id: BRIEF-POL-007-4.4
 title: Proposed POL-007 §4.4 wording, for owner approval
-status: PROPOSED; not approved; not in any release
+status: closed — approved with refinements (DEC-0054); published as POL-007-R10 and R11 in P01-KB-4. The text below is the original proposal.
 date: 2026-12-31
 prepared_by: Claude
 related: [DEC-0053 C-13, OQ-046]

@@ -1,27 +1,26 @@
 ---
 id: BRIEF-REV-CE
-title: Independent review brief — critical errors
-status: for independent review
-date: 2026-12-31
+title: Final review brief — critical errors and P01-KB-4
+status: for final independent review (GPT) and owner acceptance
+date: 2027-01-02
 prepared_by: Claude
 ---
 
-# Independent review brief: critical errors
+# Final review brief: critical errors
 
-The rules (DEC-0052) and C-1 to C-15 (DEC-0053) are approved. **The milestone is pending independent review and owner acceptance.**
+**The milestone is pending independent review and owner acceptance.**
 
 | File | What to check |
 |---|---|
-| `decisions/DEC-0053-critical-error-reconciliation.md` | Resolutions as received |
-| `design/critical-error-framework.md` (v1.1.0) | Amendments and six-field tables |
-| `design/prototypes/P01-march-4-notice-failure/CE-critical-errors-P01.md` (v1.1.0) | Revised feasibility |
-| `kb/policies/POL-002-…` (v0.3.0) | R22: the approved sentence, plus Claude's C-8 wording |
-| `briefs/PROPOSED-POL-007-4.4.md` | **Needs owner approval** |
-| `releases/candidates/P01-KB-4/` | Candidate only |
-| `architecture/system-enforcement-requirements.md` | SER-09, SER-10, PDR-01 |
-| `design/reviews/critical-error-consistency-review.md` | §5 reconciliation, §6 X-1 to X-4 |
+| `decisions/DEC-0054-critical-error-final-decisions.md` | Decisions as received |
+| `design/critical-error-framework.md` (v1.2.0) | Amendments, six required fields, consequence wording |
+| `design/prototypes/P01-march-4-notice-failure/CE-critical-errors-P01.md` (v1.2.0) | Feasibility and crosswalk |
+| `releases/P01-KB-4/` | Pinned release and manifest |
+| `kb/` POL-001, POL-002, POL-007, POL-008, PRO-001, PRO-003, PRO-004, PRO-007 | Amendments |
+| `architecture/system-enforcement-requirements.md` | SER-09 to SER-12, PDR-01 |
+| `design/prototypes/.../L3-assessment-criteria.md` (v1.4.0), `D2-…` (v2.8.0) | Deadline note, new pin |
+| `design/reviews/critical-error-consistency-review.md` §7 | Verification, Y-1, Y-2, wording Claude wrote |
 
-## Needed before acceptance
-1. Approve or change the POL-007 §4.4 proposal, which lets P01-KB-4 be finalized.
-2. Approve the C-8 sentences in POL-002-R22.
-3. Decide X-1 and X-2, or defer them.
+## Needed for acceptance
+1. Decide Y-1 and Y-2, or defer them.
+2. Accept or change the listed connecting wording. A change to P01-KB-4 means a new release.

@@ -6,6 +6,7 @@ date: 2026-12-31
 decided_by: Project owner (with GPT), following independent review of 5f4a92f
 category: critical errors; system requirements; policy
 resolves: [OQ-087, OQ-088, OQ-089, REV-CE C-1 to C-15]
+amended_by: [DEC-0054 (deadline wording, consequence wording)]
 amends: [DEC-0052 (rule text, categories, outcomes, triggers), DEC-0038 §9 (categories)]
 affects: [DES-CRITERR, P01-CE, SER, P01-C, P01-D2, POL-002, REL-P01-KB-4, DES-ASMF]
 ---

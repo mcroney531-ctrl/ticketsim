@@ -55,7 +55,7 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-046 | Specification | **The rest of POL-007.** V-1 to V-3 were decided in DEC-0017. Still open: V-2 details (verification interface, code expiry, retries, how a registered method is chosen); V-4 alternative process when verification fails; V-5 third parties; V-6 protecting information during a conversation; V-7 verification for portal requests. | POL-007, PRO-001 | Owner + GPT |
+| OQ-046 | Specification | **The rest of POL-007.** V-1 to V-3: DEC-0017. V-4 principle and V-6: DEC-0054. Still open: V-2 details (interface, code expiry, retries); V-4 detailed assistance procedure and available alternative methods; V-5 third parties; V-7 portal verification. | POL-007, PRO-001 | Owner + GPT |
 | OQ-055 | Specification | **Changes to registered verification methods.** Is a verification method changed when the email is updated (DEC-0020)? Can the new address receive verification codes? This is a separate security decision. Interim (DEC-0026 §4): updating the contact email does not change verification methods. | POL-007-R09, SER-07 | Owner |
 | OQ-007 | Specification | **Opt-out channels.** Who may opt out was decided in DEC-0017 (account holder only). Still open: whether email, voicemail or messages to staff count as opt-out requests. | POL-001-R05 | Owner |
 
@@ -73,12 +73,12 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-045 | Specification | **Pricing.** Prices by product and seating area. The only figure so far is the illustrative $3,000 example in P2-2. | ORG-002, scenarios | Owner |
 
 ## DS-13 — Critical errors
-*`design/reviews/critical-error-consistency-review.md` §6*
+*`design/reviews/critical-error-consistency-review.md` §7*
 
 | ID | Type | Question | Blocks | Resolver |
 |---|---|---|---|---|
-| OQ-090 | Specification | Approve POL-007 §4.4 and the C-8 wording in POL-002-R22 | P01-KB-4; acceptance | Owner |
-| OQ-091 | Concern | X-1 (gate blocks escalation when verification fails) and X-2 (deadline wording) | Acceptance | Owner + GPT |
+| OQ-092 | Specification | Y-1: task-fulfillment classification when a hold or referral is completed after the conversation ends | Acceptance | Owner + GPT |
+| OQ-093 | Concern | Y-2: is failing to intervene on volunteered sensitive information independently critical? | Future scenarios | Owner + GPT |
 
 ## DS-8 — Simulation and evaluation design
 
@@ -163,3 +163,5 @@ P01 design validation is complete (DEC-0031), and the pause on broader policy wo
 | OQ-087 | CRM capability gaps | DEC-0053 |
 | OQ-088 | Rule boundaries and wording | DEC-0053 |
 | OQ-089 | Confirmations | DEC-0053 |
+| OQ-090 | POL-007 §4.4 and no-separate-consent wording | DEC-0054 |
+| OQ-091 | Escalation when unverified; deadline wording | DEC-0054 |

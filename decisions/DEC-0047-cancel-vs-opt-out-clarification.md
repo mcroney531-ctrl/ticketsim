@@ -7,6 +7,7 @@ decided_by: Project owner
 category: policy clarification; release
 resolves: [OQ-082]
 amends: [DEC-0046 (release tag deferred)]
+amended_by: [DEC-0054 (future P01 attempts use P01-KB-4)]
 affects: [POL-001, REL-P01-KB-3, P01-D2]
 ---
 
