@@ -2,7 +2,7 @@
 id: PRO-004
 title: Referring a Request for Review
 status: draft
-version: 0.2.0
+version: 0.3.0
 owner: Member Services Supervisor
 implements: [ORG-003-R08, R09, R10, POL-001 §7, POL-008-R02, R04]
 ---
@@ -36,7 +36,7 @@ DRAFTING NOTE (remove before approval of document text)
 | Time-sensitive? | Flag for expedited review if urgency **remains** after your actions. For example, a charge is still scheduled, or a game is coming up. If a hold has already removed the urgency, you do not need to flag it. Either way, note the original urgency and what you did about it (POL-008-R04). On the standard late opt-out pathway, note any request for a temporary hold. |
 | Preferred contact method | How the member wants to receive follow-up |
 
-**Submit before ending the interaction** (POL-008-R02).
+**Submit before ending the conversation** (POL-008-R02, R06).
 
 ## Close the conversation
 
@@ -49,4 +49,4 @@ Use SVC-004. Tell the member:
 
 Confirm they understand, and answer any remaining questions. Don't promise or imply an outcome, and don't give the internal review target as a resolution date.
 
-Then document the interaction (PRO-007).
+Then document the interaction before you close it (PRO-007).

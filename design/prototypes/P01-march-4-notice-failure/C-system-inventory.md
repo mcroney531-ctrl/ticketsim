@@ -22,6 +22,7 @@ This inventory lists the information and behavior the representative needs. The 
 | Action | Who | Behavior | Enforcement |
 |---|---|---|---|
 | Send verification code | Rep | Goes to a registered method only | System-enforced (approved rule) |
+| Invalidate a code and issue a replacement | Rep | The old code stops working. The replacement goes to a registered method only. | System-enforced (SER-11, DEC-0054) |
 | **Initiate a notice-related hold** | Rep | The rep chooses a reason (*delivery failed* / *successful delivery cannot be verified*). The system checks it against the notice history. If supported, the hold is applied to the renewal and all its billing (DEC-0026 §7). If not, the action is **blocked with an explanation**. | Hybrid (DEC-0015). Attempted and completed actions are both logged. |
 | Request a temporary hold or expedited review | Rep, inside a referral | Recorded as a request only. No hold is applied. | System-enforced, since only supervisors apply these holds (DEC-0015) |
 | Apply or release a standard-pathway or standing-related hold | Supervisor | Not available to the rep | System-enforced |

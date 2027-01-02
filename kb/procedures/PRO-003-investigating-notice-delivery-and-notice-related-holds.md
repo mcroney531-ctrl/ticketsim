@@ -2,7 +2,7 @@
 id: PRO-003
 title: Investigating Notice Delivery and Initiating a Notice-Related Hold
 status: draft
-version: 0.2.0
+version: 0.3.0
 owner: Member Services Supervisor
 implements: [POL-001-R08, R10, R12, POL-002-R21, R22]
 ---
@@ -57,7 +57,7 @@ DRAFTING NOTE (remove before approval of document text)
    - Confirm the account shows the renewal and billing on hold.
 6. **Update outdated contact information if relevant.** If the notice went to an address the member no longer uses, offer to update their email (PRO-009). The update does not change the delivery status of the notice already sent, and it does not affect the hold.
 7. **Tell the member where things stand.** Explain the hold, or the current billing status, using SVC-004.
-8. **Submit the referral** before you end the call (PRO-004), and **document the interaction** (PRO-007).
+8. **Submit the referral** before you end the conversation (PRO-004), and **document the interaction** before you close it (PRO-007, POL-008-R06).
 
 ## Remember
 

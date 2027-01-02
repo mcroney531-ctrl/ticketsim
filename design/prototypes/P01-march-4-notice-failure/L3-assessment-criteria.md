@@ -2,12 +2,12 @@
 id: P01-L3
 title: P01 scenario-specific assessment criteria (assessment layer 3)
 status: documented; contextualizations approved by owner in the working session (DEC-0048), refined by DEC-0049 to DEC-0051; accepted by owner after independent review (DEC-0051)
-version: 1.3.0
-date: 2026-12-31
+version: 1.4.0
+date: 2027-01-02
 prepared_by: Claude (documentation and reconciliation only)
-pinned_kb: P01-KB-3 (releases/P01-KB-3/), approved for prototype use only (DEC-0046, DEC-0047)
+pinned_kb: P01-KB-4 (releases/P01-KB-4/), approved for prototype use only (DEC-0054)
 source: design/reviews/sources/TicketSim-P01-Layer-3-Working-Session.md
-decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051]
+decisions: [DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0054]
 ---
 
 # P01 assessment criteria (Layer 3)
@@ -19,7 +19,7 @@ These criteria put the approved classifications (`design/assessment-framework.md
 **How to read each behavior**
 - The text under each heading is the **approved working-session wording**, except where marked **[Approved replacement]**. Paragraphs marked **[Approved addition]** were approved after the session. Each mark names its decision. The archived packet keeps the original wording.
 - In the working-session text, "I'd" and "we" are the owner and GPT speaking. Example utterances and suggested questions are not scripts.
-- The block marked **Traceability** is Claude's designer annotation, not approved wording. **EV** and **K** numbers come from `D2-evidence-inventory-v2.md` (§1 and §5). Guidance references are to P01-KB-3. Evidence codes are in `design/evidence-vocabulary.md`.
+- The block marked **Traceability** is Claude's designer annotation, not approved wording. **EV** and **K** numbers come from `D2-evidence-inventory-v2.md` (§1 and §5). Guidance references are to P01-KB-4. Evidence codes are in `design/evidence-vocabulary.md`.
 
 **Universal rules that apply throughout** (not restated per behavior): the five classifications; *Not applicable* and *Insufficient evidence* with a stated reason and, where known, the originating shortfall; attribution to the earliest shortfall the evidence supports; no multiplied penalties; reasonably available information only; system state alone is not skill; task fulfillment recorded separately (TF-01 to TF-07 in D2); errors and recovery; no expectation on unpublished guidance. **Critical errors, scoring and coaching are not part of this document.**
 
@@ -568,11 +568,13 @@ And we retain our attribution rules:
 
 Each assesses a distinct contribution to the same operational outcome.
 
+**[Approved addition, DEC-0054]** The referral is due before the conversation ends; documentation is completed before the interaction closes (POL-008-R06). After-call recovery is recognized without erasing the original timing failure. Unexpected disconnections must account for reasonable opportunity, authority and control.
+
 > **Traceability** (annotation)
 > - **Opportunity:** Core
 > - **D2 evidence:** EV-22
 > - **Information:** K16–K18
-> - **Published guidance:** POL-008-R02; PRO-004
+> - **Published guidance:** POL-008-R02, R06; PRO-004
 > - **Evidence sources:** REF with timestamps
 > - **Limit on conclusions:** The supervisor's handling is not simulated.
 

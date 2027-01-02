@@ -2,12 +2,12 @@
 id: POL-001
 title: Membership Agreements & Renewals
 status: proposed           # business rules approved (DEC-0002, refined by DEC-0009, DEC-0010); document text under review
-version: 0.4.0
+version: 0.4.1
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-002, ORG-003, POL-002, POL-003, POL-006, POL-007, POL-008]
-decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016, DEC-0020, DEC-0023, DEC-0047]
+decisions: [DEC-0002, DEC-0004, DEC-0009, DEC-0010, DEC-0012, DEC-0014, DEC-0015, DEC-0016, DEC-0020, DEC-0023, DEC-0047, DEC-0054]
 ---
 
 <!--
@@ -223,8 +223,8 @@ Some renewal requests require a supervisor's decision, including late opt-outs (
 2. Investigates the account and the notice delivery history to determine which review pathway applies (R08, R10).
 3. Gathers the facts the decision depends on: the member's request and reasons, the relevant dates and what the account record shows.
 4. Takes any standard action the pathway allows, such as initiating a notice-related hold (POL-002-R22). On the standard late opt-out pathway, the representative may request an expedited review and a temporary hold (R08).
-5. Submits the referral before closing the interaction. The referral states the member's need, the representative's findings, any unresolved questions and the decision being requested (ORG-003). Time-sensitive requests are flagged for expedited review (POL-008).
-6. Documents the interaction on the account (POL-008).
+5. Submits the referral before ending the conversation (POL-008-R06). The referral states the member's need, the representative's findings, any unresolved questions and the decision being requested (ORG-003). Time-sensitive requests are flagged for expedited review (POL-008).
+6. Documents the interaction on the account before closing the interaction (POL-008-R06).
 7. Tells the member what happens next:
    - who will review the request
    - the current billing status
@@ -260,6 +260,7 @@ Follow-up and review standards are set out in POL-008.
 | | | **R08** links to the POL-002 review pathway and billing treatment (P2-7, P2-8). | No (cross-reference) |
 | | | **R02, R11** refer to the POL-002 payment terms. | No |
 | | | **Section 7** updated for pathway investigation, holds and billing status. Still proposed. | — |
+| 0.4.1 | 2027-01-02 | Section 7 deadlines aligned with POL-008-R06 (DEC-0054). | No (clarification) |
 | 0.4.0 | 2026-12-25 | Scope: a request to "cancel" is clarified as current membership or upcoming renewal (DEC-0047). | Yes (guidance added) |
 | 0.3.1 | 2026-12-15 | R12 clarifies that a portal copy alone is not delivery (DEC-0023) and that an email update does not retroactively change delivery status (DEC-0020). | No (clarification) |
 | 0.3.0 | 2026-12-15 | **R12** added: delivery channels and delivery statuses (DEC-0014). | Yes (rule added) |

@@ -57,3 +57,4 @@ Each record captures the question, the decision, rationale, who decided and when
 | [DEC-0051](DEC-0051-layer3-accepted.md) | M-1, M-2; Layer 3 accepted and closed (milestone) | Accepted | 2026-12-31 |
 | [DEC-0052](DEC-0052-critical-errors.md) | Critical-error framework and rules CE-01 to CE-10 | Accepted | 2026-12-31 |
 | [DEC-0053](DEC-0053-critical-error-reconciliation.md) | Critical-error reconciliation (C-1 to C-15) | Accepted | 2026-12-31 |
+| [DEC-0054](DEC-0054-critical-error-final-decisions.md) | Critical-error final decisions; P01-KB-4 | Accepted | 2027-01-02 |

@@ -2,12 +2,12 @@
 id: POL-008
 title: Member Service & Documentation Standards
 status: draft              # partial: referral and follow-up standards approved (DEC-0016); documentation content open
-version: 0.3.0
+version: 0.4.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [ORG-003, POL-001, POL-002]
-decisions: [DEC-0016, DEC-0021, DEC-0022, DEC-0033]
+decisions: [DEC-0016, DEC-0021, DEC-0022, DEC-0033, DEC-0054]
 ---
 
 <!--
@@ -53,13 +53,13 @@ Other policies add their own documentation requirements. For example, a member's
 ### 2.2 Referrals and follow-up
 
 **POL-008-R02 — Referral timing.**
-Submit any referral for review before you close the interaction. The required content of a referral is set out in ORG-003-R09.
+Submit any referral for review before you end the conversation (R06). The required content of a referral is set out in ORG-003-R09.
 
 **POL-008-R03 — Follow-up and review standards.**
 
 | Milestone | Standard |
 |---|---|
-| Referral submitted | Before the interaction is closed |
+| Referral submitted | Before the conversation ends |
 | Initial follow-up with the member | Within two business days |
 | Internal review completed | Target: within five business days |
 | Not resolved within five business days | Progress update to the member every two business days until resolved |
@@ -78,6 +78,20 @@ Whether to request expedited review depends on the urgency that remains after yo
 In the referral, record the original urgency and what you did about it. Expedited review does not guarantee a faster outcome. Do not tell the member that it does.
 
 ### 2.3 Closing an interaction
+
+**POL-008-R06 — What to finish, and when.**
+The conversation ends when you and the member stop talking. The interaction closes when your work on it is finished.
+
+Before ending the conversation:
+
+- Apply and confirm required protective holds.
+- Initiate required referrals.
+- Communicate current status and next steps.
+
+Before closing the interaction:
+
+- Complete documentation.
+- Record unsuccessful actions, outstanding issues and follow-up arrangements.
 
 **POL-008-R05 — Professional closure.**
 Close every interaction in a way that covers four functions. They are not a script. Use your own words, in the order that suits the conversation:
@@ -104,5 +118,6 @@ ORG-003, POL-001, POL-002, PRO-004, PRO-007, SVC-004, SVC-007
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-15 | Partial draft: referral and follow-up standards (DEC-0016). |
+| 0.4.0 | 2027-01-02 | R06 deadlines for ending the conversation and closing the interaction; R02 and R03 aligned (DEC-0054). |
 | 0.3.0 | 2026-12-19 | R05 professional closure standard (DEC-0033 §7). |
 | 0.2.0 | 2026-12-15 | R01 seven documentation elements (DEC-0022). R04 expedited review based on the urgency that remains (DEC-0021). |

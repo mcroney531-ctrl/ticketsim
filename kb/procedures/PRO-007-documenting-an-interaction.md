@@ -2,7 +2,7 @@
 id: PRO-007
 title: Documenting an Interaction
 status: draft
-version: 0.3.0
+version: 0.4.0
 owner: Member Services Supervisor
 implements: [POL-008-R01, POL-002-R14, POL-002-R18]
 ---
@@ -16,7 +16,7 @@ DRAFTING NOTE (remove before approval of document text)
 
 # PRO-007 — Documenting an Interaction
 
-**When to use:** at the end of every member interaction (POL-008-R01).
+**When to use:** before you close every member interaction (POL-008-R01, R06).
 
 **The test:** could another representative pick up this account tomorrow and continue without the member having to explain everything again?
 

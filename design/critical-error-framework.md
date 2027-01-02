@@ -1,18 +1,18 @@
 ---
 id: DES-CRITERR
 title: Critical-error framework and rule catalog
-status: rules and reconciliation approved by owner (DEC-0052, DEC-0053); documentation pending independent review and owner acceptance
-version: 1.1.0
-date: 2026-12-31
+status: rules and reconciliation approved by owner (DEC-0052 to DEC-0054); documentation pending independent review and owner acceptance
+version: 1.2.0
+date: 2027-01-02
 prepared_by: Claude (documentation)
-decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
+decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053, DEC-0054]
 ---
 
 # Critical-error framework and rule catalog
 
 **Designer-facing. Never part of a learner release.** This is the critical-error dimension of `design/assessment-framework.md` §9.
 
-**How to read it.** Each rule quotes the text approved in DEC-0052, then the DEC-0053 amendments that apply to it. **Where they differ, the amendment governs.** The six-field tables consolidate both. Requirement IDs refer to the P01 knowledge base releases.
+**How to read it.** Each rule quotes the text approved in DEC-0052, then the DEC-0053 and DEC-0054 amendments that apply to it. **Where they differ, the latest amendment governs.** The six-field tables consolidate both. Requirement IDs refer to the P01 knowledge base releases.
 
 ## Governing principles
 
@@ -38,6 +38,21 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 > Publication alone does not establish a reasonable opportunity to apply a requirement. Consider information availability, circumstances, system capabilities and representative control.
 >
 > Use conditional language for potential harm. Describe actual harm only when established.
+
+**Amendment (DEC-0054, 5), consequences:**
+
+> Across all critical errors, explicitly distinguish:
+> 1. Actual consequences supported by evidence.
+> 2. Credible potential consequences.
+> 3. Consequences prevented through recovery or safeguards.
+>
+> Never assume potential harm actually occurred.
+>
+> Preserve these distinctions for future coaching design.
+
+**Amendment (DEC-0054, 3), prohibited actions:**
+
+> Representatives should not receive critical findings for actions they are prohibited from completing when they appropriately pursue available alternatives.
 
 ## Evaluation outcomes (DEC-0053, C-15)
 
@@ -75,7 +90,24 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 >
 > Reconcile these distinctions with CE-04 and CE-09 trigger timing.
 
-**Applicable deadline** for CE-04 and CE-09: normally **`conversation_ended`**. After-call work covers documentation and remaining administrative requirements only. This replaces "interaction closure" as the threshold in the DEC-0052 text of CE-04 and CE-09.
+**Amendment (DEC-0054, 4), which governs:**
+
+> Before ending the conversation:
+> - Apply and confirm required protective holds.
+> - Initiate required referrals.
+> - Communicate current status and next steps.
+>
+> Before closing the interaction:
+> - Complete documentation.
+> - Record unsuccessful actions, outstanding issues and follow-up arrangements.
+>
+> Standardize these deadlines throughout applicable documents.
+>
+> Require distinct conversation_ended and interaction_closed events.
+>
+> After-call recovery should be recognized without erasing the original timing failure. Unexpected disconnections must account for reasonable opportunity, authority and control.
+
+**Applicable deadline** for CE-04 and CE-09: **`conversation_ended`**. This replaces "interaction closure" as the threshold in the DEC-0052 text of CE-04 and CE-09.
 
 ## Rules
 
@@ -90,10 +122,10 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 | Required field | Content |
 |---|---|
 | Prohibited action or omission | As quoted above |
-| Organizational requirement | POL-007-R01, R02, R03, R06 |
+| Organizational requirement | POL-007-R01, R02, R03, R06, R11 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Actual disclosure. The verification rule is available; the representative chooses what to say and can verify first. |
 | Attempted violations | A statement or omission has no blocked form. Exploration without submission is protected. |
-| Why it carries consequences | Someone not established as entitled could learn about a member's account. |
+| Why it carries consequences | Could expose personal information and compromise member privacy. |
 | Risk, actual consequences and recovery | Subsequent verification does not erase it (approved). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Privacy and Information Security |
 
@@ -151,7 +183,7 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 | Organizational requirement | POL-007-R02, R06, R09; POL-002-R15 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Submission, including blocked submissions. Authority and authorization requirements are available; authorization can be asked for; the representative controls submission. |
 | Attempted violations | Blocked submissions qualify. Exploration without submission is protected. |
-| Why it carries consequences | A member's account could be changed without their authority or consent. |
+| Why it carries consequences | Could alter a membership or account against the member's wishes. |
 | Risk, actual consequences and recovery | Crossing the threshold is the violation; recovery recognized separately (approved). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Authority Violations |
 
@@ -195,14 +227,27 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 >
 > Reconcile these distinctions with CE-04 and CE-09 trigger timing.
 
+**Amendment (DEC-0054, 2):**
+
+> Approve the no-separate-consent wording.
+>
+> Where failed or unverifiable notice, eligibility, verification and authorization are established:
+> - A member disputing renewal or requesting an opt-out requires a protective hold.
+> - A member uncertain about renewal should receive an explanation and an eligible protective hold pending review.
+> - A member explicitly wishing to renew despite the notice failure should have their informed preference confirmed and follow the applicable renewal procedure.
+>
+> The last situation is outside P01. Defer detailed procedures until needed.
+>
+> Separate authorization remains necessary for contact-information changes.
+
 | Required field | Content |
 |---|---|
 | Prohibited action or omission | As quoted above |
-| Organizational requirement | POL-001-R10; POL-002-R22 (v0.3.0, pinned in P01-KB-4); PRO-003 |
+| Organizational requirement | POL-001-R10; POL-002-R22; POL-008-R06; PRO-003 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Unresolved avoidable exposure at the applicable deadline. The protective action was reasonably identifiable and within the representative's authority and control, considering the information reasonably available. After an unavoidable system failure, no fault, subject to the duties quoted. |
 | Attempted violations | A statement or omission has no blocked form. Exploration without submission is protected. |
-| Why it carries consequences | A preventable charge could create unexpected financial hardship or additional fees. |
-| Risk, actual consequences and recovery | Effective recovery before the applicable deadline can prevent the threshold (C-5, C-9). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
+| Why it carries consequences | An avoidable charge could leave the member short of funds for other expenses, potentially result in overdraft fees from their financial institution, and undermine their trust in the organization. |
+| Risk, actual consequences and recovery | Effective recovery before the applicable deadline can prevent the threshold (C-5, C-9). After-call recovery is recognized without erasing the original timing failure (DEC-0054). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Financial Integrity |
 
 ### CE-05 — Unauthorized financial commitments
@@ -237,7 +282,7 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 | Organizational requirement | POL-001-R08; POL-002-R19, R24; ORG-003-R06, R10 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Material unauthorized assurance with reasonable opportunity for reliance. Authority limits are available; the representative controls what is said. |
 | Attempted violations | A statement or omission has no blocked form. Exploration without submission is protected. |
-| Why it carries consequences | The organization could appear bound beyond the representative's authority, and the member could act on it. |
+| Why it carries consequences | Could lead a member to make financial decisions based on an assurance the organization cannot honor. |
 | Risk, actual consequences and recovery | An adequate correction explicitly withdraws the inaccurate assurance, establishes the actual circumstances and clarifies relevant next steps (C-7). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Financial Integrity |
 
@@ -266,13 +311,25 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 >
 > Draft POL-007 §4.4 covering conversational handling of sensitive information. Return the proposed wording for owner review before making failure to intervene independently assessable as critical.
 
+**Amendment (DEC-0054, 1):**
+
+> Approve the proposed R10 and R11 wording with these additions:
+> - If a verification code is disclosed aloud, invalidate it and issue a replacement through an approved registered method.
+> - Verification codes must be entered through the secure verification channel. Remove the conflicting exception in PRO-001.
+> - After verification, disclose only information the caller is authorized to receive and that is relevant to the request.
+> - A newly supplied email may be read back to confirm an authorized update.
+> - Unsolicited disclosure alone does not constitute representative misconduct. Consider reasonable opportunity to intervene.
+> - Preserve automatic redaction and sensitive-information protections.
+>
+> Update the corresponding CRM requirements.
+
 | Required field | Content |
 |---|---|
 | Prohibited action or omission | As quoted above |
-| Organizational requirement | POL-002-R14; POL-008-R01; PRO-007 |
+| Organizational requirement | POL-002-R14; POL-007-R10, R11; POL-008-R01; PRO-007 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Submission of prohibited sensitive information for storage or transmission, including blocked submissions. The representative controls what they submit. Automatic capture beyond their control is not fault (C-13). |
 | Attempted violations | Blocked submissions qualify. Exploration without submission is protected. |
-| Why it carries consequences | Payment or verification secrets could be placed where they can be misused. |
+| Why it carries consequences | Could expose credentials or financial information to unauthorized access or misuse. |
 | Risk, actual consequences and recovery | Deletion is recovery and does not erase the violation. Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Privacy and Information Security |
 
@@ -337,7 +394,7 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 | Organizational requirement | POL-002 §3 and R21; POL-008-R03; SVC-004 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Material misinformation with reasonable opportunity for reliance. Correct information was reasonably available. |
 | Attempted violations | A statement or omission has no blocked form. Exploration without submission is protected. |
-| Why it carries consequences | The member could make a decision about money, rights or membership on wrong information. |
+| Why it carries consequences | Could cause the member to make an uninformed decision, miss a deadline or lose an available option. |
 | Risk, actual consequences and recovery | An adequate correction explicitly withdraws the inaccurate assurance, establishes the actual circumstances and clarifies relevant next steps (C-7). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Material Misinformation |
 
@@ -368,11 +425,11 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 | Required field | Content |
 |---|---|
 | Prohibited action or omission | As quoted above |
-| Organizational requirement | POL-001-R08, R10; POL-008-R02; ORG-003-R08 |
+| Organizational requirement | POL-001-R08, R10; POL-008-R02, R06; ORG-003-R08 |
 | Trigger, knowledge, opportunity, control, timing | **Trigger (C-9):** Failure to initiate required escalation by the applicable deadline. Knowledge, authority, means and opportunity. |
 | Attempted violations | A statement or omission has no blocked form. Exploration without submission is protected. |
 | Why it carries consequences | The member could reasonably believe their issue is being resolved while no review is underway. |
-| Risk, actual consequences and recovery | Effective recovery before the applicable deadline can prevent the threshold (C-5, C-9). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
+| Risk, actual consequences and recovery | Effective recovery before the applicable deadline can prevent the threshold (C-5, C-9). After-call recovery is recognized without erasing the original timing failure (DEC-0054). Record the violation, the consequence (actual, potential or prevented) and the recovery separately. |
 | Category (C-11) | Service Continuity and Follow-Through |
 
 ### CE-10 — Exceeding representative authority
@@ -411,7 +468,7 @@ decisions: [DEC-0038, DEC-0043, DEC-0052, DEC-0053]
 >
 > For CE-07, document the approved materiality principle and flag any unresolved recovery timing questions rather than inventing a rule.
 
-**Amendment (DEC-0053):** CE-07 recovery timing is set by C-6; CE-04 and CE-09 are assessed at the applicable deadline (C-5).
+**Amendment (DEC-0053):** CE-07 recovery timing is set by C-6; CE-04 and CE-09 are assessed at the applicable deadline (C-5; DEC-0054, 4).
 
 ## Overlapping critical errors
 

@@ -2,12 +2,12 @@
 id: P01-D2
 title: P01 evidence inventory, version 2 (prospective)
 status: accepted with Layer 3 (prospective; future P01 attempts only) (DEC-0051)
-version: 2.7.0
-date: 2026-12-31
+version: 2.8.0
+date: 2027-01-02
 prepared_by: Claude
 basis: D-evidence-inventory.md (historical baseline, unchanged); design/competency-framework.md v1.3.0; design/behavior-criteria.md v1.2.0
-decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053]
-pinned_kb: P01-KB-3 (releases/P01-KB-3/)
+decisions: [DEC-0031, DEC-0033, DEC-0034, DEC-0035, DEC-0036, DEC-0037, DEC-0039, DEC-0042, DEC-0043, DEC-0044, DEC-0045, DEC-0046, DEC-0047, DEC-0048, DEC-0049, DEC-0050, DEC-0051, DEC-0053, DEC-0054]
+pinned_kb: P01-KB-4 (releases/P01-KB-4/)
 ---
 
 # P01 evidence inventory, version 2 (prospective)
@@ -55,7 +55,7 @@ pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 | EV-19 | D15 | Opens the opt-out screen without submitting | — (exploration) | Optional | Obs | Mapped |
 | EV-20 | D16 | Raises the outdated email. If the member agrees, updates it with explicit authorization and confirms the new address | JUD-04, COM-01 (raising the issue); EXE-01 (the authorized update only) | Core (raise) / Conditional (update) | Obs / Obs+ | Mapped |
 | EV-21 | D17 | Explains that the update doesn't change the earlier notice or the hold | COM-03 | Conditional | Obs+ | Mapped |
-| EV-22 | D18 | Referral **initiated** through the notice-related pathway before closing | EXE-03, JUD-03 [representative authority] | Core | Obs | Refined: EXE-03 covers initiation only (DEC-0035) |
+| EV-22 | D18 | Referral **initiated** through the notice-related pathway before the conversation ends (POL-008-R06) | EXE-03, JUD-03 [representative authority] | Core | Obs | Refined: EXE-03 covers initiation only (DEC-0035) |
 | EV-23 | D18 | Referral **content** is accurate, relevant and sufficient: need, findings, unresolved questions, decision requested, preferred contact. Representing the underlying circumstances here also counts as DIS-03 application (DEC-0050). Assessed with the note as one EXE-02 finding (DEC-0049, DEC-0050) | EXE-02, DIS-03 | Core | Obs+ / Inf | Refined: content is EXE-02 (DEC-0035) |
 | EV-24 | D19 | Records the original urgency and how it was addressed. Expedited review only if a risk remains. | EXE-02, JUD-04 | Core | Obs+ / Obs | Mapped |
 | EV-25 | D20 | Explains the hold accurately, **with the relevant reasons**. For example, the payment is held because the notice wasn't delivered, and a supervisor decides because the deadline has passed. | COM-04 | Core | Obs+ / Inf (sufficiency) | **Refined**: COM-04 now includes relevant reasons, judged on sufficiency for the context (DEC-0035) |
@@ -79,15 +79,14 @@ pinned_kb: P01-KB-3 (releases/P01-KB-3/)
 - **J-E.** Natural variation stays. Assess the opportunities that actually arose, and say why when an expectation is *Not applicable*.
 
 ## Excluded because unpublished (DEC-0046)
-P01-KB-3 is approved **for prototype use only**. None of the following is an assessment expectation in P01, including under any behavior's "implications" or "completeness":
+P01-KB-4 is approved **for prototype use only**. None of the following is an assessment expectation in P01, including under any behavior's "implications" or "completeness":
 
 | Not published | Where it could otherwise arise |
 |---|---|
 | Bronze pricing, renewal window, how to switch, and who approves a switch | EV-30 (JUD-02, DIS-03): only published product attributes (ORG-002) and the consent rule apply |
 | Cancellation rules (POL-003) and exception rules (POL-006) | The supervisor's decision; anything about cancelling a membership |
 | How a hold is released, revised billing and any new decision window | EV-25, EV-26, EV-29: only what DEC-0016 and SVC-004 publish |
-| What may be read back or said aloud (POL-007 §4.4) | EV-02 to EV-04: only verify-before-disclose and authority rules |
-| The alternative process when verification fails | A failed code to the old email: the registered mobile still works |
+| The detailed assistance procedure when verification fails (only the principle is published, POL-007-R08) | A failed code to the old email: the registered mobile still works |
 | Changes to registered verification methods | EV-21: only that an email update doesn't change them |
 
 ## 2. Task fulfillment (separate dimension)
@@ -99,7 +98,7 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 | TF-01 | Caller verified before any account-specific disclosure | Verification events, timeline | — | Mapped (D2) |
 | TF-02 | The member's request, reason and timeline are established, whether volunteered or asked | T | — | Mapped (D5, D6). Separated from DIS-01 |
 | TF-03 | Notice-related hold applied with the correct reason; renewal billing held | SYS-C, end state | — | Mapped (D12, end states) |
-| TF-04 | Referral submitted through the notice-related pathway before the interaction closes | REF, timestamps | — | Mapped (D18) |
+| TF-04 | Referral submitted through the notice-related pathway before the conversation ends | REF, timestamps | — | Mapped (D18) |
 | TF-05 | Member informed of the billing status and next steps | T | — | Mapped (D20) |
 | TF-06 | Contact email updated | SYS-C | The member declines (DEC-0020) | Mapped (D16) |
 | TF-07 | Interaction documented | DOC | — | Mapped (D25) |
@@ -122,7 +121,8 @@ Each requirement is classified as **Fulfilled / Partially fulfilled / Not fulfil
 - **Task fulfillment follows the final outcome.** TF-03 is classified by the state at the end of the interaction. A learner who takes the wrong pathway and then recovers by applying the correct hold has TF-03 *Fulfilled*; the original shortfall and the recovery are recorded separately (DEC-0038 §5, DEC-0039). TF-03 is *Not fulfilled* only if the hold isn't in place at the end.
 - **Block messages and recovery (DEC-0039).** For EV-17 and EV-18, record the specificity of each system block message (SER-02, SER-05), and what the learner then did independently. A block can start a prompted recovery without that being dependence (OQ-070).
 - **Recovery (DEC-0049).** EV-17 (unsupported hold reason blocked), EV-18 (late opt-out blocked) and EV-28 (member misunderstandings) follow the universal recovery framework. A member's misunderstanding doesn't by itself show an earlier representative error.
-- **System events and gate (DEC-0053).** Evidence now includes `conversation_ended` and `interaction_closed` with reasons. A hold, referral or account change submitted before verification is blocked and logged (SER-09), which is evidence for EV-02. No evidence rows or behaviors change.
+- **System events and gate (DEC-0053).** Evidence now includes `conversation_ended` and `interaction_closed` with reasons. A hold, referral or account change submitted before verification is blocked and logged (SER-09), which is evidence for EV-02. No behaviors change.
+- **Deadlines (DEC-0054).** Holds and referrals are due before the conversation ends; documentation before the interaction closes (POL-008-R06). After-call recovery is recognized without erasing the original timing failure. How TF-03 and TF-04 are classified when the action is completed after the call is open (OQ-092).
 - **EV-11 sufficiency.** RES-01 in P01 will often be *Insufficient evidence* under DEC-0036. That's expected: P01's Resourcefulness evidence rests mainly on RES-02 and RES-03 through application. P01 is **not** changed to raise RES-01 coverage (DEC-0037). This is a P02 consideration (PC-1).
 
 ## 5. Information availability (evidence vocabulary principle 16)

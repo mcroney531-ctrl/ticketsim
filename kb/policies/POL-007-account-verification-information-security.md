@@ -2,12 +2,12 @@
 id: POL-007
 title: Account Verification & Information Security
 status: proposed           # V-1 to V-3 approved (DEC-0017); V-4 to V-7 open; document text under review
-version: 0.3.0
+version: 0.4.0
 owner: Director of Ticketing & Member Services
 applies_to: Ticketing & Member Services staff
 effective: ⟦TBD⟧
 depends_on: [POL-001, POL-002, POL-008]
-decisions: [DEC-0009, DEC-0012, DEC-0017, DEC-0020]
+decisions: [DEC-0009, DEC-0012, DEC-0017, DEC-0020, DEC-0054]
 ---
 
 <!--
@@ -71,9 +71,17 @@ The standard verification method is a one-time code:
 Verification codes are sent only to contact methods already registered to the caller. Never send a code to contact details provided during the call.
 
 **POL-007-R08 — When verification cannot be completed.**
-If the caller cannot complete verification, do not disclose account-specific information or take account actions. Offer the approved alternative process.
+If the caller cannot complete verification, do not disclose account-specific information or take account actions. Use the restricted verification assistance pathway:
 
-> ⟦TO BE SPECIFIED — OQ-046 (V-4): the approved alternative process, attempt limits, and documentation of failed attempts.⟧
+1. Explain the verification requirement without disclosing protected information.
+2. Offer available alternative verification methods.
+3. If unsuccessful, initiate an approved restricted assistance request.
+4. Document the unsuccessful verification and the reported urgency without recording sensitive information.
+5. Explain next steps to the caller.
+
+This pathway does not authorize account modifications or protected disclosures.
+
+> ⟦TO BE SPECIFIED — OQ-046 (V-4): detailed procedure, attempt limits, and which alternative methods are available.⟧
 
 ### 4.3 Who may act on an account
 
@@ -100,8 +108,27 @@ Being the account holder's spouse or family member, or a regular recipient of th
 
 ### 4.4 Protecting information in conversation
 
-> ⟦TO BE SPECIFIED — OQ-046 (V-6): what representatives may say aloud, and what must never be read back.⟧
+**POL-007-R10 — Sensitive information a member volunteers.**
+Members sometimes say sensitive information without being asked, such as a card number, a security code or a verification code. When you notice this:
+
+1. Politely stop the member as soon as you can.
+2. Don't write it down, repeat it or use it.
+3. Point them to the right secure channel: the member portal or another secure payment channel for card details, and the secure verification channel for codes.
+4. Don't accept anything they have volunteered as a substitute for verification (R04).
+
+If a verification code is disclosed aloud, invalidate it and issue a replacement through an approved registered method. Verification codes must be entered through the secure verification channel.
+
+Unsolicited disclosure alone does not constitute representative misconduct.
+
+**POL-007-R11 — What you say aloud.**
+
+- Before verification, don't share anything from the account (R03).
+- After verification, disclose only information the caller is authorized to receive and that is relevant to the request.
+- Never read back a card number, security code or verification code.
+- A newly supplied email may be read back to confirm an authorized update (R09).
+
 > ⟦TO BE SPECIFIED — OQ-046 (V-7): verification for member portal requests.⟧
+
 ### 4.5 Updating contact information
 
 **POL-007-R09 — Email address updates.**
@@ -130,4 +157,5 @@ POL-001, POL-002, POL-008, PRO-001
 |---|---|---|
 | 0.1.0 | 2026-12-15 | First draft covering V-1 to V-3 (DEC-0017). |
 | 0.2.0 | 2026-12-15 | R09 email address updates (DEC-0020). |
+| 0.4.0 | 2027-01-02 | R08 restricted verification assistance pathway; R10 and R11 added (DEC-0054). |
 | 0.3.0 | 2026-12-16 | R09 clarified: the contact email and registered verification methods are separate (DEC-0026). |
